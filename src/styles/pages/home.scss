@@ -1,0 +1,198 @@
+// @use '../abstracts/variables' as *;
+// .home-wrapper {
+//   //   a {
+//   //     color: white;
+//   //     background: #292929;
+//   //     padding: 12px;
+//   //     border-radius: 6px;
+//   //     display: block;
+//   //     width: fit-content;
+//   //   }
+//   .home-section {
+//     width: 100%;
+//     height: 90vh;
+//     display: grid;
+//     place-items: center;
+//     .home-container {
+//       img.pug {
+//         width: 100px;
+//         margin: auto;
+//         display: block;
+//       }
+//       img.plus {
+//         width: 25px;
+//         margin: auto;
+//         display: block;
+//       }
+//       img.bootstrap {
+//         width: 75px;
+//         margin: auto;
+//         display: block;
+//       }
+//       .logo-box {
+//         display: flex;
+//         justify-content: center;
+//         gap: 20px;
+//         margin-bottom: 30px;
+//       }
+//       .home-link-box {
+//         display: flex;
+//         justify-content: center;
+//         gap: 20px;
+//         margin-top: 30px;
+//       }
+//     }
+//   }
+// }
+.slider-container {
+  position: relative;
+}
+.info-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .info {
+    width: 1150px;
+    padding: 10px 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fff;
+    position: absolute;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    bottom: 60px p {
+      text-align: center;
+    }
+  }
+}
+.our-history {
+  margin-top: 100px;
+  padding: 10px 30px;
+  .history-title {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+  }
+  .history {
+    width: 650px;
+  }
+  .text-history {
+    padding: 10px 20px;
+    text-align: justify;
+    line-height: 2rem;
+  }
+}
+.industries {
+  .industries-title {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+  }
+}
+.engineering-solutions {
+  padding: 20px 80px;
+  h3 {
+    width: 35%;
+    padding: 10px 20px;
+    // margin-left: 40px;
+  }
+  .text-solutions {
+    width: 65%;
+    text-align: justify;
+    padding: 10px 20px;
+    // margin-right: 40px;
+  }
+  .card {
+    .card-body {
+      h5 {
+        font-style: none;
+      }
+      .read-more-button {
+        position: relative;
+        // padding: 1em 2em;
+        width: 14em;
+        height: 2.5em;
+        line-height: 1;
+        background: transparent;
+        border: 0;
+        outline: none;
+        cursor: pointer;
+      }
+      .read-more-button .text {
+        position: absolute;
+        left: 20%;
+        top: 50%;
+        // width: 10em;
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+        font-weight: bold;
+        text-align: left;
+        transform: translate(-50%, -50%);
+      }
+      .read-more-button .arrow {
+        position: absolute;
+        left: 2%;
+        top: 50%;
+        width: 1em;
+        height: 0.2em;
+        margin-top: -0.1em;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform: translateX(50%);
+      }
+      .read-more-button .arrow::before,
+      .read-more-button .arrow::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        width: 60%;
+        height: 100%;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform-origin: right center;
+      }
+      .read-more-button .arrow::before {
+        bottom: -30%;
+        transform: rotate(45deg);
+      }
+      .read-more-button .arrow::after {
+        top: -30%;
+        transform: rotate(-45deg);
+      }
+      &:hover .arrow,
+      &:hover .arrow::before,
+      &:hover .arrow::after {
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+      }
+    }
+    &:hover {
+      cursor: pointer;
+      box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+    }
+  }
+}
+.latest-news {
+  .industries-title {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+  }
+  h3 {
+    margin: 30px 0px;
+  }
+}
