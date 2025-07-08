@@ -8,9 +8,11 @@ block content
         section.slider-container.mb-0
             +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'heroimage'})
         section.info-section.d-flex.justify-content-center.align-items-center
-            .div.info
+            .info
                 p.text-center
                 | Sanpya Engineering Alliance Co., Ltd is founded in January 2015. In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. The name "Sanpya" is well established within the short time in local market because of our solution based products supply, strong engineering ethic and commitment aimed to benefit of our customers and optimum performance of their respective productions and facilities. Sanpya is a local company, multiple products distributor in Myanmar market and especially well known in various industrial fields.
+                .div.gradient-border
+                    button Read More
         section.our-history 
             h3.history-title.text-center 
                 | Our History
@@ -49,15 +51,22 @@ block content
         section.latest-news
             h3.industries-title.text-center
                 | Latest News
-            .div.d-flex.justify-content-center.align-items-center.gap-2
+            .div.d-flex.justify-content-center.align-items-center.gap-4
                 each item in latest_news
                   .col-lg-3.col-sm-4.col-6.pe-0.pb-3
                     .card 
+
                         .card-body-2 
                           +Img(item.img)
                           h6(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.title
                           p(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.body
                           span.date(style="padding:0px 10px") 5 Jan 2025
+                          a(href=`about.html`).d-block.read-more(style="margin:10px 0px;padding:0px 10px;text-decoration: none; color: inherit;")
+                            span.text Read More 
+                            span.arrow
+                            //- +Img({path:'icons',name:"readmore.svg",alt:'readmore',className:'readmore'})
+
+
                           
 
     script(src='@scripts/readmore.js' type='module')

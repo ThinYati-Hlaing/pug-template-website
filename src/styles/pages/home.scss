@@ -46,6 +46,7 @@
 // }
 .slider-container {
   position: relative;
+  z-index: 1 !important;
 }
 .info-section {
   display: flex;
@@ -60,8 +61,35 @@
     position: absolute;
     text-align: center;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    bottom: 60px p {
+    z-index: 2;
+    p {
       text-align: center;
+    }
+    .gradient-border {
+      display: block;
+      padding: 1px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #1b0695, #7b65ff);
+      width: fit-content;
+      margin: 20px auto 0;
+
+      &:hover {
+        background: linear-gradient(to left, #e0f9ff, #c9d6ff);
+      }
+    }
+    .gradient-border button {
+      display: block;
+      padding: 8px 25px;
+      background: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      color: #1b0695;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      &:hover {
+        background: linear-gradient(to right, #e0f9ff, #c9d6ff);
+      }
     }
   }
 }
@@ -76,6 +104,7 @@
     // For better cross-browser support
     background-clip: text;
     color: transparent;
+    margin-top: 30px;
   }
   .history {
     width: 650px;
@@ -194,5 +223,51 @@
   }
   h3 {
     margin: 30px 0px;
+  }
+  .card {
+    border: none !important;
+    a {
+      .arrow {
+        position: absolute;
+        left: 32%;
+        bottom: 2%;
+        width: 1em;
+        height: 0.2em;
+        margin-bottom: 10px;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform: translateX(50%);
+      }
+      .arrow::before,
+      .arrow::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        width: 60%;
+        height: 100%;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform-origin: right center;
+      }
+      .arrow::before {
+        bottom: -30%;
+        transform: rotate(45deg);
+        margin-top: 10px;
+      }
+      .arrow::after {
+        top: -30%;
+        transform: rotate(-45deg);
+        margin-bottom: 10px;
+      }
+
+      &:hover .text {
+        color: #1b0695;
+      }
+      &:hover .arrow,
+      &:hover .arrow::before,
+      &:hover .arrow::after {
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+      }
+    }
   }
 }

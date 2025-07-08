@@ -1,0 +1,63 @@
+.footer-container {
+  background: linear-gradient(to right, #e0f9ff, #c9d6ff);
+  .container {
+    .left-col {
+      margin-left: 30px !important;
+      .content {
+        .link-container {
+          line-height: 2rem;
+          a {
+            color: #2a2a2a;
+            text-decoration: none;
+          }
+        }
+      }
+    }
+    .middle-col {
+      padding: 0px 20px;
+      border-right: 1px solid #d4d4d4;
+      .content {
+        .link-container {
+          line-height: 2rem;
+          a {
+            color: #2a2a2a;
+            text-decoration: none;
+          }
+        }
+      }
+    }
+    .right-col {
+      margin-left: 30px !important;
+      .content {
+        .link-container {
+          line-height: 2rem;
+          a {
+            color: #2a2a2a;
+            text-decoration: none;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+  h6 {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+    font-size: 18px;
+
+    @media (max-width: 576px) {
+      font-size: 16px;
+    }
+  }
+  .footer-bottom {
+    background-color: #fff;
+    padding: 20px 10px;
+    text-align: center;
+    color: #2a2a2a;
+  }
+}

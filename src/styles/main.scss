@@ -1,16 +1,16 @@
 /*========== Partial Files Import: ==========*/
 
-@use 'abstracts/variables';
+@use "abstracts/variables";
 
 //@use 'vendors/bootstrap';
 
-@use 'base/reset';
-@use 'base/base';
+@use "base/reset";
+@use "base/base";
 
-@use 'components/header';
+@use "components/header";
+@use "components/footer";
 
-@use 'pages/home';
-@use 'pages/contact';
-
+@use "pages/home";
+@use "pages/contact";
 
 //@use "themes/theme";
