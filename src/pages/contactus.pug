@@ -1,0 +1,77 @@
+extends ../app
+
+block content
+  .contact-wrapper
+    section.main-contact
+      +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'heroimage'})
+
+    .contact-section
+      .contact-container
+        .title
+          h3 Contact Us
+        p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+        .contact-form
+          // Left side form
+          .form-left
+            label(for="name") Name
+            input#name(type="text" placeholder="Your Name")
+
+            label(for="email") Email  
+            input#email(type="email" placeholder="Your Email")
+
+            label(for="phone") Phone Number
+            input#phone(type="tel" placeholder="Your Phone Number")
+
+            label(for="find-us") How did you find us?
+            select#find-us
+              option(value="" disabled selected) Select an option
+              option(value="google") Google Search
+              option(value="referral") Referral
+              option(value="social") Social Media
+              option(value="other") Other 
+
+            button(type="submit") Send
+
+          
+          .form-right
+           .contact-info
+            .country 
+              +Img({path:'image',name:"myanmarIcon.svg",alt:'Myanmar Icon',className:'flag'}) 
+              span Myanmar
+
+            .country
+              +Img({path:'image',name:"cambodia.svg",alt:'Myanmar Icon',className:'flag'}) 
+              span Cambodia
+
+            // Google Map embed 
+           iframe(
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.131721251795!2d96.15582631487228!3d16.84093978840971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1949b94a71eb7%3A0x33a7a229c2e6a1df!2sYangon!5e0!3m2!1sen!2smm!4v1625151835031!5m2!1sen!2smm",
+              width="100%",
+              height="100%",
+              style="border:0;",
+              allowfullscreen="",
+              loading="lazy"
+            )
+        // Contact Details Block
+        .contact-details
+            .details-left
+                .detail-item
+                    +Img({path:'image',name:"myanicon.svg",alt:'Myanmar Icon',className:'flag'}) 
+                    span No.99, Room(2-D),99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                .detail-item
+                    +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
+                    span +95 8630 816230, +95 8630 816230 
+                .detail-item
+                    +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
+                    span info@sanpya-engineering.com 
+            .details-right 
+                .detail-item
+                    +Img({path:'image',name:"cambodiaicon.svg",alt:'Cambodia Icon',className:'flag'}) 
+                    span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                .detail-item
+                    +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
+                    span  +95 8630 816230, +95 8630 816230 
+                .detail-item
+                    +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
+                    span info@sanpya-engineering.com 
