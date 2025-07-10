@@ -1,3 +1,3 @@
-const title = document.getElementById('title');
+const title = document.getElementById("title");
 
-title.addEventListener('click', () => alert('hello app.js running'));
+// title.addEventListener('click', () => alert('hello app.js running'));

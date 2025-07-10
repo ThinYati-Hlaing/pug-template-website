@@ -1,9 +1,7 @@
 /*========== Partial Files Import: ==========*/
 
 @use "abstracts/variables";
-
-//@use 'vendors/bootstrap';
-
+@use "abstracts/fonts";
 @use "base/reset";
 @use "base/base";
 
@@ -12,5 +10,8 @@
 
 @use "pages/home";
 @use "pages/contact";
-
+@use "pages/business-sectors";
+@use "pages/pumpsandsystems";
+@use "pages/grundfos";
+@use "pages/water-intake";
 //@use "themes/theme";
