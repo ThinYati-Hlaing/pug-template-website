@@ -1,0 +1,14 @@
+extends ../app
+
+block content
+    //- .contact-wrapper.container
+    //-     h3#title Business Sectors Page
+        //- a.btn.btn-primary(href='/') go home page
+        //- a.btn.btn-primary(href='/about.html') go about page
+    section.header 
+        +Img({path:'image',name:"business-sectors.png",alt:'hero image 1',className:'heroimage'})
+    section.business-sectors
+        a(href='/') Home >
+        a(href='/') Business Sectors
+block additional-scripts
+    script(src='@scripts/app.js' type='module')
