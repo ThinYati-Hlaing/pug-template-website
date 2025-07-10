@@ -22,7 +22,7 @@ deploy:
       lftp -c "
         set ssl:verify-certificate no;
         open -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST;
-        mirror -Rnev ./dist /;
+        mirror -Rnv ./dist /;
         bye"
   only:
     - master
