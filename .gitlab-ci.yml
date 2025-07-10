@@ -18,9 +18,13 @@ deploy:
   before_script:
     - apk add --no-cache lftp
   script:
-    - lftp -c "
+    - |
+      lftp -c "
+        set ssl:verify-certificate no;
         open -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST;
         mirror -Rnev ./dist /public_html/website_50216cb4;
         bye"
   only:
     - master
+  dependencies:
+    - build_pug
