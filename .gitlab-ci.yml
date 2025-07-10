@@ -21,10 +21,6 @@ deploy:
     - lftp -c "
         open -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST;
         mirror -Rnev ./dist /public_html/website_50216cb4;
-        # -R: reverse (local to remote)
-        # -n: don't overwrite newer remote files (can remove if not needed)
-        # -e: delete remote files not present locally (be careful!)
-        # -v: verbose
         bye"
   only:
     - master
