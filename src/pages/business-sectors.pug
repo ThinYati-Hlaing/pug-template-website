@@ -1,0 +1,64 @@
+extends ../app
+
+block content
+    -let rate_other_pages = [{img : {path:'icons',name:'solution1.png',alt:'solution1',className:"solution1"}, title : "Pumps & Systems",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}, {img : {path:'icons',name:'solution2.png',alt:'solution2',className:"solution2"}, title : "ACMV System Products",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"acmv-systems.html"}, {img : {path:'icons',name:'solution3.png',alt:'solution3',className:"solution3"}, title : "Bulk Powder Handling",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"bulk-powder-handling.html"}, {img : {path:'icons',name:'solution4.png',alt:'solution4',className:"solution4"}, title : "Wastewater & Separation",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"wastewaterandseparation.html"}]
+    //- .contact-wrapper.container
+    //-     h3#title Business Sectors Page
+        //- a.btn.btn-primary(href='/') go home page
+        //- a.btn.btn-primary(href='/about.html') go about page
+    section.header 
+        +Img({path:'image',name:"business-sectors.png",alt:'hero image 1',className:'heroimage'})
+    section.business-sectors
+        a(href='/') Home >
+        a(href='/') Business Sectors
+    section.business-sectors-content 
+        .row.w-100
+            .col-md-4        
+                h4 Engineering Solutions for all business sectors
+            .col-md-8
+                p We distribute industrial products of Grundfos, Netzsch, Sera dosing, Yamada, WAMGROUP equipment, Eurovent Blower and Wolter fan.
+                p As an authorized distributor of multiple industrial products, our business sectors are grouped as below which related to available core principal products that can offer optimum performance and engineering solutions for continuous developing local industry.
+                .row 
+                    .col-md-6
+                        +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})
+                        span Pumps and Systems
+                        ul
+                            li Grundfos 
+                            li Netzsch 
+                            li Sera Dosing 
+                            li Yamada 
+                        +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})
+                        span Mechanical Ventilation Products
+                        ul
+                            li Eurovent 
+                            li Wolter                  
+                    .col-md-6
+                        +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})
+                        span Bulk Powder Handling Equipment
+                        ul
+                            li WAMGROUP 
+                        +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})                       
+                        span Wastewater and Separation
+                        ul
+                            li SAVECO      
+    section.engineering-solutions
+        //- .div.d-flex.justify-content-center.align-items-center
+        //-     h3 Enginnering Solutions For All Business Sectors
+        //-     p.text-solutions 
+        //-         | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+        .div.d-flex.justify-content-center.align-items-center.gap-2
+            each item in rate_other_pages
+                .col-lg-3.col-sm-4.col-6.pe-0.pb-3
+                  a(href=item.link class="text-decoration-none text-dark")
+                    .card 
+                        .card-body 
+                          +Img(item.img)
+                          h5(style="margin-top: 10px; margin-bottom: 0px;")= item.title
+                          p(style="margin-top: 10px; margin-bottom: 0px;")= item.body
+                          button.read-more-button
+                            span.text Read More 
+                            span.arrow
+
+block additional-scripts
+    script(src='@scripts/app.js' type='module')
+    script(src='@scripts/readmore.js' type='module')

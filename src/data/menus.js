@@ -1,12 +1,12 @@
 module.exports = {
   top_menu_data: [
-    { title: 'Company', link: '/organization.html' },
-    { title: 'Contact', link: '/contactus.html' }
+    { title: "Company", link: "/business-sectors.html" },
+    { title: "Contact", link: "/contact.html" },
   ],
   second_menu_data: [
     {
-      title: 'Business Sectors',
-      link: '/',
+      title: "Business Sectors",
+      link: "/business-sectors.html",
       data: [
         {
           title: 'Pumps & Systems',

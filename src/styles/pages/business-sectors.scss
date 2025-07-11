@@ -1,0 +1,52 @@
+.business-sectors {
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+
+  a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+.business-sectors-content {
+  padding: 20px 40px;
+  .col-md-4 {
+    h4 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #333;
+    }
+  }
+  .col-md-8 {
+    p {
+      font-size: 16px;
+      line-height: 2rem;
+      color: #555;
+      margin-bottom: 15px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    .row {
+      .col-md-6 {
+        margin-bottom: 20px;
+        span {
+          font-weight: bold;
+          color: #333;
+          margin-left: 6px;
+        }
+        ul {
+          li {
+            font-size: 15px;
+            line-height: 2rem;
+          }
+        }
+      }
+    }
+  }
+}
