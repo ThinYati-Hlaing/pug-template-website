@@ -136,7 +136,7 @@ module.exports = {
         }
       ]
     },
-    { title: 'News & Events', link: '/', data: [] },
+    { title: 'News & Events', link: '/newsevent.html', data: [] },
     { title: 'About Us', link: '/aboutus.html', data: [] }
   ]
 };

@@ -1,0 +1,66 @@
+extends ../app
+
+block content
+  .newsevent-wrapper
+    section.main-newsevent
+      +Img({path:'image', name:"heroimage1.png", alt:'hero image 1', className:'heroimage'})
+    .newsevent-section.container
+        .newsevent-header
+          h3 News And Events
+          p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+
+        .newsevent-content
+          .filter-sidebar
+            h4 Filter
+            button.clear-filter Clear Filter
+            ul
+                li
+                    input(type="checkbox" id="year")
+                    label(for="year") Year
+                li
+                    input(type="checkbox" id="pumps")
+                    label(for="pumps") Pumps & Systems
+                li
+                    input(type="checkbox" id="acmv")
+                    label(for="acmv") ACMV System Products
+                li
+                    input(type="checkbox" id="bulk")
+                    label(for="bulk") Bulk Powder Handling
+                li
+                    input(type="checkbox" id="waste")
+                    label(for="waste") Wastewater & Separation
+         
+          .news-cardcontainer
+           .news-cards
+             each val in [1,2,3,4,5,6,7,8,9]
+                .news-card
+                    +Img({path:'image', name:"Orgimg1.svg", alt:'image', className:'news-image'})
+                    h5 Top 5 Trends Transforming Mechanical And Machine Engineering In 2025
+                    p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
+                    span.date 5 Jan 2025
+                    a.read-more(href="#") Read More →  
+           .pagination
+                a.prev(href="#")
+                    i.icon-left ←
+                    |  Previous Page
+                ul.pages
+                    li
+                        a(href="#") 1
+                    li.active
+                        a(href="#") 2
+                    li  
+                        a(href="#") 3 
+                    li  
+                        a(href="#") 4
+                    li
+                        a(href="#") 5
+
+                    li
+                        a(href="#") 6
+                    li
+                        span ... 
+                    li
+                        a(href="#") 40
+                a.next(href="#")
+                    | Next Page 
+                    i.icon-right →     
