@@ -50,3 +50,93 @@
     }
   }
 }
+.engineering-solutions {
+  margin-left: 30px;
+  margin-right: 30px;
+  .business-sectors-card {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+  h3 {
+    width: 35%;
+    padding: 10px 20px;
+    // margin-left: 40px;
+  }
+  .text-solutions {
+    width: 65%;
+    text-align: justify;
+    padding: 10px 20px;
+    // margin-right: 40px;
+  }
+  .card {
+    .card-body {
+      h5 {
+        font-style: none;
+      }
+      .read-more-button {
+        position: relative;
+        // padding: 1em 2em;
+        width: 14em;
+        height: 2.5em;
+        line-height: 1;
+        background: transparent;
+        border: 0;
+        outline: none;
+        cursor: pointer;
+      }
+      .read-more-button .text {
+        position: absolute;
+        left: 20%;
+        top: 50%;
+        // width: 10em;
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+        font-weight: bold;
+        text-align: left;
+        transform: translate(-50%, -50%);
+      }
+      .read-more-button .arrow {
+        position: absolute;
+        left: 2%;
+        top: 50%;
+        width: 1em;
+        height: 0.2em;
+        margin-top: -0.1rem;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform: translateX(50%);
+      }
+      .read-more-button .arrow::before,
+      .read-more-button .arrow::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        width: 60%;
+        height: 100%;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform-origin: right center;
+      }
+      .read-more-button .arrow::before {
+        bottom: -30%;
+        transform: rotate(45deg);
+      }
+      .read-more-button .arrow::after {
+        top: -30%;
+        transform: rotate(-45deg);
+      }
+      &:hover .arrow,
+      &:hover .arrow::before,
+      &:hover .arrow::after {
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+      }
+    }
+    &:hover {
+      cursor: pointer;
+      box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+    }
+  }
+}

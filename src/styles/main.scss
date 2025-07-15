@@ -8,14 +8,20 @@
 @use "components/header";
 @use "components/footer";
 
-@use 'pages/home';
-@use 'pages/contact';
-@use 'pages/contactus.scss';
-@use 'pages/aboutus.scss';
-@use 'pages/organization.scss';
-@use 'pages/newsevent.scss';
-@use 'pages/newseventdetail.scss';
-@use 'pages/sanpyabrochures.scss';  
+@use "pages/home";
+@use "pages/contact";
+@use "pages/contactus.scss";
+@use "pages/aboutus.scss";
+@use "pages/organization.scss";
+@use "pages/newsevent.scss";
+@use "pages/newseventdetail.scss";
+@use "pages/sanpyabrochures.scss";
 
-
+@use "pages/business-sectors";
+@use "pages/pumpsandsystems";
+@use "pages/grundfos";
+@use "pages/water-intake";
+@use "pages/product";
+@use "pages/industries";
+@use "pages/brewery";
 //@use "themes/theme";

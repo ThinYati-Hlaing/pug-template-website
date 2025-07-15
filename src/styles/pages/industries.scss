@@ -1,0 +1,126 @@
+.industries-content {
+  padding: 40px;
+  h4 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+}
+.industries-link {
+  padding: 0 40px;
+  .row {
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    .col-lg-3,
+    .col-sm-4,
+    .col-6 {
+      padding: 0 !important;
+    }
+  }
+  .card {
+    position: relative;
+    border: none;
+    .card-body {
+      img {
+        border-radius: 4px;
+      }
+      .gradient-border-wrapper {
+        overflow: hidden;
+
+        .industries-title {
+          position: absolute;
+          top: 80%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          transition: all 0.3s ease;
+          transform-origin: bottom;
+          width: 80%;
+          padding: 10px 10px;
+          height: 55px;
+          background-color: rgba(224, 223, 223, 0.7);
+          border-radius: 8px;
+          cursor: pointer;
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 1.5px; // border thickness
+            border-radius: inherit;
+            background: linear-gradient(to right, #e0f9ff, #0026a5);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box,
+              linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            z-index: -1;
+          }
+          .industriesarrow1 {
+            display: block;
+          }
+          .industriesarrow2 {
+            display: none;
+          }
+          h5 {
+            margin-bottom: 0;
+            color: #ffffff;
+          }
+          p,
+          .read-more-button {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease;
+          }
+          p {
+            font-size: 14px;
+          }
+          .read-more-button {
+            margin-top: 10px;
+            border: 1px solid #c9c4c4;
+            border-radius: 6px;
+            background: linear-gradient(to right, #e0f9ff, #c9d6ff);
+            text-align: center;
+            width: 100%;
+            padding: 8px 0;
+            span {
+              background: linear-gradient(to right, #1b0695, #7b65ff);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+
+              // For better cross-browser support
+              background-clip: text;
+              color: transparent;
+            }
+          }
+          &:hover {
+            top: 50%;
+            height: 185px;
+            transition: all 0.3s ease;
+            h5 {
+              background: linear-gradient(to right, #1b0695, #7b65ff);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+
+              // For better cross-browser support
+              background-clip: text;
+              color: transparent;
+            }
+            .industriesarrow1 {
+              display: none;
+            }
+            .industriesarrow2 {
+              display: block;
+            }
+            p,
+            .read-more-button {
+              opacity: 1;
+              visibility: visible;
+            }
+          }
+        }
+      }
+    }
+  }
+}

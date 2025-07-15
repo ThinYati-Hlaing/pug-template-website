@@ -5,16 +5,15 @@ mixin Header()
       header#header
         //- div.top-header
         div.top-header-bar
-          .container
-            nav.pt-2             
-              ul.d-flex.top-header-menu.justify-content-end
-                -for(var item=0; item<top_menu_data.length; item++)
-                  li
-                    a(href=top_menu_data[item].link) #{top_menu_data[item].title}
-                li 
-                  a(href="/").language-changer 
-                    +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag '})
-                    span Eng
+          nav.pt-2            
+            ul.d-flex.top-header-menu.justify-content-end
+              -for(var item=0; item<top_menu_data.length; item++)
+                li
+                  a(href=top_menu_data[item].link) #{top_menu_data[item].title}
+              li 
+                a(href="/").language-changer 
+                  +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag '})
+                  span Eng
             .d-flex.justify-content-between.align-items-center
               .logo-box
                 +Img({path:'icons', name:"logo.png", alt:'Sanpya Engineering Logo', className:'logo'})
@@ -32,7 +31,7 @@ mixin Header()
                         .container-fluid
                           .row
                             //- Level 1: Pumps & Systems, etc.
-                            .col-md-3.border-end.menu-titles
+                            .col-md-2.border-end.menu-titles
                               ul.list-unstyled.mb-0
                                 -for (let j = 0; j < item.data.length; j++)
                                   -let sub = item.data[j];
@@ -40,7 +39,7 @@ mixin Header()
                                     a(href=sub.link) #{sub.title}
 
                             //- Level 2: Brands like Grundfos
-                            .col-md-2.submenu-panels(data-parent=`dropdown${i}`)
+                            .col-md-3.submenu-panels(data-parent=`dropdown${i}`)
                               -for (let j = 0; j < item.data.length; j++)
                                 -let sub = item.data[j];
                                 div.submenu-panel(id=`panel-${i}-${j}`)
@@ -87,7 +86,10 @@ mixin Header()
                               h6 Business Sectors
                               p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
                               
-                             
+                              .read-more 
+                                a(href=`${item.link}`)
+                                  span|Read More
+                                  +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
                   else
                     li.nav-item
                       a.nav-link(href=item.link) #{item.title}

@@ -1,0 +1,58 @@
+.header {
+  .waterintake {
+    width: 100%;
+    object-fit: cover;
+    position: relative;
+    z-index: 1;
+  }
+}
+.waterintake-content {
+  padding: 30px 60px;
+  .h4 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+  }
+}
+.waterintake-links {
+  padding: 20px 60px;
+  .card {
+    cursor: pointer;
+    .card-body {
+      padding: 0 !important;
+
+      .waterintake-image {
+        img {
+          border-radius: 6px 6px 0 0;
+          width: 100%;
+          object-fit: cover;
+          position: relative;
+        }
+      }
+      .waterintake-title {
+        height: 50px !important;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding: 0px 10px;
+        span {
+          display: none;
+        }
+        &:hover {
+          span {
+            display: inline;
+            color: #1b0695;
+            font-weight: 600;
+          }
+        }
+      }
+
+      &:hover {
+        background: linear-gradient(
+          180deg,
+          rgb(253, 253, 253) 85%,
+          rgb(207, 223, 255)
+        );
+      }
+    }
+  }
+}
