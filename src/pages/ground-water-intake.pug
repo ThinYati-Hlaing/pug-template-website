@@ -1,0 +1,34 @@
+extends ../app
+
+block content
+    -let groundwater_image = [{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",id:1}, {img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",id:2},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",id:3},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",id:4},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",id:5}, {img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",id:6},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",id:7},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",id:8}]
+
+    section.header.position-relative
+        .image-wrapper.position-relative
+            +Img({path:'image/waterintake', name:'groundwaterhero.png', alt:'waterintake', className:'waterintake'})
+            .gradient-overlay
+            .overlay-text Ground Water Intake
+    section.business-sectors
+        a(href='/') Home >
+        a(href='/business-sectors.html')  Business Sectors  >
+        a(href='/pumpsandsystems.html')  Pump and Systems  >
+        a(href='/grundfos.html')  Grundfos >
+        a(href='/water-intake.html')  Water/Intake/Supply Transfer  > 
+        a(href='/ground-water-intake.html')  Ground Water Intake
+    section.waterintake-content 
+        .h4 Ground Water Intake
+        p Grundfos ensures that groundwater abstraction happens with the highest levels of energy optimization and resource sustainability, reflected in lower lifecycle costs.
+    section.waterintake-links
+        .row.w-100
+            each item in groundwater_image
+                .col-md-3.col-sm-4.col-8.mb-4 
+                    .card 
+                        .card-body
+                         a(href=`product.html?id=${item.id}` class="text-decoration-none text-dark")
+                            .waterintake-image 
+                                +Img(item.img)
+                            .waterintake-title.d-flex.justify-content-between.align-items-center
+                                h6= item.title
+                                span >>
+block additional-scripts
+    script(src='@scripts/app.js' type='module')

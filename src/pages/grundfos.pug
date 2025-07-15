@@ -3,8 +3,11 @@ extends ../app
 block content
     -let grundfos_image = [{img : {path:'image/grundfos',name:'content3.png',alt:'content3',className:"content1"}, title : "Water/ Intake/ Supply/ Transfer",link:"water-intake.html"}, {img : {path:'image/grundfos',name:'content1.png',alt:'content1',className:"content1"}, title : "Water Treatment",link:"water-intake.html"},{img : {path:'image/grundfos',name:'content2.png',alt:'content2',className:"content1"}, title : "Wastewater Treatment & reuse",link:"water-intake.html"},{img : {path:'image/grundfos',name:'content4.png',alt:'content4',className:"content4"}, title : "Industrial Heating",link:"water-intake.html"},{img : {path:'image/grundfos',name:'content8.png',alt:'content8',className:"content8"}, title : "Industrial Cooling",link:"water-intake.html"}, {img : {path:'image/grundfos',name:'content5.png',alt:'content5',className:"content5"}, title : "Maching",link:"water-intake.html"},{img : {path:'image/grundfos',name:'content8.png',alt:'content8',className:"content8"}, title : "Cleaning Process",link:"water-intake.html"},{img : {path:'image/grundfos',name:'content7.png',alt:'content7',className:"content7"}, title : "Process Fluid Transfer",link:"water-intake.html"}]
 
-    section.header 
-        +Img({path:'image/grundfos',name:"grundfoshero.png",alt:'grundfoshero',className:'grundofshero'})
+    section.header.position-relative
+        .image-wrapper.position-relative
+            +Img({path:'image/grundfos', name:'grundfoshero.png', alt:'grundfoshero', className:'grundofshero'})
+            .gradient-overlay
+            .overlay-text Grundfos
     section.business-sectors
         a(href='/') Home >
         a(href='/business-sectors.html')  Business Sectors  >
@@ -22,7 +25,9 @@ block content
                          a(href=item.link class="text-decoration-none text-dark")
                             .grundfos-image 
                                 +Img(item.img)
-                            h6(style="margin-top: 20px; margin-bottom: 20px;padding:0px 10px")= item.title
+                            .grundfos-title.d-flex.justify-content-between.align-items-center
+                                h6= item.title
+                                span >>
                                                    
 block additional-scripts
     script(src='@scripts/app.js' type='module')

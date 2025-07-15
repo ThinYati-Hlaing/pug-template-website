@@ -1,9 +1,33 @@
 extends ../app
 
 block content
-    .contact-wrapper.container
-        h3#title Water Intake Page
-        a.btn.btn-primary(href='/') go home page
-        a.btn.btn-primary(href='/about.html') go about page
+    -let waterintake_image = [{img : {path:'image/waterintake',name:'waterintake1.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",link:"ground-water-intake.html"}, {img : {path:'image/waterintake',name:'waterintake2.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",link:"ground-water-intake.html"},{img : {path:'image/waterintake',name:'waterintake3.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",link:"ground-water-intake.html"},{img : {path:'image/waterintake',name:'waterintake4.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",link:"ground-water-intake.html"}]
+
+    section.header.position-relative
+        .image-wrapper.position-relative
+            +Img({path:'image', name:'waterintake.png', alt:'waterintake', className:'waterintake'})
+            .gradient-overlay
+            .overlay-text Water/Intake/Supply Transfer
+    section.business-sectors
+        a(href='/') Home >
+        a(href='/business-sectors.html')  Business Sectors  >
+        a(href='/pumpsandsystems.html')  Pump and Systems  >
+        a(href='/grundfos.html')  Grundfos >
+        a(href='/grundfos.html')  Water/Intake/Supply Transfer
+    section.waterintake-content 
+        .h4 Water/Intake/Supply Transfer
+        p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
+    section.waterintake-links
+        .row.w-100
+            each item in waterintake_image
+                .col-lg-3.col-md-3.col-sm-4.col-8.mb-4 
+                    .card 
+                        .card-body
+                         a(href=item.link class="text-decoration-none text-dark")
+                            .waterintake-image 
+                                +Img(item.img)
+                            .waterintake-title.d-flex.justify-content-between.align-items-center
+                                h6= item.title
+                                span >>
 block additional-scripts
     script(src='@scripts/app.js' type='module')
