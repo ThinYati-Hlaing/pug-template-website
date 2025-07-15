@@ -1,12 +1,12 @@
 module.exports = {
   top_menu_data: [
-    { title: "Company", link: "/business-sectors.html" },
-    { title: "Contact", link: "/contact.html" },
+    { title: 'Company', link: '/business-sectors.html' },
+    { title: 'Contact', link: '/contactus.html' }
   ],
   second_menu_data: [
     {
-      title: "Business Sectors",
-      link: "/business-sectors.html",
+      title: 'Business Sectors',
+      link: '/business-sectors.html',
       data: [
         {
           title: 'Pumps & Systems',
@@ -136,7 +136,7 @@ module.exports = {
         }
       ]
     },
-    { title: 'News & Events', link: '/newsevent.html', data: [] },
+    { title: 'News & Events', link: '/sanpyabrochures.html', data: [] },
     { title: 'About Us', link: '/aboutus.html', data: [] }
   ]
 };

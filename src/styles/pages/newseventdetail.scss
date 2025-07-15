@@ -1,0 +1,148 @@
+.newseventdetail-wrapper {
+  width: 100%;
+  padding: 60px 0;
+    section.main-newsevent {
+      width: 100%;
+      height: 500px;
+      display: flex;
+      margin: 0px;
+       img.heroimage { 
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+    }
+ 
+
+  .newseventdetail-section {
+    margin: 0 auto;
+
+    .detail-article {
+      display: flex;
+      flex-direction: column;
+
+      .detail-image-text {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+        padding: 10px 0;
+
+        .detail-image {
+          flex: 0 0 40%;
+          border-radius: 8px;
+          width: 100%;
+          height: auto;
+        }
+
+        .detail-text {
+          flex: 1;
+          h4 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 50px;
+            margin-bottom: 10px;
+          }
+
+          .date {
+            display: block;
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 20px;
+          }
+
+          p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+          }
+
+          a {
+            margin-right: 10px;
+            i {
+              font-size: 1.2rem;
+            }
+          }
+        }
+      }
+    }
+
+    .other-news {
+      margin-top: 60px;
+      background-color: #F5F5F5;
+
+      h3 {
+        font-weight: 700;
+        text-align: center;
+        padding: 20px;
+        color: #3c3cac;
+      }
+
+      .news-cards {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(3, 1fr);
+
+        .news-card {
+          background: #fff;
+          border: 1px solid #eee;
+          display: flex;
+          flex-direction: column;
+           .news-card-text{
+
+            padding: 10px;
+           }
+
+          .news-image {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 15px;
+          }
+
+          h5 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+          }
+
+          p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
+          }
+
+          .date {
+            font-size: 0.85rem;
+            color: #999;
+            margin-bottom: 10px;
+          }
+
+          .read-more {
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: #000;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .detail-image-text {
+    flex-direction: column;
+
+    .detail-image {
+      flex: none;
+      width: 100%;
+    }
+  }
+
+  .news-cards {
+    grid-template-columns: 1fr;
+  }
+}

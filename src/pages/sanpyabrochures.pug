@@ -1,0 +1,59 @@
+extends ../app
+
+block content
+  .brochure-wrapper
+    section.main-brochure 
+      +Img({path:'image', name:"heroimage1.png", alt:'newsevent image', className:'brochure-image'})
+
+    .brochure-section.container
+      .brochure-header
+        h3 Sanpya Brochures
+        .brochure-content
+          p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.
+          .brochure-list
+            .brochure-item
+              .brochure-icon
+                +Img({path:'image/brochures', name:"brochureicon.svg", alt:'icon'})
+                span SanPya Pumps & Systems
+              .brochure-toggle +
+              .brochure-content-wrapper(style="display: none;")
+                ul
+                  li SanPya Brochures
+                  li SanPya Brochures
+                  li SanPya Brochures
+                  li SanPya Brochures
+                  li SanPya Brochures
+            
+            .brochure-item
+              .brochure-icon
+                +Img({path:'image/brochures', name:"brochureicon.svg", alt:'icon'})
+                span SanPya ACMV System Products
+              .brochure-toggle +
+              .brochure-content-wrapper(style="display: none;")
+                ul
+                  li SanPya Brochures
+                  li SanPya Brochures
+                  li SanPya Brochures
+            
+            .brochure-item
+              .brochure-icon
+                +Img({path:'image/brochures', name:"brochureicon.svg", alt:'icon'})
+                span SanPya Bulk Powder Handling
+              .brochure-toggle +
+              .brochure-content-wrapper(style="display: none;")
+                ul
+                  li SanPya Bulk Powder Handling
+                  li SanPya Bulk Powder Handling
+                  li SanPya Bulk Powder Handling
+            
+            .brochure-item
+              .brochure-icon
+                +Img({path:'image/brochures', name:"brochureicon.svg", alt:'icon'})
+                span SanPya Wastewater & Separation
+              .brochure-toggle +
+              .brochure-content-wrapper(style="display: none;")
+                ul
+                  li SanPya Brochures 
+                  li SanPya Brochures
+                  li SanPya Brochures
+    script(src='@scripts/brochure.js' type='module') 

@@ -1,0 +1,38 @@
+extends ../app
+
+block content
+
+  .newseventdetail-wrapper
+    section.main-newsevent
+      +Img({path:'image', name:"heroimage1.png", alt:'newsevent image', className:'heroimage'})
+    .newseventdetail-section.container 
+      .detail-article
+        .detail-image-text
+          +Img({path:'image/newsevent', name:"newsdetailimg.svg", alt:'image', className:'detail-image'})
+          .detail-text 
+            h4 Digital Transformation Accelerates Across Mechanical Industries
+            hr 
+            span.date 5 Jan 2025
+            p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagittis. 
+            p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagitt Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagittis. 
+            p Share Now :
+                a(href="#")
+                    +Img({path:'image/newsevent', name:"facebookicon.svg", alt:'Facebook', className:'social-icon'})
+                a(href="#")
+                    +Img({path:'image/newsevent', name:"vibericon.svg", alt:'Viber', className:'social-icon'})
+                a(href="#")
+                    +Img({path:'image/newsevent', name:"lineicon.svg", alt:'Line', className:'social-icon'})
+                a(href="#")
+                    +Img({path:'image/newsevent', name:"telegramicon.svg", alt:'Telegram', className:'social-icon'})
+
+      .other-news 
+        h3 Other News 
+        .news-cards
+          each val in [1,2,3]
+            .news-card
+              +Img({path:'image/newsevent', name:"newsimg1.svg", alt:'image', className:'news-image'})
+              .news-card-text 
+                h5 Top 5 Trends Transforming Mechanical And Machine Engineering In 2025
+                p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
+                p.date 5 Jan 2025
+                a.read-more(href="/newseventdetail") Read More →    
