@@ -8,7 +8,7 @@ document.querySelectorAll('.brochure-toggle').forEach(function (toggle) {
       content.style.display = 'block';
       toggle.innerHTML =
         '<img src="image/brochures/minus-icon.svg" alt="collapse">';
-    } else {
+    } else {   
       content.style.display = 'none';
       toggle.innerHTML =
         '<img src="image/brochures/plus-icon.svg" alt="expand">';
