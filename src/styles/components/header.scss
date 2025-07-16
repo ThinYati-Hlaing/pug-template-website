@@ -1,6 +1,10 @@
 header {
   // height: 60px;
   .top-header-bar {
+    nav {
+      padding-left: 30px;
+      padding-right: 30px;
+    }
     background: linear-gradient(
       180deg,
       rgb(109, 119, 127),
@@ -14,48 +18,46 @@ header {
     position: absolute; // or fixed if sticky
     z-index: 1000; // make sure it's above the slider
     width: 100%;
-    .container {
-      padding: 0 !important;
-      .top-header-menu {
-        list-style-type: none;
+    padding: 0 !important;
+    .top-header-menu {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 20px;
+
+      li {
+        margin-bottom: -15px;
         padding: 0;
-        margin: 0;
-        display: flex;
-        gap: 20px;
-
-        li {
-          margin-bottom: -15px;
-          padding: 0;
-          .language-changer {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 4px;
-            margin-top: 4px;
-            // padding: 2px 4px;
-            // border: 1px solid #fff;
-            // border-radius: 4px;
-          }
-        }
-
-        a {
-          text-decoration: none;
-          color: #fff;
-          font-size: 13px;
-
-          &:hover {
-            text-decoration: underline;
-            text-underline-offset: 5px;
-            color: #1b0695;
-          }
+        .language-changer {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 4px;
+          margin-top: 4px;
+          // padding: 2px 4px;
+          // border: 1px solid #fff;
+          // border-radius: 4px;
         }
       }
 
-      .border-line {
-        width: 60%;
-        height: 2px;
-        background-color: #fff;
+      a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 13px;
+
+        &:hover {
+          text-decoration: underline;
+          text-underline-offset: 5px;
+          color: #1b0695;
+        }
       }
+    }
+
+    .border-line {
+      width: 60%;
+      height: 2px;
+      background-color: #fff;
     }
   }
   .navbar {
@@ -114,6 +116,20 @@ header {
   .submenu-panel2,
   .submenu-panel3 {
     display: none;
+  }
+}
+.submenu-panels4 {
+  .read-more {
+    a {
+      text-decoration: none;
+      background: linear-gradient(to right, #1b0695, #7b65ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      // For better cross-browser support
+      background-clip: text;
+      color: transparent;
+    }
   }
 }
 #search-icon {

@@ -24,7 +24,7 @@ readMoreButtons.forEach((current, index, array) => {
   });
 
   tl.to(button, {
-    width: "261.119px",
+    width: "auto",
     duration: 0.5,
     // ease: Elastic.easeOut.config(1, 0.3),
     ease: "linear",

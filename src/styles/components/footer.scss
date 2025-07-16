@@ -1,8 +1,15 @@
 .footer-container {
   background: linear-gradient(to right, #e0f9ff, #c9d6ff);
-  .container {
+  width: 100%;
+
+  .row {
+    margin: 0 !important;
+    padding-left: 40px;
+    padding-right: 40px;
+
     .left-col {
-      margin-left: 30px !important;
+      // margin-left: 30px !important;
+      margin-top: 40px;
       .content {
         .link-container {
           line-height: 2rem;
@@ -16,6 +23,7 @@
     .middle-col {
       padding: 0px 20px;
       border-right: 1px solid #d4d4d4;
+      margin-top: 40px;
       .content {
         .link-container {
           line-height: 2rem;
@@ -27,7 +35,7 @@
       }
     }
     .right-col {
-      margin-left: 30px !important;
+      // margin-left: 30px !important;
       .content {
         .link-container {
           line-height: 2rem;
@@ -40,6 +48,7 @@
       }
     }
   }
+
   h6 {
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;

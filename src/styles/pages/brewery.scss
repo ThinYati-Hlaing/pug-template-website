@@ -1,0 +1,30 @@
+.industries-content-link {
+  margin-bottom: 8px;
+  .d-flex {
+    border: 1px solid #d4d4d4;
+    border-radius: 6px;
+    h6 {
+      margin: 0 !important;
+    }
+    .arrow {
+      margin-right: 10px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.5s ease;
+    }
+  }
+  &:hover {
+    .d-flex {
+      background: linear-gradient(
+        180deg,
+        rgb(253, 253, 253) 75%,
+        rgb(207, 223, 255)
+      );
+    }
+
+    .arrow {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+}
