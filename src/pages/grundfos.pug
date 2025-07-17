@@ -6,15 +6,18 @@ block content
     section.header.position-relative
         .image-wrapper.position-relative
             +Img({path:'image/grundfos', name:'grundfoshero.png', alt:'grundfoshero', className:'grundofshero'})
-            .gradient-overlay
-            .overlay-text Grundfos
+            //- .gradient-overlay
+            //-     .overlay-text Grundfos
     section.business-sectors
-        a(href='/') Home >
-        a(href='/business-sectors.html')  Business Sectors  >
-        a(href='/pumpsandsystems.html')  Pump and Systems  >
+        a(href='/') Home 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/business-sectors.html')  Business Sectors  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/pumpsandsystems.html')  Pump and Systems  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
         a(href='/grundfos.html')  Grundfos
     section.grundfos-content 
-        .h4 Grundfos
+        h3 Grundfos
         p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
     section.grundfos-links
         .row.w-100
@@ -27,7 +30,7 @@ block content
                                 +Img(item.img)
                             .grundfos-title.d-flex.justify-content-between.align-items-center
                                 h6= item.title
-                                span >>
+                                +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
                                                    
 block additional-scripts
     script(src='@scripts/app.js' type='module')

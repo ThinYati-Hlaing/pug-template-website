@@ -35,8 +35,11 @@
       }
     }
     .right-col {
-      // margin-left: 30px !important;
+      h6 {
+        margin-left: 30px;
+      }
       .content {
+        margin-left: 30px;
         .link-container {
           line-height: 2rem;
           a {

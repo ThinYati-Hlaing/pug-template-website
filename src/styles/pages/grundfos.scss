@@ -20,7 +20,7 @@
     height: 100%;
     background: linear-gradient(
       to right,
-      rgba(255, 255, 255, 0.95),
+      rgba(255, 255, 255, 0.95) 15%,
       rgba(255, 255, 255, 0.1),
       rgba(255, 255, 255, 0)
     );
@@ -31,18 +31,19 @@
     top: 60%;
     left: 50px;
     transform: translateY(-50%);
-    font-size: 1.5rem;
-    font-weight: bold;
+    font-size: 32px;
+    font-weight: 600;
     color: #000;
     z-index: 2;
   }
 }
 .grundfos-content {
+  background-image: "../../assets/img/image/drawing.png";
   padding: 30px 60px;
-  .h4 {
+  h3 {
     text-align: center;
     margin-bottom: 30px;
-    font-weight: 700;
+    font-weight: 600;
   }
 }
 .grundfos-links {
@@ -51,7 +52,6 @@
     cursor: pointer;
     .card-body {
       padding: 0 !important;
-
       .grundfos-image {
         img {
           border-radius: 6px 6px 0 0;
@@ -65,14 +65,12 @@
         margin-top: 10px;
         margin-bottom: 10px;
         padding: 0px 10px;
-        span {
+        .viewmore {
           display: none;
         }
         &:hover {
-          span {
+          .viewmore {
             display: inline;
-            color: #1b0695;
-            font-weight: 600;
           }
         }
       }

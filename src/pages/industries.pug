@@ -5,17 +5,17 @@ block content
 
     section.header.position-relative
         .image-wrapper.position-relative
-            +Img({path:'image', name:'industries.png', alt:'industries', className:'industries'})
+            +Img({path:'image/heroimage', name:'industries.png', alt:'industries', className:'industries'})
             .gradient-overlay
             .overlay-text Industries
-    section.business-sectors.d-flex.gap-4
+    section.business-sectors.d-flex.gap-2
         a(href='/') Home 
         +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
         a(href='/industries.html')  Industries
     section.industries-content
         .row.w-100
             .col-md-4
-                h4  Industries that we focused
+                h3  Industries that we focused
             .col-md-8
                 .industries-list
                     p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
@@ -23,17 +23,15 @@ block content
     section.industries-link 
         .row.justify-content-center.align-items-center
                 each item in industries_image
-                  .col-lg-3.col-sm-4.col-6
+                  .col-lg-3.col-sm-4.col-6.p-2.industries-card
                     .card 
-                        .card-body 
-                          +Img(item.img)
-                          .gradient-border-wrapper
-                            .industries-title
-                                .d-flex.justify-content-between.align-items-center.item-title
-                                    h5= item.title
+                        +Img(item.img)
+                        .intro-wrapper
+                            .intro
+                                .d-flex.justify-content-between.align-items-center
+                                    h5=item.title
                                     +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
-                                    +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow2'})
-
+                                    +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
                                 p(style="margin-top: 10px; margin-bottom: 0px;display:column")= item.body
                                 button.read-more-button
                                     span Read More                  

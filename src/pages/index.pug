@@ -3,6 +3,7 @@ extends ../app
 block content
     -let rate_other_pages = [{img : {path:'icons',name:'solution1.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'icons',name:'solution2.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'icons',name:'solution3.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'icons',name:'solution4.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
     -let latest_news = [{img : {path:'image',name:'latestnews3.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews1.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews2.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
+    -let industries_image = [{img : {path:'image/industries',name:'industries1.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries2.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries3.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries4.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries5.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries6.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries7.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries8.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries9.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries10.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries11.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries12.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
     
     .home-page
         section.slider-container.mb-0
@@ -22,13 +23,29 @@ block content
                 .div 
                     p.text-history 
                         | Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. 
-        section.industries 
-            h3.industries-title.text-center 
-                | Industries We Served
-            .d-flex.justify-content-center.align-items-center
-                .div Hello1
-                .div Hello2  
-                .div Hello3 
+        //- section.industries 
+        //-     h3.industries-title.text-center 
+        //-         | Industries We Served
+        //-     .d-flex.justify-content-center.align-items-center
+        //-         .div Hello1
+        //-         .div Hello2  
+        //-         .div Hello3  
+        section.industries-link 
+            h3 Industries We Served
+            .row.justify-content-center.align-items-center
+                each item in industries_image
+                  .col-lg-3.col-sm-4.col-6.p-2.industries-card
+                    .card 
+                        +Img(item.img)
+                        .intro-wrapper
+                            .intro
+                                .d-flex.justify-content-between.align-items-center
+                                    h5=item.title
+                                    +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
+                                    +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
+                                p(style="margin-top: 10px; margin-bottom: 0px;display:column")= item.body
+                                button.read-more-button
+                                    span Read More         
         section.engineering-solutions
             .d-flex.justify-content-center.align-items-center
                 h3 Enginnering Solutions For All Business Sectors

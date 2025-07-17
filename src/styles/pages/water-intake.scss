@@ -8,11 +8,6 @@
 }
 .waterintake-content {
   padding: 30px 60px;
-  .h4 {
-    text-align: center;
-    margin-bottom: 30px;
-    font-weight: 700;
-  }
 }
 .waterintake-links {
   padding: 20px 60px;
@@ -34,11 +29,11 @@
         margin-top: 10px;
         margin-bottom: 10px;
         padding: 0px 10px;
-        span {
+        .viewmore {
           display: none;
         }
         &:hover {
-          span {
+          .viewmore {
             display: inline;
             color: #1b0695;
             font-weight: 600;

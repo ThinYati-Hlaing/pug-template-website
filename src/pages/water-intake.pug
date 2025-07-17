@@ -5,17 +5,21 @@ block content
 
     section.header.position-relative
         .image-wrapper.position-relative
-            +Img({path:'image', name:'waterintake.png', alt:'waterintake', className:'waterintake'})
+            +Img({path:'image/heroimage', name:'waterintake.png', alt:'pumpsandsystem', className:'pumpsandsystem'})
             .gradient-overlay
-            .overlay-text Water/Intake/Supply Transfer
-    section.business-sectors
-        a(href='/') Home >
-        a(href='/business-sectors.html')  Business Sectors  >
-        a(href='/pumpsandsystems.html')  Pump and Systems  >
-        a(href='/grundfos.html')  Grundfos >
+                .overlay-text Water Intake / Supply / Transfer
+    section.business-sectors.d-flex.gap-2
+        a(href='/') Home 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/business-sectors.html')  Business Sectors  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/pumpsandsystems.html')  Pump and Systems  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/grundfos.html')  Grundfos 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
         a(href='/grundfos.html')  Water/Intake/Supply Transfer
     section.waterintake-content 
-        .h4 Water/Intake/Supply Transfer
+        h3 Water/Intake/Supply Transfer
         p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
     section.waterintake-links
         .row.w-100
@@ -28,6 +32,6 @@ block content
                                 +Img(item.img)
                             .waterintake-title.d-flex.justify-content-between.align-items-center
                                 h6= item.title
-                                span >>
+                                +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
 block additional-scripts
     script(src='@scripts/app.js' type='module')

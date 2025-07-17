@@ -5,18 +5,23 @@ block content
 
     section.header.position-relative
         .image-wrapper.position-relative
-            +Img({path:'image/waterintake', name:'groundwaterhero.png', alt:'waterintake', className:'waterintake'})
+            +Img({path:'image/heroimage', name:'groundwaterintake.png', alt:'pumpsandsystem', className:'pumpsandsystem'})
             .gradient-overlay
-            .overlay-text Ground Water Intake
-    section.business-sectors
-        a(href='/') Home >
-        a(href='/business-sectors.html')  Business Sectors  >
-        a(href='/pumpsandsystems.html')  Pump and Systems  >
-        a(href='/grundfos.html')  Grundfos >
-        a(href='/water-intake.html')  Water/Intake/Supply Transfer  > 
+                h3.overlay-text  Ground Water Intake
+    section.business-sectors.d-flex.gap-2
+        a(href='/') Home 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/business-sectors.html')  Business Sectors  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/pumpsandsystems.html')  Pump and Systems  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/grundfos.html')  Grundfos 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
+        a(href='/water-intake.html')  Water/Intake/Supply Transfer  
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'}) 
         a(href='/ground-water-intake.html')  Ground Water Intake
     section.waterintake-content 
-        .h4 Ground Water Intake
+        h3 Ground Water Intake
         p Grundfos ensures that groundwater abstraction happens with the highest levels of energy optimization and resource sustainability, reflected in lower lifecycle costs.
     section.waterintake-links
         .row.w-100
@@ -29,6 +34,6 @@ block content
                                 +Img(item.img)
                             .waterintake-title.d-flex.justify-content-between.align-items-center
                                 h6= item.title
-                                span >>
+                                +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
 block additional-scripts
     script(src='@scripts/app.js' type='module')

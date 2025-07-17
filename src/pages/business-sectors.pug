@@ -8,13 +8,14 @@ block content
         //- a.btn.btn-primary(href='/about.html') go about page
     section.header 
         +Img({path:'image',name:"business-sectors.png",alt:'hero image 1',className:'heroimage'})
-    section.business-sectors
-        a(href='/') Home >
+    section.business-sectors.d-flex.gap-2
+        a(href='/') Home 
+        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
         a(href='/') Business Sectors
     section.business-sectors-content 
         .row.w-100
             .col-md-4        
-                h4 Engineering Solutions for all business sectors
+                h3 Engineering Solutions for all business sectors
             .col-md-8
                 p We distribute industrial products of Grundfos, Netzsch, Sera dosing, Yamada, WAMGROUP equipment, Eurovent Blower and Wolter fan.
                 p As an authorized distributor of multiple industrial products, our business sectors are grouped as below which related to available core principal products that can offer optimum performance and engineering solutions for continuous developing local industry.
