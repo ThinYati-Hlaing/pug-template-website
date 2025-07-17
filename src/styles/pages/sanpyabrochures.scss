@@ -1,17 +1,18 @@
 .brochure-wrapper {
   width: 100%;
   padding: 60px 0;
-    section.main-brochure {
+
+  section.main-brochure-media {
+    width: 100%;
+    height: 500px;
+    display: flex;
+
+    img.brochure-image {
       width: 100%;
-      height: 500px;
-      display: flex;
-      margin: 0px;
-       img.brochure-image { 
-        width: 100%;
-        height: auto;
-        position: relative;
-      }
+      height: auto;
+      position: relative;
     }
+  }
 
   .brochure-section {
     max-width: 1200px;
@@ -27,17 +28,17 @@
       h3 {
         font-size: 24px;
         font-weight: 700;
-        flex: 0 0 auto; // keeps h3 fixed
+        flex: 0 0 auto; // keeps h3 fixed width
       }
 
       .brochure-content {
         flex: 1;
         display: flex;
         flex-direction: column;
-        align-items: flex-start; // left align inside content
+        align-items: flex-start;
         max-width: 800px;
 
-        p {
+        p { 
           font-size: 1rem;
           line-height: 1.7;
           color: #555;
@@ -49,11 +50,18 @@
           border-top: 1px solid #ddd;
 
           .brochure-item {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+            // display: flex;
+            // align-items: center;
+            // justify-content: space-between;
             padding: 20px 0;
-            border-bottom: 1px solid #ddd;
+            // border-bottom: 1px solid #ddd;
+             .brochure-item-wrapper{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 20px 0; 
+                border-bottom: 1px solid #ddd;
+             }
 
             .brochure-icon {
               display: flex;
@@ -68,13 +76,101 @@
               span {
                 font-size: 1rem;
                 color: #333;
+                font-weight: 500;
               }
             }
 
             .brochure-toggle {
-              font-size: 20px;
               cursor: pointer;
-              color: #333;
+
+              img {
+                width: 18px;
+                height: 18px;
+              }
+            }
+          }
+
+          // 👉 Panel that expands under each item
+          .brochure-panel {
+            display: none; // hidden by default
+            margin-top: 10px;
+
+            &.active {
+              display: block;
+            }
+
+            .brochure-panel-header {
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              margin-bottom: 20px;
+
+              img {
+                width: 24px;
+                height: 24px;
+              }
+
+              span {
+                font-weight: bold;
+                color: #1A237E;
+                font-size: 1.1rem;
+              }
+            }
+
+            .brochure-panel-content {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 20px;
+              padding: 10px 0;
+            }
+
+            .brochure-thumb {
+              flex: 0 0 calc(33.333% - 20px);
+              background: #f2f1fc;
+              display: flex;
+              align-items: center;
+              border-radius: 6px;
+              transition: box-shadow 0.3s ease;
+
+              &:hover {
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+              }
+
+              img {
+                width: 100px;
+                height: auto;
+                border-radius: 4px;
+              }
+
+              .thumb-content {
+                display: flex;
+                flex-direction: column;
+                margin-left: 15px;
+                gap: 40px;
+ 
+                .title {
+                  font-size: 0.95rem;
+                  color: #1A237E;
+                  margin-bottom: 10px;
+                  font-weight: 600;
+                }
+
+                .brochure-actions {
+                  display: flex;
+                  gap: 15px;
+
+                  i {
+                    font-size: 1rem;
+                    color: #333;
+                    cursor: pointer;
+                    transition: color 0.2s;
+
+                    &:hover {
+                      color: #1A237E;
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -83,7 +179,7 @@
   }
 }
 
-// Responsive tweak
+// ✅ Responsive tweaks
 @media (max-width: 768px) {
   .brochure-header {
     flex-direction: column;
@@ -93,5 +189,9 @@
 
   .brochure-content {
     width: 100%;
+  }
+
+  .brochure-panel .brochure-thumb {
+    flex: 0 0 100%;
   }
 }

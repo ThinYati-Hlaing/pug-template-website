@@ -93,7 +93,7 @@ module.exports = {
     },
     {
       title: 'Brochres',
-      link: '/brochures.html',
+      link: '/brochuremedia.html',
       data: [
         {
           title: 'Sanpya Brochres',
