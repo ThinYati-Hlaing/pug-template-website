@@ -1,19 +1,22 @@
-// Toggle brochure content for each item
-document.querySelectorAll('.brochure-toggle').forEach(function (toggle) {
-  const content = toggle.parentElement.querySelector(
-    '.brochure-content-wrapper'
-  );
-  toggle.addEventListener('click', function () {
-    if (content.style.display === 'none' || content.style.display === '') {
-      content.style.display = 'block';
-      toggle.innerHTML =
-        '<img src="image/brochures/minus-icon.svg" alt="collapse">';
-    } else { 
-      content.style.display = 'none';
-      toggle.innerHTML =
-        '<img src="image/brochures/plus-icon.svg" alt="expand">';
-    }
+// src/scripts/brochure.js
+
+import plusIcon from '../assets/img/image/brochures/plus-icon.svg';
+import minusIcon from '../assets/img/image/brochures/minus-icon.svg';
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.brochure-item').forEach((item) => {
+    const toggleBtn = item.querySelector('.brochure-toggle');
+    const toggleImg = toggleBtn?.querySelector('img');
+    const panel = item.querySelector('.brochure-panel');
+
+    if (!toggleBtn || !toggleImg || !panel) return;
+
+    // Set initial icon
+    toggleImg.src = plusIcon;
+
+    toggleBtn.addEventListener('click', () => {
+      const isOpen = panel.classList.toggle('active');
+      toggleImg.src = isOpen ? minusIcon : plusIcon;
+    });
   });
-  // Set initial icon
-  toggle.innerHTML = '<img src="image/brochures/plus-icon.svg" alt="expand">';
 });

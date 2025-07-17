@@ -50,6 +50,10 @@ module.exports = {
         generator: {
           filename: 'assets/fonts/[name][ext][query]'
         }
+      },
+      {
+        test: /\.(png|jpe?g|gif|svg)$/i,
+        type: 'asset/resource'
       }
     ]
   },

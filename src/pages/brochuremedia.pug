@@ -1,0 +1,28 @@
+extends ../app
+
+block content
+  .section.brochure-media
+    section.main-brochure 
+        +Img({path:'image', name:"heroimage1.png", alt:'brochure hero image', className:'brochure-image'})
+    .brochure-section
+        .col-md-4 
+          h2 Media and download 
+        .col-md-8
+          .brochure-content-right
+            p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.
+            p The sole purpose is for general information of a single product and its application in related industrial sector or research field, or results concerning of specific material, look at available media service offered in below categories.
+            p Please often visit for continuous updates of industrial technologies, development of new products to fulfill challenges and demands of today’s industries, production facilities and building new projects.
+
+            .brochure-list
+              each item in ['SanPya Brochures', 'Product Brochures', 'Industry Brochures']
+                .brochure-card 
+                  .brochure-thumb
+                    +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
+                  .brochure-content
+                    .brochure-contentwrapper 
+                      .brochure-icon
+                        +Img({path:'image/brochures', name:"brochureicon.svg", alt:'Brochure icon'})
+                      h3= item 
+                  .hover-overlay  
+                    span View Details 
+                    img.arrow(src='../assets/img/icons/arrow.svg', alt='arrow icon')
