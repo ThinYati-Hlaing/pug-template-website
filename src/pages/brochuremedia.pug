@@ -5,7 +5,7 @@ block content
     section.main-brochure 
         +Img({path:'image', name:"heroimage1.png", alt:'brochure hero image', className:'brochure-image'})
     .brochure-section
-        .col-md-4 
+        .col-md-4
           h2 Media and download 
         .col-md-8
           .brochure-content-right
@@ -16,13 +16,14 @@ block content
             .brochure-list
               each item in ['SanPya Brochures', 'Product Brochures', 'Industry Brochures']
                 .brochure-card 
-                  .brochure-thumb
+                  .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-content
                     .brochure-contentwrapper 
                       .brochure-icon
                         +Img({path:'image/brochures', name:"brochureicon.svg", alt:'Brochure icon'})
                       h3= item 
-                  .hover-overlay  
-                    span View Details 
+                  .hover-overlay   
+                    span      
+                    a(href='/sanpyabrochures.html')                  
                     img.arrow(src='../assets/img/icons/arrow.svg', alt='arrow icon')
