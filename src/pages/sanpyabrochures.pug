@@ -5,7 +5,7 @@ block content
     section.main-brochure
       +Img({path:'image', name:"heroimage1.png", alt:'brochure hero image', className:'brochure-image'})
 
-    .brochure-section.container 
+    .brochure-section.container
       .brochure-header
         h3 Sanpya Brochures
         .brochure-content
@@ -22,14 +22,14 @@ block content
 
                 .brochure-panel
                   .brochure-panel-content
-                    each val in [1,2,3,4,5,6] 
+                    each val in [1,2,3,4,5,6]  
                       .brochure-thumb
                         +Img({path:'image/brochures', name:"sanpyapump.svg", alt:'Brochure PDF'})
                         .thumb-content
                           span.title SanPya Brochures
                           .brochure-actions
-                            i.fa.fa-eye
-                            i.fa.fa-download
+                            +Img({path:'image/brochures', name:"eyeicon.svg", alt:'Brochure icon'})
+                            +Img({path:'image/brochures', name:"download.svg", alt:'Brochure icon'})
 
 block additional-scripts
   script(type='module' src='@scripts/brochure.js')

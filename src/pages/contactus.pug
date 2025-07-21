@@ -14,35 +14,54 @@ block content
         .contact-form
           // Left side form
           .form-left
-            label(for="name") Name
-            input#name(type="text" placeholder="Your Name")
+            form(action="/contact" method="POST")
+              //- .form-group
+              //-   label.input-label(for="name")
+              //-     | Name
+              //-     span.required *
+              //-   input#name(type="text" name="name" required) 
 
-            label(for="email") Email  
-            input#email(type="email" placeholder="Your Email")
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="name" required)
+                    label(for="name") Name
+                      span.required * 
+              
+                  
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="email" required)
+                    label(for="email") Email
+                      span.required * 
 
-            label(for="phone") Phone Number
-            input#phone(type="tel" placeholder="Your Phone Number")
+              .form-group  
+                .input-wrapper
+                    input#name(type="text" name="phone" required)
+                    label(for="phone") Phone
+                      span.required * 
+ 
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="message" required)
+                    label(for="message") message
+                      span.required * 
+                      
+              button.btn-send(type="submit") 
+                span.gradient-text Sent 
 
-            label(for="find-us") How did you find us?
-            select#find-us
-              option(value="" disabled selected) Select an option
-              option(value="google") Google Search
-              option(value="referral") Referral
-              option(value="social") Social Media
-              option(value="other") Other 
-
-            button(type="submit") Send
-
-          
           .form-right
            .contact-info
-            .country 
-              +Img({path:'image',name:"myanmarIcon.svg",alt:'Myanmar Icon',className:'flag'}) 
-              span Myanmar
+            .country(data-country="myanmar")
+              .country-map  
+                +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
+                +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
+                span Myanmar
 
-            .country
-              +Img({path:'image',name:"cambodia.svg",alt:'Myanmar Icon',className:'flag'}) 
-              span Cambodia
+            .country(data-country="cambodia")
+              .country-map 
+                +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
+                +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
+                span Cambodia
 
             // Google Map embed 
            iframe(
@@ -56,8 +75,9 @@ block content
         // Contact Details Block
         .contact-details
             .details-left
-                .detail-item
-                    +Img({path:'image',name:"myanicon.svg",alt:'Myanmar Icon',className:'flag'}) 
+              p Myanmar
+                .detail-item  
+                    +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
                     span No.99, Room(2-D),99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
                 .detail-item
                     +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
@@ -66,12 +86,15 @@ block content
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
             .details-right 
+               p Cambodia 
                 .detail-item
-                    +Img({path:'image',name:"cambodiaicon.svg",alt:'Cambodia Icon',className:'flag'}) 
+                    +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
                     span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
-                .detail-item
+                .detail-item 
                     +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
                     span  +95 8630 816230, +95 8630 816230 
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
+block additional-scripts
+  script(type='module' src='@scripts/aboutus.js')
