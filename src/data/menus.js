@@ -97,7 +97,7 @@ module.exports = {
       data: [
         {
           title: 'Sanpya Brochres',
-          link: '/',
+          link: '/sanpyabrochures.html',
           subData: [
             { title: 'SanPya Pumps & Systems', link: '/pumpsandsystems.html' },
             { title: 'SanPya ACMV System Products', link: '/acmv.html' },
@@ -132,11 +132,11 @@ module.exports = {
               link: '/bulkpowderhandling.html'
             },
             { title: 'SanPya Wastewater & Separatioin', link: '/' }
-          ]
+          ] 
         }
       ]
     },
-    { title: 'News & Events', link: '/sanpyabrochures.html', data: [] },
+    { title: 'News & Events', link: '/newsevent.html', data: [] },
     { title: 'About Us', link: '/aboutus.html', data: [] }
   ]
 };

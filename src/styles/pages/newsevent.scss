@@ -289,11 +289,29 @@
   .news-card {
     background: #fff;
     border: 1px solid #eee;
-    // padding: 20px;
     display: flex;
-    flex-direction: column; // Ensure column layout
+    flex-direction: column; 
     .news-card-text{
       padding: 10px; 
+    }
+    .news-card-box{
+         &:hover {
+
+    .hover-overlay {
+      opacity: 1;  
+      visibility: visible;
+      bottom: 20px;
+    }
+
+    span { 
+      background: linear-gradient(90deg, #1B0695, #7B65FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+
     }
 
     .news-image {
@@ -319,7 +337,7 @@
       font-size: 0.85rem;
       color: #999;
       margin-bottom: 10px;
-      display: flex;         // Make date and read-more flex
+      display: flex;         
       flex-direction: column;
       gap: 0;
     }
