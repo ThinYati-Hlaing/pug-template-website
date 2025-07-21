@@ -1,11 +1,7 @@
 .industries-content {
   padding: 40px;
-  h3 {
-    font-weight: 600;
-  }
 }
 .industries-link {
-  padding: 0 40px;
   .row {
     margin: 0;
     justify-content: center;
@@ -16,123 +12,36 @@
       padding: 0 !important;
     }
   }
-  // .card {
-  //   position: relative;
-  //   border: none;
-  //   .card-body {
-  //     img {
-  //       border-radius: 4px;
-  //     }
-  //     .gradient-border-wrapper {
-  //       overflow: hidden;
-
-  //       .industries-title {
-  //         position: absolute;
-  //         top: 80%;
-  //         left: 50%;
-  //         transform: translate(-50%, -50%);
-  //         transition: all 0.3s ease;
-  //         transform-origin: bottom;
-  //         width: 80%;
-  //         padding: 10px 10px;
-  //         height: 55px;
-  //         background-color: rgba(224, 223, 223, 0.7);
-  //         border-radius: 8px;
-  //         cursor: pointer;
-  //         &::before {
-  //           content: "";
-  //           position: absolute;
-  //           top: 0;
-  //           left: 0;
-  //           right: 0;
-  //           bottom: 0;
-  //           padding: 1.5px; // border thickness
-  //           border-radius: inherit;
-  //           background: linear-gradient(to right, #e0f9ff, #0026a5);
-  //           -webkit-mask: linear-gradient(#fff 0 0) content-box,
-  //             linear-gradient(#fff 0 0);
-  //           -webkit-mask-composite: xor;
-  //           mask-composite: exclude;
-  //           z-index: -1;
-  //         }
-  //         .industriesarrow1 {
-  //           display: block;
-  //         }
-  //         .industriesarrow2 {
-  //           display: none;
-  //         }
-  //         h5 {
-  //           margin-bottom: 0;
-  //           color: #ffffff;
-  //         }
-  //         p,
-  //         .read-more-button {
-  //           opacity: 0;
-  //           visibility: hidden;
-  //           transition: opacity 0.3s ease;
-  //         }
-  //         p {
-  //           font-size: 14px;
-  //         }
-  //         .read-more-button {
-  //           margin-top: 10px;
-  //           border: 1px solid #c9c4c4;
-  //           border-radius: 6px;
-  //           background: linear-gradient(to right, #e0f9ff, #c9d6ff);
-  //           text-align: center;
-  //           width: 100%;
-  //           padding: 8px 0;
-  //           span {
-  //             background: linear-gradient(to right, #1b0695, #7b65ff);
-  //             -webkit-background-clip: text;
-  //             -webkit-text-fill-color: transparent;
-
-  //             // For better cross-browser support
-  //             background-clip: text;
-  //             color: transparent;
-  //           }
-  //         }
-  //         &:hover {
-  //           top: 50%;
-  //           height: 185px;
-  //           transition: all 0.3s ease;
-  //           h5 {
-  //             background: linear-gradient(to right, #1b0695, #7b65ff);
-  //             -webkit-background-clip: text;
-  //             -webkit-text-fill-color: transparent;
-
-  //             // For better cross-browser support
-  //             background-clip: text;
-  //             color: transparent;
-  //           }
-  //           .industriesarrow1 {
-  //             display: none;
-  //           }
-  //           .industriesarrow2 {
-  //             display: block;
-  //           }
-  //           p,
-  //           .read-more-button {
-  //             opacity: 1;
-  //             visibility: visible;
-  //           }
-  //         }
-  //       }
-  //     }
-  //   }
-  // }
   .industries-card {
     display: flex; // Fixed
 
     .card {
       margin: 10px;
       overflow: hidden;
+      width: 100%;
+      .image-wrapper {
+        position: relative;
+      }
+
       .solution1,
       .solution2,
       .solution3,
       .solution4 {
         min-height: 230px;
         object-fit: cover;
+        width: 100%;
+      }
+      .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.01) 65%,
+          rgba(0, 0, 0, 1) 100%
+        );
       }
 
       .intro-wrapper {
@@ -147,27 +56,44 @@
           bottom: 5px;
           border-radius: 10px;
           transition: 0.3s;
-          margin: 0 4px;
+          margin: 5px 10px;
           z-index: 0;
 
           // ✅ Gradient border with transparent border
-          border: 2px solid transparent;
-          background: linear-gradient(
-                rgba(224, 223, 223, 0.7),
-                rgba(224, 223, 223, 0.9)
-              )
-              padding-box,
-            linear-gradient(90deg, #e0f9ff 75%, #0026a5) border-box;
-          background-clip: padding-box, border-box;
+          border: 2px solid #0026a5;
+          background: rgb(255, 255, 255, 0.3);
           .d-flex {
             margin-top: 14px;
           }
           p,
-          .read-more-button,
-          .industriesarrow2 {
+          .read-more-button {
             visibility: hidden;
             opacity: 0;
             transition: opacity 0.3s ease, visibility 0.3s ease;
+            line-height: 30px;
+          }
+          .arrow-wrapper {
+            position: relative;
+            width: 24px;
+            height: 24px;
+
+            .industriesarrow1,
+            .industriesarrow2 {
+              position: absolute;
+              top: 0;
+              left: 0;
+              transition: opacity 0.3s ease;
+            }
+
+            .industriesarrow1 {
+              opacity: 1;
+              visibility: visible;
+            }
+
+            .industriesarrow2 {
+              opacity: 0;
+              visibility: hidden;
+            }
           }
           .read-more-button {
             width: 100%;
@@ -193,21 +119,25 @@
         cursor: pointer;
 
         .intro {
-          height: 220px;
+          height: 210px;
+          background: rgb(255, 255, 255, 0.7);
         }
-
         .intro p,
-        .intro .read-more-button,
-        .intro .industriesarrow2 {
+        .intro .read-more-button {
           visibility: visible;
           opacity: 1;
           font-size: 14px;
         }
-
-        .intro .industriesarrow1 {
-          visibility: hidden;
+        .industriesarrow1 {
           opacity: 0;
+          visibility: hidden;
         }
+
+        .industriesarrow2 {
+          opacity: 1;
+          visibility: visible;
+        }
+
         .intro .d-flex {
           margin-top: 4px;
         }

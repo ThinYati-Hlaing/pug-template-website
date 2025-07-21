@@ -9,77 +9,75 @@ block content
         section.slider-container.mb-0
             +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'heroimage'})
         section.info-section.d-flex.justify-content-center.align-items-center
-            .info
-                p.text-center
-                | Sanpya Engineering Alliance Co., Ltd is founded in January 2015. In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. The name "Sanpya" is well established within the short time in local market because of our solution based products supply, strong engineering ethic and commitment aimed to benefit of our customers and optimum performance of their respective productions and facilities. Sanpya is a local company, multiple products distributor in Myanmar market and especially well known in various industrial fields.
+            .container.info
+                p
+                    | Sanpya Engineering Alliance Co., Ltd is founded in January 2015. In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. The name "Sanpya" is well established within the short time in local market because of our solution based products supply, strong engineering ethic and commitment aimed to benefit of our customers and optimum performance of their respective productions and facilities. Sanpya is a local company, multiple products distributor in Myanmar market and especially well known in various industrial fields.
                 .div.gradient-border
                     button Read More
-        section.our-history 
-            h3.history-title.text-center 
-                | Our History
-            .div.d-flex.justify-content-center.align-items-center
-                .div 
-                +Img({path:'image',name:"ourhistory.png",alt:'our history',className:'history'})          
-                .div 
-                    p.text-history 
-                        | Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. 
-        //- section.industries 
-        //-     h3.industries-title.text-center 
-        //-         | Industries We Served
-        //-     .d-flex.justify-content-center.align-items-center
-        //-         .div Hello1
-        //-         .div Hello2  
-        //-         .div Hello3  
+        section.our-history
+            .container 
+                h3.history-title.text-center 
+                    | Our History
+                .div.d-flex.justify-content-center.align-items-center.gap-2
+                    +Img({path:'image',name:"ourhistory.png",alt:'our history',className:'history'})          
+                    .div 
+                        p.text-history 
+                            | Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. 
         section.industries-link 
-            h3 Industries We Served
-            .row.justify-content-center.align-items-center
-                each item in industries_image
-                  .col-lg-3.col-sm-4.col-6.p-2.industries-card
-                    .card 
-                        +Img(item.img)
-                        .intro-wrapper
-                            .intro
-                                .d-flex.justify-content-between.align-items-center
-                                    h5=item.title
-                                    +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
-                                    +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
-                                p(style="margin-top: 10px; margin-bottom: 0px;display:column")= item.body
-                                button.read-more-button
-                                    span Read More         
+            .container
+                .row.justify-content-center.align-items-center
+                        each item in industries_image
+                            .col-lg-3.col-sm-4.col-6.p-2.industries-card
+                                .card
+                                    .image-wrapper 
+                                        +Img(item.img)
+                                        .overlay
+                                    .intro-wrapper
+                                        .intro
+                                            .d-flex.justify-content-between.align-items-center
+                                                h5=item.title
+                                                .arrow-wrapper
+                                                    +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
+                                                    +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
+                                            p(style="margin-top: 10px; margin-bottom: 0px;display:column")= item.body
+                                            button.read-more-button
+                                                span Read More        
         section.engineering-solutions
-            .d-flex.justify-content-center.align-items-center
-                h3 Enginnering Solutions For All Business Sectors
-                p.text-solutions 
-                    | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
-            .d-flex.justify-content-center.align-items-center.gap-2.business-sectors-card
-                each item in rate_other_pages
-                  .col-lg-3.col-sm-4.col-6.pe-0.pb-3
-                    .card 
-                        .card-body 
-                          +Img(item.img)
-                          h5(style="margin-top: 10px; margin-bottom: 0px;")= item.title
-                          p(style="margin-top: 10px; margin-bottom: 0px;")= item.body
-                          button.read-more-button
-                            span.text Read More 
-                            span.arrow
+            .container
+                .d-flex.justify-content-center.align-items-center
+                    h3.text-left Enginnering Solutions For All Business Sectors
+                    p.text-solutions 
+                        | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                .row.business-sectors-card
+                    each item in rate_other_pages
+                        .col-lg-3.col-sm-4.col-6.pe-0.pb-3
+                            .card 
+                                .card-body 
+                                    +Img(item.img)
+                                    h5(style="margin-top: 10px; margin-bottom: 0px;")= item.title
+                                    p(style="margin-top: 10px; margin-bottom: 0px;")= item.body
+                                    button.read-more-button
+                                        span.text Read More 
+                                        span.arrow
                             //- +Img({path:'icons',name:"readmore.svg",alt:'readmore',className:'readmore'})
         section.complete-projects 
             +Img({path:'image',name:"completeprojects.png",alt:'complete projects',className:'completeprojects'})
         section.latest-news
-            h3.industries-title.text-center
-                | Latest News
-            .d-flex.justify-content-center.align-items-center.gap-4
-                each item in latest_news
-                  .col-lg-3.col-sm-4.col-6.pe-0.pb-3
-                    .card 
-                        .card-body-2 
-                          +Img(item.img)
-                          h6(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.title
-                          p(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.body
-                          span.date(style="padding:0px 10px") 5 Jan 2025
-                          a(href=`about.html`).d-block.read-more(style="margin:10px 0px;padding:0px 10px;text-decoration: none; color: inherit;")
-                            span.text Read More 
-                            span.arrow
+            .container
+                h3.industries-title.text-center
+                    | Latest News 
+                .row               
+                    each item in latest_news
+                        .col-lg-4.col-sm-4.col-6.pe-0.pb-3
+                            .card 
+                                .card-body-2 
+                                    +Img(item.img)
+                                    h6(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.title
+                                    p(style="margin-top: 10px; margin-bottom: 0px;padding:0px 10px")= item.body
+                                    span.date(style="padding:0px 10px") 5 Jan 2025
+                                    a(href=`about.html`).d-block.read-more(style="margin:10px 0px;padding:0px 10px;text-decoration: none; color: inherit;")
+                                        span.text Read More 
+                                        span.arrow
                             
     script(src='@scripts/readmore.js' type='module')
     

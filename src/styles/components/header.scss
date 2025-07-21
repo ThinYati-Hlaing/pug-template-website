@@ -2,10 +2,6 @@ header {
   // height: 60px;
 
   .top-header-bar {
-    nav {
-      padding-left: 30px;
-      padding-right: 30px;
-    }
     background: linear-gradient(
       to bottom,
       rgba(38, 39, 40, 0.6),
@@ -31,9 +27,6 @@ header {
           align-items: center;
           gap: 4px;
           margin-top: 4px;
-          // padding: 2px 4px;
-          // border: 1px solid #fff;
-          // border-radius: 4px;
         }
       }
 
@@ -109,7 +102,6 @@ header {
 .submenu-panels3,
 .submenu-panels4 {
   background-color: #d4d4d4;
-
   .submenu-panel,
   .submenu-panel2,
   .submenu-panel3 {
@@ -132,6 +124,7 @@ header {
 }
 #search-icon {
   background-color: transparent;
+  margin-top: -20px;
 }
 .search-dropdown {
   position: absolute;
