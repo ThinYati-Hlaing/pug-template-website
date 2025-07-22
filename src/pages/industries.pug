@@ -3,41 +3,20 @@ extends ../app
 block content
     -let industries_image = [{img : {path:'image/industries',name:'industries1.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries2.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries3.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries4.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries5.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries6.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries7.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries8.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries9.png',alt:'solution1',className:"solution1"}, title : "Open An Account",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries10.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries11.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries12.png',alt:'solution4',className:"solution4"}, title : "Apply MPU Card",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
 
-    section.header.position-relative
-        .image-wrapper.position-relative
-            +Img({path:'image/heroimage', name:'industries.png', alt:'industries', className:'industries'})
-            .gradient-overlay
-            .overlay-text Industries
-    section.business-sectors.d-flex.gap-2
-        a(href='/') Home 
-        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
-        a(href='/industries.html')  Industries
+    +Banner({imgPath: 'image/heroimage',imgName: 'industries.png',alt: 'industries',title: 'Industries',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/industries.html', label: 'Industries' }]})
     section.industries-content
-        .row.w-100
-            .col-md-4
-                h3  Industries that we focused
-            .col-md-8
-                .industries-list
-                    p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-                    p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+        .container
+            .row.w-100
+                .col-md-4
+                    h3  Industries that we focused
+                .col-md-8
+                    .industries-list
+                        p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+                        p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.  
     section.industries-link 
         .container
             .row.justify-content-center.align-items-center
-                    each item in industries_image
-                        .col-lg-3.col-sm-4.col-6.p-2.industries-card
-                            .card
-                                .image-wrapper 
-                                    +Img(item.img)
-                                    .overlay
-                                .intro-wrapper
-                                    .intro
-                                        .d-flex.justify-content-between.align-items-center
-                                            h5=item.title
-                                            .arrow-wrapper
-                                                +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
-                                                +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
-                                        p(style="margin-top: 10px; margin-bottom: 0px;display:column")= item.body
-                                        button.read-more-button
-                                            span Read More                  
+                each item in industries_image
+                    +IndustriesCard({img: item.img,title: item.title,body: item.body})                                                       
 block additional-scripts
     script(src='@scripts/app.js' type='module')

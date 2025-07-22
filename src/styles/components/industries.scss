@@ -1,5 +1,5 @@
 .industries-content {
-  padding: 40px;
+  margin-top: 30px;
 }
 .industries-link {
   .row {
@@ -49,8 +49,8 @@
         display: inline-block;
 
         .intro {
-          height: 76px;
-          padding: 6px;
+          height: 65px;
+          padding: 0 6px;
           box-sizing: border-box;
           position: absolute;
           bottom: 5px;
@@ -58,19 +58,40 @@
           transition: 0.3s;
           margin: 5px 10px;
           z-index: 0;
+          background: rgba(255, 255, 255, 0.3);
+          backdrop-filter: blur(3px); // Optional: blurred background
+          -webkit-backdrop-filter: blur(6px);
+          color: white;
 
-          // ✅ Gradient border with transparent border
-          border: 2px solid #0026a5;
-          background: rgb(255, 255, 255, 0.3);
+          &::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            top: -1px;
+            left: -1px;
+            right: -1px;
+            bottom: -1px;
+            background: linear-gradient(135deg, #e0f9ff, #0026a5);
+            border-radius: inherit;
+            padding: 1px;
+            mask: linear-gradient(#fff 0 0) content-box,
+              linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box,
+              linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+          }
+
           .d-flex {
-            margin-top: 14px;
+            transform: translateY(50%);
+            margin-top: 12px;
           }
           p,
           .read-more-button {
             visibility: hidden;
             opacity: 0;
             transition: opacity 0.3s ease, visibility 0.3s ease;
-            line-height: 30px;
+            line-height: 25px;
           }
           .arrow-wrapper {
             position: relative;
@@ -117,23 +138,35 @@
 
       &:hover {
         cursor: pointer;
-
         .intro {
           height: 210px;
-          background: rgb(255, 255, 255, 0.7);
+          background: rgb(255, 255, 255, 0.6);
+          &::before {
+            background: linear-gradient(135deg, #0026a5, #e0f9ff);
+          }
         }
         .intro p,
         .intro .read-more-button {
           visibility: visible;
           opacity: 1;
           font-size: 14px;
+          color: #000;
+          margin-top: 10px;
         }
-        .industriesarrow1 {
+        .intro p {
+          line-height: 1.5em;
+          height: 110px;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 5; // or 120 / line-height
+          overflow: hidden;
+        }
+        .intro .arrow-wrapper .industriesarrow1 {
           opacity: 0;
           visibility: hidden;
         }
 
-        .industriesarrow2 {
+        .intro .arrow-wrapper .industriesarrow2 {
           opacity: 1;
           visibility: visible;
         }

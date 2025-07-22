@@ -1,0 +1,22 @@
+mixin Card(items, isGroundWater)
+  section.grundfos-links
+    .container
+      .row.w-100
+        each item in items
+          .col-md-3.col-sm-4.col-8.mb-4 
+            .card 
+              .card-body
+                if isGroundWater
+                  a(href=`product.html?id=${item.id}` class="text-decoration-none text-dark")
+                    .grundfos-image 
+                      +Img(item.img)
+                    .grundfos-title.d-flex.justify-content-between.align-items-center
+                      h6= item.title
+                      +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
+                else
+                  a(href=item.link class="text-decoration-none text-dark")
+                    .grundfos-image 
+                      +Img(item.img)
+                    .grundfos-title.d-flex.justify-content-between.align-items-center
+                      h6= item.title
+                      +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
