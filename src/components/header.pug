@@ -6,9 +6,20 @@ mixin Header()
           .container
             nav.pt-2            
               ul.d-flex.top-header-menu.justify-content-end
-                -for(var item=0; item<top_menu_data.length; item++)
-                  li
-                    a(href=top_menu_data[item].link) #{top_menu_data[item].title}
+                //- -for(var item=0; item<top_menu_data.length; item++)
+                //-   li
+                //-     a(href=top_menu_data[item].link) #{top_menu_data[item].title}
+                each item in top_menu_data
+                  if item.submenu
+                    li.nav-item.dropdown.position-static
+                      a.nav-link.dropdown-toggle(href="#", role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}
+                      ul.dropdown-menu
+                        each subItem in item.submenu
+                          li
+                            a.dropdown-item(href=subItem.link) #{subItem.title}
+                  else
+                    li
+                      a(href=item.link) #{item.title}
                 li 
                   a(href="/").language-changer 
                     +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag '})

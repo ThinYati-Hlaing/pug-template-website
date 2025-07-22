@@ -3,35 +3,12 @@ extends ../app
 block content
     -let waterintake_image = [{img : {path:'image/waterintake',name:'waterintake1.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",link:"ground-water-intake.html"}, {img : {path:'image/waterintake',name:'waterintake2.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",link:"ground-water-intake.html"},{img : {path:'image/waterintake',name:'waterintake3.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",link:"ground-water-intake.html"},{img : {path:'image/waterintake',name:'waterintake4.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",link:"ground-water-intake.html"}]
 
-    section.header.position-relative
-        .image-wrapper.position-relative
-            +Img({path:'image/heroimage', name:'waterintake.png', alt:'pumpsandsystem', className:'pumpsandsystem'})
-            .gradient-overlay
-                .overlay-text Water Intake / Supply / Transfer
-    section.business-sectors.d-flex.gap-2
-        a(href='/') Home 
-        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
-        a(href='/business-sectors.html')  Business Sectors  
-        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
-        a(href='/pumpsandsystems.html')  Pump and Systems  
-        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
-        a(href='/grundfos.html')  Grundfos 
-        +Img({path:'icons', name:'vector.svg', alt:'vector', className:'vector'})
-        a(href='/grundfos.html')  Water/Intake/Supply Transfer
-    section.waterintake-content 
-        h3 Water/Intake/Supply Transfer
-        p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
-    section.waterintake-links
-        .row.w-100
-            each item in waterintake_image
-                .col-lg-3.col-md-3.col-sm-4.col-8.mb-4 
-                    .card 
-                        .card-body
-                         a(href=item.link class="text-decoration-none text-dark")
-                            .waterintake-image 
-                                +Img(item.img)
-                            .waterintake-title.d-flex.justify-content-between.align-items-center
-                                h6= item.title
-                                +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})
+    +Banner({imgPath: 'image/heroimage',imgName: 'waterintake.png',alt: 'waterintake',title: 'Water Intake/Supply/Transfer',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/business-sectors.html', label: 'Business sectors' },{ href: '/pumpsandsystems.html', label: 'Pump and systems' },{ href: '/grundfos.html', label: 'Grundfos' },{ href: '/water-intake.html', label: 'Water Intake/Supply/Transfer' }]})  
+    
+    section.waterintake-content
+        .container 
+            h3.text-center(style="margin-top:30px") Water/Intake/Supply Transfer
+            p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
+    +Card(waterintake_image)                            
 block additional-scripts
     script(src='@scripts/app.js' type='module')

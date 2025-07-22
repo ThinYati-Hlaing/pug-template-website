@@ -1,0 +1,40 @@
+.grundfos-links {
+  .container {
+    .card {
+      cursor: pointer;
+      .card-body {
+        padding: 0 !important;
+        .grundfos-image {
+          img {
+            border-radius: 6px 6px 0 0;
+            width: 100%;
+            object-fit: cover;
+            position: relative;
+          }
+        }
+        .grundfos-title {
+          height: 50px !important;
+          margin-top: 10px;
+          margin-bottom: 10px;
+          padding: 0px 10px;
+          .viewmore {
+            display: none;
+          }
+          &:hover {
+            .viewmore {
+              display: inline;
+            }
+          }
+        }
+
+        &:hover {
+          background: linear-gradient(
+            180deg,
+            rgb(253, 253, 253) 85%,
+            rgb(207, 223, 255)
+          );
+        }
+      }
+    }
+  }
+}
