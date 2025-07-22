@@ -9,13 +9,13 @@ block content
     .about-section.container 
       .about-container
         .about-box
-          .image-container
+          .image-container  
             h3 About Us
-
+  
             .image-stack 
-             +Img({path:'image',name:"aboutimg1.svg",alt:'image 1',className:'heroimage'})
-             +Img({path:'image',name:"aboutimg1.svg",alt:'image 2',className:'heroimage'})
-             +Img({path:'image',name:"aboutimg1.svg",alt:'image 3',className:'heroimage'})
+             +Img({path:'image/aboutus',name:"aboutimg1.png",alt:'image',className:'heroimage'})
+             +Img({path:'image/aboutus',name:"aboutimg2.png",alt:'image',className:'heroimage'})
+             +Img({path:'image/aboutus',name:"aboutimg3.png",alt:'image',className:'heroimage'})
           .text-content
             p Sanpya Engineering Alliance Co., Ltd is founded in January 2015. In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. The name "Sanpya" is well established within the short time in local market because of our solution-based products supply, strong ethic and commitment aimed for benefit of our customers and optimum performance of related productions.
             p Since the beginning of establishment, Sanpya have become a company that very focused to various local industrial sectors to provide
@@ -39,8 +39,8 @@ block content
     // === Quote Section ===
     .quote-section.container
       .quote-box
-        .quote-text
-          p 
+        .quote-text 
+          .quote-inner
             +Img({path:'image',name:"Quoteopen.svg",alt:'image',className:'quoteopen'})
             p  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaeca
             +Img({path:'image',name:"Quoteclose.svg",alt:'image',className:'quoteclose'})
@@ -103,6 +103,8 @@ block content
 
           .client-logo
             +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 1',className:'clientimage'})
+block additional-scripts
+  script(src='@scripts/about.js' type='module')
 
 
 
