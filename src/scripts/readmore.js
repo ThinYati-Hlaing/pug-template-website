@@ -10,10 +10,6 @@ readMoreButtons.forEach((current, index, array) => {
   const button = current;
   const text = button.querySelector(".text");
   const arrow = button.querySelector(".arrow");
-
-  // gsap.set(button, {
-  //   width: "3em",
-  // });
   gsap.set(text, {
     opacity: 0,
     scaleX: 1,
@@ -24,8 +20,8 @@ readMoreButtons.forEach((current, index, array) => {
   });
 
   tl.to(button, {
-    width: "261.119px",
-    duration: 0.5,
+    width: "auto",
+    duration: 0.3,
     // ease: Elastic.easeOut.config(1, 0.3),
     ease: "linear",
   });
@@ -33,7 +29,7 @@ readMoreButtons.forEach((current, index, array) => {
     arrow,
     {
       x: "7em",
-      duration: 0.5,
+      duration: 0.4,
       // ease: Power4.easeIn,
       ease: "linear",
     },
@@ -44,11 +40,11 @@ readMoreButtons.forEach((current, index, array) => {
     {
       opacity: 1,
       scaleX: 1,
-      duration: 0.5,
+      duration: 0.1,
       // ease: Back.easeOut.config(4),
       ease: "linear",
     },
-    0.5
+    0.3
   );
 
   button.addEventListener("mouseenter", () => {

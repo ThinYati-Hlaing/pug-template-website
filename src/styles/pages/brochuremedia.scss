@@ -1,0 +1,131 @@
+.brochure-media {
+  padding: 40px 0;
+
+  section.main-brochure {
+    width: 100%;
+    height: 500px;
+    display: flex;
+
+    img.brochure-image {
+      width: 100%;
+      height: auto;
+      position: relative;
+    }
+  }
+
+  .brochure-section {
+    display: flex;
+    padding: 50px;
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .col-md-4 {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .col-md-8 {
+    flex: 0 0 66.666%;
+    max-width: 66.666%;
+
+    .brochure-content-right {
+      p {
+        margin-bottom: 1rem;
+        line-height: 1.6;
+      }
+
+      .brochure-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+.brochure-card {
+  width: calc(33.333% - 13.333px);
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+
+  &:hover {
+    background-color: #f3f4f6;
+
+    .hover-overlay {
+      opacity: 1;  
+      visibility: visible;
+      bottom: 20px;
+    }
+
+    .brochure-content h3 { 
+      background: linear-gradient(90deg, #1B0695, #7B65FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+
+  .brochure-thumb img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .brochure-content {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .brochure-icon img {
+      width: 24px;
+      height: 24px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 1rem;
+      margin: 0;
+      font-weight: 600;
+      color: #000; // default text color
+      transition: all 0.3s ease;
+    }
+  }
+
+  .hover-overlay {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #000;
+    font-weight: 500;
+    font-size: 0.9rem;
+    opacity: 0; 
+    visibility: hidden; 
+    transition: all 0.3s ease;
+
+    .arrow {
+      cursor: pointer; 
+    }
+  }
+}
+    }
+  }
+}

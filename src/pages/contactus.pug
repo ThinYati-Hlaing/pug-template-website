@@ -1,0 +1,100 @@
+extends ../app
+
+block content
+  .contact-wrapper
+    section.main-contact
+      +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'heroimage'})
+
+    .contact-section
+      .contact-container
+        .title
+          h3 Contact Us
+        p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+        .contact-form
+          // Left side form
+          .form-left
+            form(action="/contact" method="POST")
+              //- .form-group
+              //-   label.input-label(for="name")
+              //-     | Name
+              //-     span.required *
+              //-   input#name(type="text" name="name" required) 
+
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="name" required)
+                    label(for="name") Name
+                      span.required * 
+              
+                  
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="email" required)
+                    label(for="email") Email
+                      span.required * 
+
+              .form-group  
+                .input-wrapper
+                    input#name(type="text" name="phone" required)
+                    label(for="phone") Phone
+                      span.required * 
+ 
+              .form-group
+                .input-wrapper
+                    input#name(type="text" name="message" required)
+                    label(for="message") message
+                      span.required * 
+                      
+              button.btn-send(type="submit") 
+                span.gradient-text Sent 
+
+          .form-right
+           .contact-info
+            .country(data-country="myanmar")
+              .country-map  
+                +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
+                +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
+                span Myanmar
+
+            .country(data-country="cambodia")
+              .country-map 
+                +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
+                +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
+                span Cambodia
+
+            // Google Map embed 
+           iframe(
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.131721251795!2d96.15582631487228!3d16.84093978840971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1949b94a71eb7%3A0x33a7a229c2e6a1df!2sYangon!5e0!3m2!1sen!2smm!4v1625151835031!5m2!1sen!2smm",
+              width="100%",
+              height="100%",
+              style="border:0;",
+              allowfullscreen="",
+              loading="lazy"
+            )
+        // Contact Details Block
+        .contact-details
+            .details-left
+              p Myanmar
+                .detail-item  
+                    +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
+                    span No.99, Room(2-D),99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                .detail-item
+                    +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
+                    span +95 8630 816230, +95 8630 816230 
+                .detail-item
+                    +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
+                    span info@sanpya-engineering.com 
+            .details-right 
+               p Cambodia 
+                .detail-item
+                    +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
+                    span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                .detail-item 
+                    +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
+                    span  +95 8630 816230, +95 8630 816230 
+                .detail-item
+                    +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
+                    span info@sanpya-engineering.com 
+block additional-scripts
+  script(type='module' src='@scripts/aboutus.js')

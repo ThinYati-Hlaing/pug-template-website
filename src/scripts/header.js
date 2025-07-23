@@ -17,6 +17,17 @@ document.addEventListener("DOMContentLoaded", function () {
         dropdown.style.display === "block" ? "none" : "block";
     });
   }
+  document.addEventListener("click", function (e) {
+    // Close dropdown if clicked outside
+    if (
+      !e.target.closest(".search-dropdown") &&
+      !e.target.closest("#search-icon")
+    ) {
+      document.querySelectorAll(".search-dropdown").forEach((el) => {
+        el.style.display = "none";
+      });
+    }
+  });
   // Level 1 → Level 2
   document.querySelectorAll(".submenu-title").forEach((el) => {
     el.addEventListener("mouseenter", function () {

@@ -1,16 +1,33 @@
 /*========== Partial Files Import: ==========*/
 
-@use 'abstracts/variables';
+@use "abstracts/variables";
+@use "abstracts/fonts";
+@use "base/reset";
+@use "base/base";
 
-//@use 'vendors/bootstrap';
+@use "components/header";
+@use "components/footer";
+@use "components/industries";
+@use "components/banner";
+@use "components/grundfoscard";
 
-@use 'base/reset';
-@use 'base/base';
+@use "pages/home";
+@use "pages/contact";
+@use "pages/contactus.scss";
+@use "pages/aboutus.scss";
+@use "pages/organization.scss";
+@use "pages/newsevent.scss";
+@use "pages/newseventdetail.scss";
+@use "pages/sanpyabrochures.scss";
+@use "pages/brochuremedia.scss";
 
-@use 'components/header';
-
-@use 'pages/home';
-@use 'pages/contact';
-
-
+@use "pages/business-sectors";
+@use "pages/pumpsandsystems";
+@use "pages/grundfos";
+// @use "pages/water-intake";
+@use "pages/ground-water-intake";
+@use "pages/product";
+// @use "pages/industries";
+@use "pages/brewery";
+@use "pages/searchproduct.scss";
 //@use "themes/theme";

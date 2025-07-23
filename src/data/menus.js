@@ -1,12 +1,18 @@
 module.exports = {
   top_menu_data: [
-    { title: "Company", link: "/about.html" },
-    { title: "Contact", link: "/contact.html" },
+    {
+      title: "Company",
+      submenu: [
+        { title: "About Us", link: "/aboutus.html" },
+        { title: "Organization Chart", link: "/organization-chart.html" },
+      ],
+    },
+    { title: "Contact", link: "/contactus.html" },
   ],
   second_menu_data: [
     {
       title: "Business Sectors",
-      link: "/",
+      link: "/business-sectors.html",
       data: [
         {
           title: "Pumps & Systems",
@@ -93,11 +99,11 @@ module.exports = {
     },
     {
       title: "Brochres",
-      link: "/brochures.html",
+      link: "/brochuremedia.html",
       data: [
         {
           title: "Sanpya Brochres",
-          link: "/",
+          link: "/sanpyabrochures.html",
           subData: [
             { title: "SanPya Pumps & Systems", link: "/pumpsandsystems.html" },
             { title: "SanPya ACMV System Products", link: "/acmv.html" },
@@ -136,7 +142,7 @@ module.exports = {
         },
       ],
     },
-    { title: "News & Events", link: "/", data: [] },
-    { title: "About Us", link: "/", data: [] },
+    { title: "News & Events", link: "/newsevent.html", data: [] },
+    { title: "About Us", link: "/aboutus.html", data: [] },
   ],
 };

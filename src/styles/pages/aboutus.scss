@@ -1,0 +1,450 @@
+.about-wrapper {
+  width: 100%;
+  padding: 60px 0;
+    section.main-about {
+      width: 100%;
+      height: 500px;
+      display: flex;
+      margin: 0px;
+       img.heroimage {
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+    }
+
+
+  .about-section {
+    width: 100%;
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 40px;
+      margin-top: 50px;
+
+      .about-box {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+       .image-stack {
+        flex: 1 1 30%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        img {
+          width: 100%;
+          border-radius: 12px;
+        }
+
+        img:nth-child(2) {
+          position: absolute;
+          left: 30px;
+          top: 20px;
+          z-index: 1;
+        }
+
+        img:nth-child(3) {
+          position: absolute;
+          left: 60px;
+          top: 40px;
+          z-index: 2;
+        }
+      }
+
+      .text-content {
+        flex: 1 1 55%;
+        display: flex;
+        flex-direction: column;
+        margin-left: 50px;
+
+        h3 {
+          font-size: 28px;
+          font-weight: bold;
+          text-align: left;
+        }
+
+        p {
+          font-size: 1rem;
+          line-height: 1.7;
+        }
+
+        ul {
+          padding-left: 20px;
+
+          li {
+            list-style: none;
+            display: flex;
+            gap: 10px;
+            align-items: start;
+            line-height: 1.6;
+
+            span {
+              color: #007bff;
+              font-weight: bold;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+// === Quote Section ===
+  .quote-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 400px;
+
+    .quote-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      margin: 60px 0;
+
+
+      .quote-text {
+  background-color: #efecfc;
+  padding: 60px;
+  width: 870px;
+  height: 340px;
+  position: relative;
+  overflow: hidden;
+
+  // Simulate left being taller than right using clip-path
+  clip-path: polygon(
+    0 0,           /* top-left */
+    100% 40px,     /* top-right slightly lower */
+    100% 90%,     /* bottom-right */
+    0 100%         /* bottom-left */
+  );
+
+  border-radius: 24px;
+  border-top-right-radius: 0px; // Avoid conflict with clip-path
+  border-bottom-right-radius: 0px;  
+ 
+  .quote-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .quoteopen,
+  .quoteclose {
+    position: absolute;
+    width: 50px;
+    height: auto;
+    opacity: 0.3;
+    z-index: 1;
+    pointer-events: none;
+
+    &.quoteopen {
+      top: 30px;
+      left: 30px;
+    }
+
+    &.quoteclose {
+      bottom: 30px;
+      right: 30px;
+    }
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #000;
+    font-weight: 500;
+    margin: 0;
+  }
+}
+ 
+      .quote-image {
+        flex: 1 1 35%;
+        display: flex;
+        justify-content: center;
+
+        img {
+          max-width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+  
+  .mission-bg-section {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+
+    
+  
+   .mission-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+  }
+
+  
+  .mission-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../../assets/img/image/missioncontactbg.svg');
+    background-size: cover;
+    z-index: 2;
+  }
+  
+  .mission-content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    
+    .mission-item {
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 40px;
+      border-radius: 8px;
+      position: relative;
+
+      .mission-icons{
+        display: flex;
+        gap: 10px;
+      }
+      
+      .mission-icon {
+        width:  8px;
+        height: 35px;
+        background: #007bff;
+        margin-bottom: 20px;
+      }
+      
+      h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+        color: #333;
+      }
+      
+      p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #555;
+      }
+    }
+  }
+}
+
+  .clients-section {
+  padding: 80px 0;
+  text-align: center;
+  
+  .clients-header {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #333;
+      position: relative;
+      display: inline-block;
+      
+    }
+    
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #666;
+    }
+  }
+  
+  .clients-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    
+    .client-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      
+      .client-logo {
+        flex: 0 1 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+                
+        img {
+          // width: 120px;
+          // height: 80px;
+          object-fit: contain;
+          margin-bottom: 15px;
+        }
+        
+        span {
+          font-size: 14px;
+          color: #666;
+          text-align: center;
+        }
+        
+      }
+    }
+  }
+}
+
+.image-stack {
+  position: relative;
+  width: 300px;
+  height: 200px;
+}
+
+.image-stack img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: all 1.2s ease-in-out;
+  transform: scale(0.95);
+  z-index: 1;
+  pointer-events: none;  
+}
+
+.image-stack img.back {
+  z-index: 2; 
+  transform: scale(0.95);
+}
+
+.image-stack img.middle {
+  z-index: 3;  
+  transform: scale(0.98);
+}
+
+.image-stack img.front {
+  z-index: 1; 
+  transform: scale(1);
+} 
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .clients-section {
+    padding: 60px 0;
+    
+    .clients-header {
+      margin-bottom: 40px;  
+      
+      h2 {
+        font-size: 28px;
+      }
+    }
+    
+    .clients-grid {
+      gap: 20px;
+      
+      .client-row {
+        gap: 20px;
+        
+        .client-logo {
+          flex: 0 1 150px;
+          
+          img {
+            // width: 80px;
+            // height: 60px;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+// Optional responsive tweaks
+@media (max-width: 768px) {
+  .about-container,
+  .about-box {
+    flex-direction: column;
+  }
+
+  .text-content {
+    margin-top: 20px;
+  }
+
+  .image-stack {
+    position: static;
+
+    img:nth-child(2),
+    img:nth-child(3) {   
+      position: static;
+    } 
+  }
+      .quote-box {
+      display: flex;
+      flex-direction: column;
+      }
+
+       .mission-bg-section {
+         padding: 60px 0;
+    
+          .mission-content {
+            gap: 30px;
+      
+            .mission-item {
+              padding: 30px 20px;
+        
+              h2 {
+              font-size: 24px;
+             }
+      }
+    }
+  }
+  .clients-section {
+    padding: 60px 0;
+    
+    .clients-header {
+      margin-bottom: 40px;
+      
+      h2 {
+        font-size: 28px;
+      }
+    }
+    
+    .clients-grid {
+      gap: 20px;
+      
+      .client-row {
+        gap: 20px;
+        
+        .client-logo {
+          flex: 0 1 150px;
+          
+          img {
+            width: 80px;
+            height: 60px;
+          }
+        }
+      }
+    }
+  }
+  .quote-text {
+    width: 100%;
+    padding: 30px;
+    clip-path: polygon(0 0, 100% 10px, 100% 100%, 0% 100%);
+  }
+}

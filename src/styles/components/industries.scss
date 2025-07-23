@@ -1,0 +1,189 @@
+.industries-content {
+  margin-top: 30px;
+}
+.industries-link {
+  .row {
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    .col-lg-3,
+    .col-sm-4,
+    .col-6 {
+      padding: 0 !important;
+    }
+  }
+  .industries-card {
+    display: flex; // Fixed
+
+    .card {
+      margin: 10px;
+      overflow: hidden;
+      width: 100%;
+      .image-wrapper {
+        position: relative;
+      }
+
+      .solution1,
+      .solution2,
+      .solution3,
+      .solution4 {
+        min-height: 230px;
+        object-fit: cover;
+        width: 100%;
+      }
+      .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.01) 65%,
+          rgba(0, 0, 0, 1) 100%
+        );
+      }
+
+      .intro-wrapper {
+        position: relative;
+        display: inline-block;
+
+        .intro {
+          height: 65px;
+          padding: 0 6px;
+          box-sizing: border-box;
+          position: absolute;
+          bottom: 5px;
+          border-radius: 10px;
+          transition: 0.3s;
+          margin: 5px 10px;
+          z-index: 0;
+          background: rgba(255, 255, 255, 0.3);
+          backdrop-filter: blur(3px); // Optional: blurred background
+          -webkit-backdrop-filter: blur(6px);
+          color: white;
+
+          &::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            top: -1px;
+            left: -1px;
+            right: -1px;
+            bottom: -1px;
+            background: linear-gradient(135deg, #e0f9ff, #0026a5);
+            border-radius: inherit;
+            padding: 1px;
+            mask: linear-gradient(#fff 0 0) content-box,
+              linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box,
+              linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+          }
+
+          .d-flex {
+            transform: translateY(50%);
+            margin-top: 12px;
+          }
+          p,
+          .read-more-button {
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            line-height: 25px;
+          }
+          .arrow-wrapper {
+            position: relative;
+            width: 24px;
+            height: 24px;
+
+            .industriesarrow1,
+            .industriesarrow2 {
+              position: absolute;
+              top: 0;
+              left: 0;
+              transition: opacity 0.3s ease;
+            }
+
+            .industriesarrow1 {
+              opacity: 1;
+              visibility: visible;
+            }
+
+            .industriesarrow2 {
+              opacity: 0;
+              visibility: hidden;
+            }
+          }
+          .read-more-button {
+            width: 100%;
+            padding: 8px 0;
+            border: 1px solid #c9d6ff;
+            border-radius: 6px;
+            background: linear-gradient(120deg, #e0f9ff, #c9d6ff);
+            color: #0026a5;
+            // margin-top: 10px;
+          }
+
+          h5 {
+            margin-bottom: 0px;
+            color: white;
+          }
+          p {
+            margin-bottom: 0 !important;
+          }
+        }
+      }
+
+      &:hover {
+        cursor: pointer;
+        .intro {
+          height: 210px;
+          background: rgb(255, 255, 255, 0.6);
+          &::before {
+            background: linear-gradient(135deg, #0026a5, #e0f9ff);
+          }
+        }
+        .intro p,
+        .intro .read-more-button {
+          visibility: visible;
+          opacity: 1;
+          font-size: 14px;
+          color: #000;
+          margin-top: 10px;
+        }
+        .intro p {
+          line-height: 1.5em;
+          height: 110px;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 5; // or 120 / line-height
+          overflow: hidden;
+        }
+        .intro .arrow-wrapper .industriesarrow1 {
+          opacity: 0;
+          visibility: hidden;
+        }
+
+        .intro .arrow-wrapper .industriesarrow2 {
+          opacity: 1;
+          visibility: visible;
+        }
+
+        .intro .d-flex {
+          margin-top: 4px;
+        }
+        .intro h5 {
+          background: linear-gradient(to right, #1b0695, #7b65ff);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+
+          // For better cross-browser support
+          background-clip: text;
+          color: transparent;
+        }
+      }
+    }
+  }
+}
