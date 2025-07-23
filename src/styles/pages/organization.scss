@@ -1,128 +1,77 @@
 .organization-wrapper {
-  width: 100%;
-  height: 100%;
-    section.main-organization {
-      width: 100%;
+  .main-organization {
+    img.heroimage {
+      object-fit: cover;
       height: 500px;
-      display: flex;
-      margin: 0px;
-       img.heroimage {
-        width: 100%;
-        height: auto;
-        position: relative;
-      }
     }
-  .organization-section {
-    .organization-container {
-      margin: 0px auto;
-      .organization-box {
-        width: 100%;  
-        margin-top: 5%;
-        display: flex;
-        gap: 20%;
-      }
+  }
 
-      h3 {
-        width: 400px;
-        text-align: start;
-        white-space: nowrap;
-        margin-bottom: 20px;
-      }
+  h3 {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
 
-      p {
-        max-width: 1200px;
-        margin: 10 auto;
-      }
 
-      // NEW team cards grid
-      .team-cards {
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-        flex-wrap: wrap; // Allow wrapping on small screens
-        margin-top: 40px;
+  .team-cards {
+  display: flex;
+  flex-wrap: wrap;
+}
 
-        .team-card {
-          display: flex;
-          align-items: center;
-          width: 600px; // Adjust to your design
-          // height: 200px;
-          border: 1px solid #ddd;
-          border-radius: 8px;
-          overflow: hidden;
+.team-card {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: auto;
+  border-radius: 8px; 
+  overflow: hidden;
+  background: linear-gradient(to bottom, #ffffff00 0%, #fff 70%, #C9D6FF 100%);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+ 
+   .team-card img {
+  object-fit: cover; 
+  height: auto;      
+  max-height: 100%;  
+}
 
-          img {
-            height: 100%;
-          }
-          .team-info { 
-            padding: 20px; 
-            flex: 1;
-            h4 {
-              margin: 0 0 10px 0;
-            }
-
-            p {
-              margin: 0 0 10px 0;
-            }
-
-            a img {
-              width: 30px;
-              height: 30px;
-            }
-          }
-        }
-      }
-      .card-container {
-         display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 20px;
-        margin-top: 40px;
-        .card {
-          display: flex;
-          align-items: center;
-          width: calc(25% - 30px); // 4 cards per row with gaps
-          border: 1px solid #ddd;
-          border-radius: 8px;
-          overflow: hidden;
-          background: #fff;
-          img {
-            width: 100%;
-            }
-          .card-info {
-             flex: 1;
-            padding: 20px;
-            h4 {
-              margin: 0 0 10px 0;
-            }
-            p {
-              margin: 0 0 10px 0;
-              font-size: 0.9em;
-              line-height: 1.4;
-            }
-
-            a img {
-              width: 30px;
-              height: 30px;
-            }
-          }
-        }
-      }
+  .team-info {
+    padding: 1rem;
+    .info-text {
+      h4 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+      p { font-size: 1rem; }
+    }
+  }
+  .card {
+    border-radius: 8px;
+    overflow: hidden;
+    img { 
+      object-fit: cover;
+    }
+    h4, p {
+      font-size: 18px;
     }
   }
 }
 
-@media (max-width: 1200px) {
-  .team-cards .team-card {
-    width: calc(50% - 20px); // 2 per row
+ @media (min-width: 768px) {
+    flex-direction: row;
+    min-height: 180px;
+
+
+    .team-info {
+      flex: 1;
+      padding: 1.5rem;
+    }
+
+    .team-card{
+      flex-direction: column;
+    }
+  }
+
+@media (max-width: 1024px) {
+  .team-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 }
-
-@media (max-width: 768px) {
-  .team-cards .team-card {
-    width: 100%; // 1 per row
-  }
-  .organization-box {
-          flex-direction: column;
-  }
 }
