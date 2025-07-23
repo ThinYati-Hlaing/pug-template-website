@@ -2,8 +2,20 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".dropdown-menu.show").forEach((el) => {
     el.classList.remove("show");
   });
+  const topHeader = document.querySelector(".top-header-bar");
+  const navbar = document.querySelector(".navbar");
   const icon = document.getElementById("search-icon");
   const dropdown = icon?.closest("li")?.querySelector(".search-dropdown");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 80) {
+      topHeader.classList.add("top-header-hidden");
+      navbar.classList.add("navbar-scrolled");
+    } else {
+      topHeader.classList.remove("top-header-hidden");
+      navbar.classList.remove("navbar-scrolled");
+    }
+  });
 
   if (icon && dropdown) {
     icon.addEventListener("click", function (e) {
