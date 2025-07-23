@@ -14,7 +14,7 @@ mixin Footer
           .content
             each item in pages_data
               div.link-container
-                a(href=item.link)(style="list-style-type:none")= item.title
+                a(href=item.link,style="list-style-type:none")= item.title
         .middle-col.col-xl-3.col-lg-3.col-md-6.col-sm-6.col-6
           h6 Business Sectors   
           .content
@@ -23,9 +23,9 @@ mixin Footer
                 a(href=item.link)= item.title 
           h6 Follow Us
           .social-media.d-flex.gap-4   
-            a(href=`/`)(style="display:inline-block;margin-top:10px") 
+            a(href=`/`,style="display:inline-block;margin-top:10px") 
                 +Img({path:'icons',name:"facebook-fill.svg",alt:'facebook-fill',className:'facebook-fill'})   
-            a(href=`/`)(style="display:inline-block;margin-top:10px") 
+            a(href=`/`,style="display:inline-block;margin-top:10px") 
                 +Img({path:'icons',name:"linkedin-fill.svg",alt:'linkedin-fill',className:'linkedin-fill'})      
         .right-col.col-xl-7.col-lg-6.col-md-6.col-sm-6.col-6(style="margin:40px 0px")
           h6 Contact 

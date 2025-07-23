@@ -13,8 +13,7 @@
     }
   }
   .industries-card {
-    display: flex; // Fixed
-
+    display: flex;
     .card {
       margin: 10px;
       overflow: hidden;
@@ -22,7 +21,6 @@
       .image-wrapper {
         position: relative;
       }
-
       .solution1,
       .solution2,
       .solution3,
@@ -57,11 +55,14 @@
           border-radius: 10px;
           transition: 0.3s;
           margin: 5px 10px;
-          z-index: 0;
+          z-index: 1;
           background: rgba(255, 255, 255, 0.3);
-          backdrop-filter: blur(3px); // Optional: blurred background
+          backdrop-filter: blur(3px);
           -webkit-backdrop-filter: blur(6px);
           color: white;
+
+          contain: layout;
+          will-change: backdrop-filter;
 
           &::before {
             content: "";
@@ -84,7 +85,7 @@
 
           .d-flex {
             transform: translateY(50%);
-            margin-top: 12px;
+            margin-top: 9px;
           }
           p,
           .read-more-button {
@@ -133,6 +134,14 @@
           p {
             margin-bottom: 0 !important;
           }
+        }
+      }
+      @-moz-document url-prefix() {
+        .intro {
+          border: 1px solid #0026a5;
+        }
+        .intro::before {
+          display: none !important;
         }
       }
 
