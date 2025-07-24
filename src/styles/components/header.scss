@@ -7,12 +7,11 @@ header {
       rgba(253, 253, 253, 0.01)
     );
     position: fixed;
-    z-index: 1000; // make sure it's above the slider
+    z-index: 1000;
     width: 100%;
     padding: 0 !important;
 
     .dropdown-menu {
-      background: white;
       padding: 10px;
       border-radius: 8px;
       box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
@@ -88,7 +87,12 @@ header {
         }
       }
     }
-    .dropdown-menu a {
+    .dropdown-menu {
+      padding: 0 !important;
+      background: rgba(255, 255, 255, 0.8) !important;
+      backdrop-filter: blur(20px) !important;
+    }
+    a {
       background-color: transparent !important;
       &:hover {
         color: blue !important;
@@ -114,7 +118,6 @@ header {
     .submenu-panels2,
     .submenu-panels3,
     .submenu-panels4 {
-      background-color: #d4d4d4;
       .submenu-panel,
       .submenu-panel2,
       .submenu-panel3 {
@@ -129,7 +132,6 @@ header {
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
 
-          // For better cross-browser support
           background-clip: text;
           color: transparent;
         }
@@ -171,19 +173,9 @@ header {
   }
 }
 .top-header-hidden {
-  // background: transparent !important;
   top: -100px;
   opacity: 0;
   pointer-events: none;
-
-  // nav {
-  //   top: -100px;
-  //   opacity: 0;
-  //   pointer-events: none;
-  // }
-  // .border-line {
-  //   display: none;
-  // }
 }
 
 .navbar-scrolled {

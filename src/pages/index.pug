@@ -48,7 +48,24 @@ block content
                                         span.arrow
                             //- +Img({path:'icons',name:"readmore.svg",alt:'readmore',className:'readmore'})
         section.complete-projects 
-            +Img({path:'image',name:"completeprojects.png",alt:'complete projects',className:'completeprojects'})
+            +Img({path:'image',name:"counter.png",alt:'complete projects',className:'counter'})
+            .container.whitebox-counter.position-absolute.z-1.py-3
+                .row.text-white.fw-bold
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="120").text-center.w-auto.counter 0
+                        h5.text-center Projects Completed
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="85").text-center.w-auto.counter 0
+                        h5.text-center Clients Served
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="10").text-center.w-auto.counter 0
+                        h5.text-center Years of Experience
         section.latest-news
             .container
                 h3.industries-title.text-center
@@ -67,4 +84,5 @@ block content
                                         span.arrow
                             
     script(src='@scripts/readmore.js' type='module')
+    script(src='@scripts/counter.js' type='module')
     
