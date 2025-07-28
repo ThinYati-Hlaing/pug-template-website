@@ -45,11 +45,11 @@ block content
                               span Read More 
                               img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
                                 
-                                //- span.activearrow
-
             .pagination   
                 a.prev(href="#")
+                    img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
                     |  Previous Page
+
                 ul.pages
                     li
                         a(href="#") 1
@@ -69,8 +69,9 @@ block content
                     li
                         a(href="#") 40
                 a.next(href="#")
-                    | Next Page 
-                    i.icon-right →     
+                    | Next Page     
+                    img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+     
 block additional-scripts  
  script(src='@scripts/newsevent.js' type='module') 
   

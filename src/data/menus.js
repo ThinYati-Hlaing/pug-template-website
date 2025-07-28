@@ -105,39 +105,107 @@ module.exports = {
           title: 'Sanpya Brochres',
           link: '/sanpyabrochures.html',
           subData: [
-            { title: 'SanPya Pumps & Systems', link: '/pumpsandsystems.html' },
-            { title: 'SanPya ACMV System Products', link: '/acmv.html' },
+            {
+              title: 'SanPya Pumps & Systems',
+              link: '/sanpyabrochures.html?category=SanPya%20Pumps%20%26%20Systems'
+            },
+            {
+              title: 'SanPya ACMV System Products',
+              link: '/sanpyabrochures.html?category=SanPya%20ACMV%20System%20Products'
+            },
             {
               title: 'SanPya Bulk Powder Handling',
-              link: '/bulkpowderhandling.html'
+              link: '/sanpyabrochures.html?category=SanPya%20Bulk%20Powder%20Handling'
             },
-            { title: 'SanPya Wastewater & Separatioin', link: '/' }
+            {
+              title: 'SanPya Wastewater & Separatioin',
+              link: '/sanpyabrochures.html?category=SanPya%20Wastewater%20%26%20Separation'
+            }
           ]
         },
         {
           title: 'Product Brochres',
-          link: '/',
+          link: '/productbrochures.html',
           subData: [
-            { title: 'SanPya Pumps & Systems', link: '/pumpsandsystems.html' },
-            { title: 'SanPya ACMV System Products', link: '/acmv.html' },
             {
-              title: 'SanPya Bulk Powder Handling',
-              link: '/bulkpowderhandling.html'
+              title: 'Grundfos',
+              link: '/productbrochures.html?category=Grundfos'
             },
-            { title: 'SanPya Wastewater & Separatioin', link: '/' }
+            {
+              title: 'Netzsch',
+              link: '/productbrochures.html?category=Netzsch'
+            },
+            { title: 'Sera', link: '/productbrochures.html?category=Sera' },
+            { title: 'Yamada', link: '/productbrochures.html?category=Yamada' },
+            {
+              title: 'Fristam',
+              link: '/productbrochures.html?category=Fristam'
+            },
+            { title: 'Wolter', link: '/productbrochures.html?category=Wolter' },
+            {
+              title: 'Eurovent',
+              link: '/productbrochures.html?category=Eurovent'
+            },
+            { title: 'Munter', link: '/productbrochures.html?category=Munter' },
+            {
+              title: 'Airlock',
+              link: '/productbrochures.html?category=Airlock'
+            },
+            { title: 'Saveco', link: '/productbrochures.html?category=Saveco' }
           ]
         },
         {
           title: 'Industry Brochres',
-          link: '/',
+          link: '/industrybrochures.html',
           subData: [
-            { title: 'SanPya Pumps & Systems', link: '/pumpsandsystems.html' },
-            { title: 'SanPya ACMV System Products', link: '/acmv.html' },
             {
-              title: 'SanPya Bulk Powder Handling',
-              link: '/bulkpowderhandling.html'
+              title: 'Brewery & Beverages',
+              link: '/industrybrochures.html?category=Brewery%20%26%20Beverages'
             },
-            { title: 'SanPya Wastewater & Separatioin', link: '/' }
+            {
+              title: 'Food Processing',
+              link: '/industrybrochures.html?category=Food%20Processing'
+            },
+            {
+              title: 'Feed Mill',
+              link: '/industrybrochures.html?category=Feed%20Mill'
+            },
+            {
+              title: 'Pharmaceutical',
+              link: '/industrybrochures.html?category=Pharmaceutical'
+            },
+            {
+              title: 'Building Material',
+              link: '/industrybrochures.html?category=Building%20Material'
+            },
+            {
+              title: 'Pulp & Paper',
+              link: '/industrybrochures.html?category=Pulp%20%26%20Paper'
+            },
+            {
+              title: 'Chemical',
+              link: '/industrybrochures.html?category=Chemical'
+            },
+            {
+              title: 'ACMV System',
+              link: '/industrybrochures.html?category=ACMV%20System'
+            },
+            {
+              title: 'Mining',
+              link: '/industrybrochures.html?category=Mining'
+            },
+            {
+              title: 'Water & Wastewater',
+              link: '/industrybrochures.html?category=Water%20%26%20Wastewater'
+            },
+            {
+              title: 'Power & Renewable Energy',
+              link: '/industrybrochures.html?category=Power%20%26%20Renewable%20Energy'
+            },
+            {
+              title: 'Terminal, Oil & Gas',
+              link: '/industrybrochures.html?category=Terminal%2C%20Oil%20%26%20Gas'
+            }
           ]
         }
       ]

@@ -80,40 +80,97 @@ block content
 
     .clients-section.container
       .clients-header
-       h2 Our Clients
-       p Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile. An pasture he himself believe ferrars besides cottage.
+        h2 Our Clients
+        p Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile. An pasture he himself believe ferrars besides cottage.
 
-      .clients-grid  
-        .client-container 
-          .clieents-grid-box 
-            .client-row 
-              .client-logo  
-                +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 1',className:'clientimage'})
-      
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 1',className:'clientimage'})
-
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 1',className:'clientimage'})
-
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 1',className:'clientimage'})
-          
-            .client-row 
-              .client-logo 
-                +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 1',className:'clientimage'})
-
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 1',className:'clientimage'})
-
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 1',className:'clientimage'})
-
-              .client-logo
-                +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 1',className:'clientimage'})
+      .swiper.mySwiper 
+        .swiper-wrapper
+          .swiper-slide 
+            .client-container
+              .clients-grid-box 
+                .client-row 
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 1',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 2',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 3',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 4',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 5',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 6',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 7',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 8',className:'clientimage'})
+          .swiper-slide
+            .client-container
+              .clients-grid-box
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 9',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 10',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 11',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 12',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 13',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 14',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 15',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 16',className:'clientimage'})
+          .swiper-slide
+            .client-container
+              .clients-grid-box
+                .client-row
+                  .client-logo 
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 17',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 18',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 19',className:'clientimage'})
+                  .client-logo 
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 20',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 21',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 22',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 23',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 24',className:'clientimage'})
+        .swiper-button-next 
+        .swiper-button-prev 
+        .swiper-pagination
 
 block additional-scripts
   script(src='@scripts/about.js' type='module')
-
-
+  script.
+    const swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      speed: 1300,
+      autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
 

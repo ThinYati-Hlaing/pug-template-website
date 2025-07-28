@@ -32,11 +32,8 @@
       }
 
       .search-content {
-        flex: 1;
-        display: flex;
         flex-direction: column;
         align-items: flex-start;
-        max-width: 800px;
 
         .search-content-text{
           border-bottom: 1px solid #B7B7B7;
@@ -48,6 +45,61 @@
           line-height: 1.7;
           color: #555;
         }
+          .pagination {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0;
+            margin: 30px;
+                a {
+                  text-decoration: none;
+                  color: #333;
+                  font-size: 1rem;
+                font-weight: 500;
+                    }
+          a.prev,
+          a.next {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            justify-content: center;
+            text-align: center;
+
+            i {
+              font-style: normal;
+            font-size: 1.2rem;
+              }
+  }
+
+              ul.pages {
+                display: flex;
+                flex-direction: row;
+                gap: 40px;
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                justify-content: center;
+              align-items: center;
+
+                li {
+                  a {
+                    color: #222; 
+                    font-size: 1rem;
+                    }
+
+                  &.active a {
+                  color: blue; 
+                  text-decoration: underline; 
+                  font-weight: 600;
+                    }
+
+                  span {
+                    color: #555;
+                    font-size: 1rem;
+      }
+    }
+  }
+}
 
       }
     }
