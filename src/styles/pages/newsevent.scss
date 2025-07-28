@@ -294,8 +294,10 @@
     .news-card-text{
       padding: 10px; 
     }
-    .news-card-box{
-         &:hover {
+    .news-card-box{ 
+      display: flex;
+      gap: 10px;
+         &:hover { 
 
     .hover-overlay {
       opacity: 1;  
@@ -347,23 +349,56 @@
       flex-direction: column;
       gap: 4px;
       margin-top: auto;
+    } 
+ 
+.read-more {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #000;
+  
+  
+
+  // display: inline-flex;
+  // align-items: center;
+  // gap: 8px;
+
+  .arrow {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    transition: opacity 0.2s;
+    vertical-align: middle;
+  }
+
+  // Pseudo-element for active arrow
+  &::after {
+    content: "";
+    display: none;
+    width: 24px;
+    height: 24px;
+    background: url('../../assets/img/icons/activearrow.svg') no-repeat center/contain;
+    position: absolute;
+    right: 0; 
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  &:hover {
+    .arrow {
+      opacity: 0;
     }
-
-    .read-more {
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      color: #000;           
-      margin-top: 0;
-      transition: color 0.2s;
-
-      &:hover {
-        text-decoration: underline;
-        color: #333;
-      }
+    &::after {
+      display: inline-block;
     }
   }
-}    .pagination {
+}  }
+} 
+
+.pagination {
   display: flex;
   justify-content: space-between;
   align-items: center;
