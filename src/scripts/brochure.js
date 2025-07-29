@@ -5,6 +5,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
   const selectedCategory = params.get('category');
 
+  // ✅ Handle download icon click (only preview, no auto-download)
+  document.querySelectorAll('.download-icon').forEach((icon) => {
+    icon.addEventListener('click', (e) => {
+      e.stopPropagation(); // Prevent accordion toggle
+      const fileUrl = icon.getAttribute('data-file');
+
+      if (fileUrl) {
+        // Just open in a new tab
+        window.open(fileUrl, '_blank');
+      } else {
+        console.warn('No file URL found.');
+      }
+    });
+  });
+
+  // ✅ Accordion toggle logic
   document.querySelectorAll('.brochure-item').forEach((item) => {
     const wrapper = item.querySelector('.brochure-item-wrapper');
     const toggleBtn = item.querySelector('.brochure-toggle');

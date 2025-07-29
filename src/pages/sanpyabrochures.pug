@@ -28,8 +28,15 @@ block content
                         .thumb-content
                           span.title SanPya Brochures
                           .brochure-actions
-                            +Img({path:'image/brochures', name:"eyeicon.svg", alt:'Brochure icon'})
-                            +Img({path:'image/brochures', name:"download.svg", alt:'Brochure icon'})
-
-block additional-scripts
+                            img.preview-icon(
+                              src="../assets/img/image/brochures/eyeicon.svg"
+                              alt="Preview brochure"
+                              data-file=`/assets/img/image/brochures/sanpyapump.svg`
+                            )
+                            img.download-icon(
+                              src="../assets/img/image/brochures/download.svg"
+                              alt="Download brochure"
+                              data-file=`/pdfs/brochure${val}.pdf`
+                            )
+block additional-scripts 
   script(type='module' src='@scripts/brochure.js')
