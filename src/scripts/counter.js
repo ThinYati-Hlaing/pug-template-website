@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (count < target) {
               counter.innerText = Math.ceil(count + increment);
-              setTimeout(updateCount, 1000);
+              setTimeout(updateCount, 20);
             } else {
               counter.innerText = target;
             }

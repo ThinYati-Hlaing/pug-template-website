@@ -90,11 +90,11 @@
     }
   }
   .engineering-solutions {
-    .text-solutions {
-      width: 65%;
-      text-align: justify;
-      padding: 10px 20px;
-      // margin-right: 40px;
+    @media (max-width: 576px) {
+      padding: 0 !important;
+      h3 {
+        text-align: center;
+      }
     }
     .card {
       width: 100%;

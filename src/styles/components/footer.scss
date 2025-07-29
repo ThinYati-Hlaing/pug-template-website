@@ -5,7 +5,14 @@
 
   .row {
     margin: 40px 0 !important;
-
+    @media (max-width: 576px) {
+      font-size: 16px;
+      .first-col,
+      .second-col,
+      .third-col {
+        margin-bottom: 30px;
+      }
+    }
     .first-col {
       .content {
         .link-container {
@@ -18,7 +25,7 @@
       }
     }
     .second-col {
-      padding: 0px 20px;
+      // padding: 0px 20px;
       border-right: 1px solid #d4d4d4;
       .content {
         .link-container {
@@ -34,11 +41,11 @@
       .myanmar {
         border-right: 1px solid #d4d4d4;
       }
-      h6 {
-        margin-left: 30px;
-      }
+      // h6 {
+      //   margin-left: 30px;
+      // }
       .content {
-        margin-left: 30px;
+        // margin-left: 30px;
         .link-container {
           line-height: 2rem;
           a {
