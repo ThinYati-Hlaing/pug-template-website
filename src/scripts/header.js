@@ -12,9 +12,37 @@ document.addEventListener("DOMContentLoaded", function () {
       topHeader.classList.add("top-header-hidden");
       navbar.classList.add("navbar-scrolled");
     } else {
-      topHeader.classList.remove("top-header-hidden");
-      navbar.classList.remove("navbar-scrolled");
+      const anyOpenDropdown = [...document.querySelectorAll(".dropdown")].some(
+        (d) =>
+          d.classList.contains("show") &&
+          !d.classList.contains("top-header-dropdown")
+      );
+      if (!anyOpenDropdown) {
+        topHeader.classList.remove("top-header-hidden");
+        navbar.classList.remove("navbar-scrolled");
+      }
     }
+  });
+
+  document.querySelectorAll(".dropdown").forEach((dropdown) => {
+    dropdown.addEventListener("show.bs.dropdown", () => {
+      if (!dropdown.classList.contains("top-header-dropdown")) {
+        topHeader.classList.add("top-header-hidden");
+        navbar.classList.add("navbar-scrolled");
+      }
+    });
+
+    dropdown.addEventListener("hide.bs.dropdown", () => {
+      const anyOpenDropdown = [...document.querySelectorAll(".dropdown")].some(
+        (d) =>
+          d.classList.contains("show") &&
+          !d.classList.contains("top-header-dropdown")
+      );
+      if (window.scrollY <= 80 && !anyOpenDropdown) {
+        topHeader.classList.remove("top-header-hidden");
+        navbar.classList.remove("navbar-scrolled");
+      }
+    });
   });
 
   if (icon && dropdown) {

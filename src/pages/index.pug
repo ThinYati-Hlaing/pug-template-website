@@ -18,9 +18,10 @@ block content
             .container 
                 h3.history-title.text-center 
                     | Our History
-                .div.d-flex.justify-content-center.align-items-center.gap-2
-                    +Img({path:'image',name:"ourhistory.png",alt:'our history',className:'history'})          
-                    .div 
+                .row.justify-content-center.align-items-center
+                    .col-xl-6.col-lg-6.col-md-6.col-sm-12
+                        +Img({path:'image',name:"ourhistory.png",alt:'our history',className:'history'})          
+                    .col-xl-6.col-lg-6.col-md-6.col-sm-12 
                         p.text-history 
                             | Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency.        
         section.industries-link 
@@ -29,15 +30,17 @@ block content
                 .row.justify-content-center.align-items-center
                     each item in industries_image
                         +IndustriesCard({img: item.img,title: item.title,body: item.body})
-        section.engineering-solutions
+        section.engineering-solutions.p-5
             .container
-                .d-flex.justify-content-center.align-items-center
-                    h3.text-left Enginnering Solutions For All Business Sectors
-                    p.text-solutions 
-                        | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                .row
+                    .col-lg-5.col-md-6.col-sm-12
+                        h3.text-left Enginnering Solutions For All Business Sectors
+                    .col-lg-7.col-md-6.col-sm-12
+                        p.text-solutions 
+                            | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
                 .row.business-sectors-card
                     each item in rate_other_pages
-                        .col-lg-3.col-sm-4.col-6.pe-0.pb-3
+                        .col-lg-3.col-md-6.col-sm-12.pe-0.pb-3
                             .card 
                                 .card-body 
                                     +Img(item.img)
@@ -48,14 +51,31 @@ block content
                                         span.arrow
                             //- +Img({path:'icons',name:"readmore.svg",alt:'readmore',className:'readmore'})
         section.complete-projects 
-            +Img({path:'image',name:"completeprojects.png",alt:'complete projects',className:'completeprojects'})
+            +Img({path:'image',name:"counter.png",alt:'complete projects',className:'counter'})
+            .container.whitebox-counter.position-absolute.z-1.py-3
+                .row.text-white.fw-bold
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="120").text-center.w-auto.counter 0
+                        h5.text-center Projects Completed
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="85").text-center.w-auto.counter 0
+                        h5.text-center Clients Served
+                    .col-md-4.col-sm-12
+                        .d-flex.justify-content-center.align-items-center
+                            h3 +
+                            h3(data-count="10").text-center.w-auto.counter 0
+                        h5.text-center Years of Experience
         section.latest-news
             .container
                 h3.industries-title.text-center
                     | Latest News 
                 .row               
                     each item in latest_news
-                        .col-lg-4.col-sm-4.col-6.pe-0.pb-3
+                        .col-lg-4.col-md-6.col-sm-12.pb-3
                             .card 
                                 .card-body-2 
                                     +Img(item.img)
@@ -67,4 +87,5 @@ block content
                                         span.arrow
                             
     script(src='@scripts/readmore.js' type='module')
+    script(src='@scripts/counter.js' type='module')
     

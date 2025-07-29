@@ -90,11 +90,11 @@
     }
   }
   .engineering-solutions {
-    .text-solutions {
-      width: 65%;
-      text-align: justify;
-      padding: 10px 20px;
-      // margin-right: 40px;
+    @media (max-width: 576px) {
+      padding: 0 !important;
+      h3 {
+        text-align: center;
+      }
     }
     .card {
       width: 100%;
@@ -169,6 +169,27 @@
       }
     }
   }
+  .complete-projects {
+    position: relative;
+    .counter {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+    .whitebox-counter {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(39px);
+      width: 1152px !important;
+      border-radius: 8px;
+
+      h3 {
+        margin-bottom: 10px;
+      }
+    }
+  }
   .latest-news {
     padding: 30px 0;
     .industries-title {
@@ -187,6 +208,10 @@
         object-fit: cover;
         border-radius: 6px 6px 0 0;
         position: relative;
+      }
+      h6 {
+        font-size: 20px;
+        font-weight: 600;
       }
       a {
         .arrow {

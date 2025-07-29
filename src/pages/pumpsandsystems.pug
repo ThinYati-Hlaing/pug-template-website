@@ -7,14 +7,14 @@ block content
     section.business-sectors-content 
         .container
             .row.w-100
-                .col-md-4        
-                    h3 Pumps and Systems
+                h3 Pumps and Systems
+                .col-md-4.col-sm-12        
                     +Img({path:'icons',name:"pumpsandsystemslogo.svg",alt:'pumps and systems',className:'pumpsandsystemslogo'})
-                .col-md-8
+                .col-md-8.col-sm-12
                     p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
                     .row
                         each item in child_images
-                            .col-md-4.col-sm-6.col-12.mb-4 
+                            .col-md-4.col-sm-6.mb-4 
                                 a(href=item.link class="text-decoration-none text-dark")
                                     .child-image
                                         +Img(item.img)
