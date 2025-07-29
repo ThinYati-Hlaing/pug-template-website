@@ -6,7 +6,7 @@ block content
     section.main-about
       +Img({path:'image',name:"heroimage1.png",alt:'image 1',className:'heroimage'})
 
-    .about-section.container 
+    .about-section.container  
       .about-container
         .about-box
           .image-container  
@@ -19,7 +19,7 @@ block content
           .text-content
             p Sanpya Engineering Alliance Co., Ltd is founded in January 2015. In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency. The name "Sanpya" is well established within the short time in local market because of our solution-based products supply, strong ethic and commitment aimed for benefit of our customers and optimum performance of related productions.
             p Since the beginning of establishment, Sanpya have become a company that very focused to various local industrial sectors to provide
-            ul
+            ul 
               li 
                 span ● 
                 |  Various pumps and systems for various liquid handling
@@ -35,19 +35,25 @@ block content
             p More than products supplier, SANPYA offer engineering advice that is related to not only products as well as project implementation in continuous growing local various industries.
             p Entrust with performance and reliability of quality products, we keep our commitment to customer-oriented solution, make competitive commercial offers which reflects solutions for long term success and always exceed customers expectation and satisfaction.
             p Altogether and unitedly, we force long lasting relationship with our business stakeholders and principal suppliers and keep on enhancing our reputation in quality as multi-products authorized distributor in developing of our country.
-
-    // === Quote Section ===
+        //- .div.quote-wrapper
+        //-   .quote-box
+        //-     p
+        //-       | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+        //-       | Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+        //-       | Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+        //-       | Excepteur sint occaecat.
     .quote-section.container
-      .quote-box
+     .quote-wrapper.row 
+      .quote-box.col-8 
         .quote-text 
-          .quote-inner
+          .quote-inner   
             +Img({path:'image',name:"Quoteopen.svg",alt:'image',className:'quoteopen'})
             p  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaeca
             +Img({path:'image',name:"Quoteclose.svg",alt:'image',className:'quoteclose'})
-          span.quote-mark
-        .quote-images
+          span.quote-mark 
+      .quote-images.col-4 
           +Img({path:'image',name:"engine.svg",alt:'image',className:'engineimage'})
-
+    
     // === Mission, Vision, Value ===
     //- Mission/Vision/Value Section with background image
     .mission-bg-section
@@ -74,37 +80,97 @@ block content
 
     .clients-section.container
       .clients-header
-       h2 Our Clients
-       p Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile. An pasture he himself believe ferrars besides cottage.
+        h2 Our Clients
+        p Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile. An pasture he himself believe ferrars besides cottage.
 
-      .clients-grid  
-        .client-row 
-          .client-logo  
-            +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 1',className:'clientimage'})
-      
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 1',className:'clientimage'})
+      .swiper.mySwiper 
+        .swiper-wrapper
+          .swiper-slide 
+            .client-container
+              .clients-grid-box 
+                .client-row 
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 1',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 2',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 3',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 4',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 5',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 6',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 7',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 8',className:'clientimage'})
+          .swiper-slide
+            .client-container
+              .clients-grid-box
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 9',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 10',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 11',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 12',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 13',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 14',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 15',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 16',className:'clientimage'})
+          .swiper-slide
+            .client-container
+              .clients-grid-box
+                .client-row
+                  .client-logo 
+                    +Img({path:'image/aboutImg',name:"abtclient1.svg",alt:'client 17',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient2.svg",alt:'client 18',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 19',className:'clientimage'})
+                  .client-logo 
+                    +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 20',className:'clientimage'})
+                .client-row
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 21',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 22',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 23',className:'clientimage'})
+                  .client-logo
+                    +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 24',className:'clientimage'})
+        .swiper-button-next 
+        .swiper-button-prev 
+        .swiper-pagination
 
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient3.svg",alt:'client 1',className:'clientimage'})
-
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient4.svg",alt:'client 1',className:'clientimage'})
-          
-        .client-row 
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient5.svg",alt:'client 1',className:'clientimage'})
-
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient6.svg",alt:'client 1',className:'clientimage'})
-
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient7.svg",alt:'client 1',className:'clientimage'})
-
-          .client-logo
-            +Img({path:'image/aboutImg',name:"abtclient8.svg",alt:'client 1',className:'clientimage'})
 block additional-scripts
   script(src='@scripts/about.js' type='module')
-
-
+  script.
+    const swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      speed: 1300,
+      autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
 

@@ -28,7 +28,6 @@
       h3 {
         font-size: 24px;
         font-weight: 700;
-        flex: 0 0 auto; // keeps h3 fixed width
       }
 
       .brochure-content {
@@ -49,16 +48,14 @@
           width: 100%;
           border-top: 1px solid #ddd;
 
-          .brochure-item {
-            // display: flex;
-            // align-items: center;
-            // justify-content: space-between;
+          .brochure-item { 
             padding: 20px 0;
-            // border-bottom: 1px solid #ddd;
              .brochure-item-wrapper{
                 display: flex;
                 align-items: center;
                 justify-content: space-between;
+                cursor: pointer;
+                user-select: none;
                 padding: 20px 0; 
                 border-bottom: 1px solid #ddd;
              }
@@ -90,9 +87,8 @@
             }
           }
 
-          // 👉 Panel that expands under each item
           .brochure-panel {
-            display: none; // hidden by default
+            display: none; 
             margin-top: 10px;
 
             &.active {
@@ -178,7 +174,6 @@
   }
 }
 
-// ✅ Responsive tweaks
 @media (max-width: 768px) {
   .brochure-header {
     flex-direction: column;

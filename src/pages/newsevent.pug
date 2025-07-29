@@ -41,13 +41,15 @@ block content
                         p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
                         span.date 5 Jan 2025 
                         .news-card-box 
-                            span Read More 
                             a.read-more(href="/newseventdetail.html") 
-                                img.arrow(src='../assets/img/icons/arrow.svg', alt='arrow icon')
-
+                              span Read More 
+                              img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+                                
             .pagination   
                 a.prev(href="#")
+                    img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
                     |  Previous Page
+
                 ul.pages
                     li
                         a(href="#") 1
@@ -67,5 +69,9 @@ block content
                     li
                         a(href="#") 40
                 a.next(href="#")
-                    | Next Page 
-                    i.icon-right →     
+                    | Next Page     
+                    img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+     
+block additional-scripts  
+ script(src='@scripts/newsevent.js' type='module') 
+  

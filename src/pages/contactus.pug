@@ -61,7 +61,13 @@ block content
               .country-map 
                 +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
                 +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
-                span Cambodia
+                span Cambodia  
+
+            .country(data-country="laos")
+              .country-map
+                +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
+                +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
+                span Laos 
 
             // Google Map embed 
            iframe(
@@ -75,8 +81,8 @@ block content
         // Contact Details Block
         .contact-details
             .details-left
-              p Myanmar
-                .detail-item  
+              p Myanmar 
+                .detail-item   
                     +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
                     span No.99, Room(2-D),99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
                 .detail-item
@@ -85,7 +91,7 @@ block content
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
-            .details-right 
+            .details-middle 
                p Cambodia 
                 .detail-item
                     +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
@@ -96,5 +102,18 @@ block content
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
-block additional-scripts
+
+            .details-right 
+               p Laos  
+                .detail-item
+                    +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
+                    span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                .detail-item 
+                    +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
+                    span  +95 8630 816230, +95 8630 816230 
+                .detail-item
+                    +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
+                    span info@sanpya-engineering.com 
+
+block additional-scripts 
   script(type='module' src='@scripts/aboutus.js')

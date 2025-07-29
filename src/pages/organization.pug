@@ -1,94 +1,41 @@
 extends ../app
 
 block content
-  .organization-wrapper
-    section.main-organization
-      +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'heroimage'})
+  .container-fluid.organization-wrapper
+    .row.main-organization
+      .col-12.px-0
+        +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'img-fluid w-100 heroimage'})
 
-    .organization-section.container
-      .organization-container
-        .organization-box
+    .container.organization-section
+      .row.mb-5.mt-5 
+        .col-lg-4.col-md-12
           h3 Organization Chart
+        .col-lg-8.col-md-12
           .organization-text-box 
             p Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
             p Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
 
-        
-        .team-cards
-          .team-card  
-            +Img({path:'image',name:"Orgimg1.svg",alt:'flag image',className:'flag'}) 
-            .team-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'}) 
+      .row.team-cards.g-4
+        each val, index in [1,2]  
+          .col-md-6.col-sm-12 
+            .team-card.d-flex.flex-md-column.flex-lg-row.bg-light.shadow-sm
+              .col-lg-6.p-0
+                +Img({path:'image',name:`Orgimg${index+1}.svg`,alt:'flag image',className:'img-fluid w-100'})
+              .col-lg-6.team-info.d-flex.flex-column.justify-content-center.p-3
+                .info-text
+                  h4 Elena Moreau 
+                  p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
+                  a(href="#")
+                    +Img({path:'icons/social',name:"linkedIn.png",alt:'linkedIn image',className:'flag'})
 
-          .team-card
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag '}) 
-            .team-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'}) \
-
-        .card-container 
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'}) 
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social'  ,name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image ',className:'flag'}) 
-            .card-info 
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})    
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image ',className:'flag'}) 
-            .card-info  
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-
-          .card 
-            +Img({path:'image',name:"Orgimg2.svg",alt:'flag image',className:'flag'}) 
-            .card-info
-              h4 Elena Moreau
-              p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
-              a(href="#")
-                +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedIn image',className:'flag'})
-
-              
+      .row.card-container.g-4.mt-4
+        each val, i in ['org1','org2','org3','org4','org5','org6','org7','org8']
+          .col-12.col-sm-6.col-lg-3
+            .card.h-100 
+              +Img({path:'image/org',name:`${val}.png`,alt:'image',className:'img-fluid'})
+              .card-info.p-3.d-flex.justify-content-between
+                .card-text
+                  h4 #{['James Smith', 'Emily Nguyen', 'Aisha Rahman', 'Carlos Herrera', 'Michael Okafor', 'Rebecca Stone', 'Sophia Roberts', 'Nina Thompson'][i]}
+                  p #{['(Program Director)', 'Senior Civil Engineer', 'Electrical Design Engineer', 'Automation/Software Engineer', 'Operations Manager', 'Project Manager', 'CAD Technician', 'Human Resources Manager'][i]}
+                a(href="#")
+                  +Img({path:'icons/social',name:"linkedIn.png",alt:'linkedIn image',className:'flag'})
