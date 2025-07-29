@@ -31,7 +31,7 @@ mixin Footer
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages
           h6 Contact 
           .content
-            .myanmar
+            .myanmar.mb-4
               | Myanmar
               each item in myanmar_contact_data
                 div.link-container
@@ -39,7 +39,7 @@ mixin Footer
                       +Img(item.img)
                   span= item.title
             .cambodia
-              | Cambodia
+              | Laos
               each item in cambodia_contact_data
                 div.link-container
                   a(href=item.link)
@@ -47,7 +47,7 @@ mixin Footer
                   span= item.title  
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages   
           .content
-            | Laos
+            | Cambodia
             each item in laos_contact_data
               div.link-container
                 a(href=item.link)
