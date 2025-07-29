@@ -74,158 +74,53 @@
           line-height: 1.7;
         }
 
-        ul {
-          padding-left: 20px;
+        .custom-bullets {
+          list-style: none; /* Remove default bullets */
+          padding-left: 0;
+          margin: 0;
 
-          li {
-            list-style: none;
-            display: flex;
-            gap: 10px;
-            align-items: start;
-            line-height: 1.6;
+  li {
+    position: relative;
+    padding-left: 25px; /* space for the bullet */
+    margin-bottom: 8px;
+    font-size: 1rem;
+    line-height: 1.5;
 
-            span {
-              color: #007bff;
-              font-weight: bold;
-            }
-          }
-        }
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 8px; 
+      height: 8px;
+      background-color: #007bff; 
+      border-radius: 50%; 
+    }
+  }
+}
+
+
+        // ul {
+        //   padding-left: 20px;
+
+        //   li {
+        //     list-style: none;
+        //     display: flex;
+        //     gap: 10px;
+        //     align-items: start;
+        //     line-height: 1.6;
+
+        //     span {
+        //       color: #007bff;
+        //       font-weight: bold;
+        //     }
+        //   }
+        // }
       }
     }
   }
 }
-// === Quote Section ===
-//   .quote-section {
-//     display: flex;
-//     justify-content: space-between;
-//     align-items: center;
-//     gap: 40px;
-//     width: 400px;
-
-//     .quote-box {
-//       display: flex;
-//       flex-wrap: wrap;
-//       justify-content: space-between;
-//       align-items: center;
-//       width: 100%;
-//       margin: 60px 0;
-
-
-//       .quote-text {
-//    background-color: #efecfc;
-//   padding: 60px;
-//   width: 870px;
-//   height: 340px;
-//   position: relative;
-//   overflow: hidden;
-
-//   // Simulate left being taller than right using clip-path
-// clip-path: polygon(
-//     0 24px,
-//     24px 0,
-//     calc(100% - 24px) 0,
-//     100% 24px,
-//     100% calc(100% - 24px),
-//     calc(100% - 24px) 100%,
-//     24px 100%,
-//     0 calc(100% - 24px)
-//   );
-//     border-radius: 0;
-//   // border-radius: 24px;
-//   // border-top-right-radius: 0px; // Avoid conflict with clip-path
-//   // border-bottom-right-radius: 0px;  
- 
-//   .quote-inner {
-//     position: relative;
-//     z-index: 2;
-//   }
-
-//   .quoteopen,
-//   .quoteclose {
-//     position: absolute;
-//     width: 50px;
-//     height: auto;
-//     opacity: 0.3;
-//     z-index: 1;
-//     pointer-events: none;
-
-//     &.quoteopen {
-//       top: 30px;
-//       left: 30px;
-//     }
-
-//     &.quoteclose {
-//       bottom: 30px;
-//       right: 30px;
-//     }
-//   }
-
-//   p {
-//     font-size: 1rem;
-//     line-height: 1.8;
-//     color: #000;
-//     font-weight: 500;
-//     margin: 0;
-//   }
-// }
- 
-      // .quote-image {
-      //   flex: 1 1 35%;
-      //   display: flex;
-      //   justify-content: center;
-
-      //   img {
-      //     max-width: 100%;
-      //     height: auto;
-      //   }
-      // }
-//     }
-//   }
-// .quote-box {
-//   position: relative;
-//   background-color: transparent; /* Move background to pseudo-element */
-//   padding: 2rem 2.5rem;
-//   max-width: 800px;
-//   margin: 2rem auto;
-//   color: #000;
-//   z-index: 0;
-// }
-
-// .quote-box::before {
-//   content: "";
-//   position: absolute;
-//   inset: 0;
-//   background-color: #f1eefc;
-//   border-radius: 20px;
-//   clip-path: polygon(
-//     0% 0%,         /* top-left */
-//     100% 8%,       /* top-right slightly lower */
-//     100% 85%,      /* bottom-right slightly higher */
-//     0% 100%        /* bottom-left */
-//   );
-//   z-index: -1;
-//   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-// }
-/* Quote icons */
-// .quote-box::before,
-// .quote-box::after {
-//   content: '“';
-//   font-size: 4rem;
-//   color: #bbb;
-//   position: absolute;
-//   font-family: Georgia, serif;
-// }
-
-// .quote-box::before {
-//   top: 10px;
-//   left: 20px;
-// }
-
-// .quote-box::after {
-//   content: '”';
-//   bottom: 10px;
-//   right: 20px;
-// }
 .quote-section {
   display: flex;
   justify-content: center;
@@ -234,7 +129,6 @@
 }
 
 .quote-wrapper {
-  // max-width: 1000px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -248,14 +142,14 @@
   color: #000;
   border-radius: 20px;
   clip-path: polygon(
-    0% 6%,         /* top-left corner */
-    1% 0%,         /* near top-left */
-    99% 8%,        /* near top-right */
-    100% 11%,      /* top-right corner */
-    100% 90%,      /* bottom-right */
-    99% 96%,       /* near bottom-right */
-    1% 100%,       /* near bottom-left */
-    0% 95%         /* bottom-left corner */
+    0% 6%,         
+    1% 0%,        
+    99% 8%,        
+    100% 11%,     
+    100% 90%,      
+    99% 96%,      
+    1% 100%,       
+    0% 95%        
   );
   display: flex;
   justify-content: space-between;
@@ -436,7 +330,7 @@
     background: none;
     color: #333; 
 
-    &::after {
+    &::after { 
       font-size: 24px; 
     }
   }
@@ -444,8 +338,8 @@
 
 .image-stack {
   position: relative;
-  width: 300px;
-  height: 200px;
+  width:  500px;
+  height: 300px;
 }
 
 .image-stack img {
