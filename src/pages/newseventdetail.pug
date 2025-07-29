@@ -50,42 +50,44 @@ block content
 
 
 block additional-scripts
-  script( src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js")
-  script.
-    const totalDots = 4;
+  script(src='@scripts/slider.js' type='module')
 
-    const swiper = new Swiper(".mySwiper", {
-      loop: true,
-      slidesPerView: 1,
-      spaceBetween: 30,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-        renderBullet: function (index, className) {
-          if (index < totalDots) {
-            return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
-          }
-          return ''; 
-        },
-      },
-      on: {
-        init: function () {
-          updateCustomDots(this.realIndex);
-        },
-        slideChange: function () {
-          updateCustomDots(this.realIndex);
-        },
-      },
-    });
+  //- script( src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js")
+  //- script.
+  //-   const totalDots = 4;
 
-    function updateCustomDots(realIndex) {
-      const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
-      const activeIndex = realIndex % totalDots;
-      dots.forEach((dot, i) => {
-        dot.classList.toggle("swiper-pagination-bullet-active", i === activeIndex);
-      });
-    }
+  //-   const swiper = new Swiper(".mySwiper", {
+  //-     loop: true,
+  //-     slidesPerView: 1,
+  //-     spaceBetween: 30,
+  //-     autoplay: {
+  //-       delay: 2500,
+  //-       disableOnInteraction: false,
+  //-     },
+  //-     pagination: {
+  //-       el: ".swiper-pagination",
+  //-       clickable: true,
+  //-       renderBullet: function (index, className) {
+  //-         if (index < totalDots) {
+  //-           return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
+  //-         }
+  //-         return ''; 
+  //-       },
+  //-     },
+  //-     on: {
+  //-       init: function () {
+  //-         updateCustomDots(this.realIndex);
+  //-       },
+  //-       slideChange: function () {
+  //-         updateCustomDots(this.realIndex);
+  //-       },
+  //-     },
+  //-   });
+
+  //-   function updateCustomDots(realIndex) {
+  //-     const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
+  //-     const activeIndex = realIndex % totalDots;
+  //-     dots.forEach((dot, i) => {
+  //-       dot.classList.toggle("swiper-pagination-bullet-active", i === activeIndex);
+  //-     });
+  //-   }

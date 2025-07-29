@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "ITC Garamond Std";
+  src: url("../../assets/fonts/itc-garamond-std-bold.otf") format("opentype"); // use '/' path from public folder
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 header {
   .top-header-bar {
     transition: top 0.3s ease-in-out, opacity 0.3s ease-in-out;
@@ -54,6 +61,19 @@ header {
         }
       }
     }
+
+    .logo-box {
+      .logo {
+        width: 70px;
+        height: 70px;
+      }
+      span {
+        font-family: "ITC Garamond Std", serif;
+        font-weight: 700;
+        color: #1b0695;
+      }
+    }
+
     .border-line {
       width: 60%;
       height: 2px;
@@ -66,7 +86,8 @@ header {
     z-index: 999;
     width: 100%;
     transition: top 0.3s ease;
-    .scrolllogo {
+    .scrolllogo,
+    .scrolltext {
       display: none;
     }
     ul {
@@ -196,7 +217,15 @@ header {
   .container {
     .scrolllogo {
       display: block;
+      width: 70px !important;
+      height: 70px !important;
       margin-top: -15px;
+    }
+    .scrolltext {
+      display: block;
+      font-family: "ITC Garamond Std", serif;
+      font-weight: 700;
+      color: #1b0695;
     }
   }
 }

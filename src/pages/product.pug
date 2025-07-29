@@ -10,8 +10,7 @@ block content
       .container
         .row
             .col-md-4.product-image
-              //- img#product-image(alt="Product Image") 
-              +Img({path:'image/waterintake', name:'groundwater-banner.png', alt:'product-detail', className:'product-detail'})
+              +ImageSlider(industries_image)
             .col-md-8
               h4  Submersible groundwater pumps - SP
               p#product-description
@@ -67,6 +66,45 @@ block content
                     each item in industries_image
                         +IndustriesCard({img: item.img,title: item.title,body: item.body})   
 block additional-scripts
-  //- script(src='@scripts/product.js' type='module')
+  script.
+    const totalDots = 4;
+
+    const swiper = new Swiper(".mySwiper", {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 30,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        renderBullet: function (index, className) {
+          if (index < totalDots) {
+            return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
+          }
+          return ''; 
+        },
+      },
+      on: {
+        init: function () {
+          updateCustomDots(this.realIndex);
+        },
+        slideChange: function () {
+          updateCustomDots(this.realIndex);
+        },
+      },
+    });
+
+    function updateCustomDots(realIndex) {
+      const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
+      const activeIndex = realIndex % totalDots;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("swiper-pagination-bullet-active", i === activeIndex);
+      });
+    }
+    
+    
   
   
