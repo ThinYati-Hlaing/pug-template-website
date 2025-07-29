@@ -6,6 +6,10 @@
 //     z-index: 1;
 //   }
 // }
-// .waterintake-content {
-//   padding: 30px 60px;
-// }
+.waterintake-content {
+  .container {
+    p {
+      text-align: justify;
+    }
+  }
+}

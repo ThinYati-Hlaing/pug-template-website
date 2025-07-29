@@ -19,6 +19,7 @@
       line-height: 2rem;
       color: #555;
       margin-bottom: 15px;
+      text-align: justify;
 
       &:last-child {
         margin-bottom: 0;
@@ -54,9 +55,6 @@
   // }
   .card {
     .card-body {
-      h5 {
-        font-style: none;
-      }
       .read-more-button {
         position: relative;
         // padding: 1em 2em;
@@ -87,7 +85,7 @@
         left: 2%;
         top: 50%;
         width: 1em;
-        height: 0.2em;
+        height: 0.15em;
         margin-top: -0.1rem;
         border-radius: 0.2em;
         background-color: #000;

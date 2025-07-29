@@ -1,9 +1,9 @@
 .product-detail-content {
   padding: 40px;
   .product-image {
-    img {
-      border: 1px solid #ccc;
-      border-radius: 4px;
+    .swiper {
+      width: 100%;
+      height: auto !important;
     }
   }
   .col-md-8 {

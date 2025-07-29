@@ -1,0 +1,7 @@
+mixin ImageSlider(images)
+  .swiper.mySwiper
+    .swiper-wrapper
+      each item in images
+        .swiper-slide
+          +Img(item.img)
+    .swiper-pagination
