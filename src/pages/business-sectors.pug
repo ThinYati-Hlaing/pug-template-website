@@ -38,16 +38,7 @@ block content
             .container
                 .row.business-sectors-card
                     each item in rate_other_pages
-                        .col-lg-3.col-sm-12.pb-3
-                            .card 
-                                .card-body 
-                                    +Img(item.img)
-                                    h5(style="margin-top: 10px; margin-bottom: 0px;")= item.title
-                                    p(style="margin-top: 10px; margin-bottom: 0px;")= item.body
-                                    a(href=item.link)
-                                        button.read-more-button
-                                            span.text Read More 
-                                            span.arrow
+                        +BusinessCard(item)
 block additional-scripts
     script(src='@scripts/app.js' type='module')
     script(src='@scripts/readmore.js' type='module')

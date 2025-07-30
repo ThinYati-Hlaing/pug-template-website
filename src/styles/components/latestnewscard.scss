@@ -1,0 +1,56 @@
+.latest-newscard {
+  border: none !important;
+  .card-body-2 img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+  }
+  h6 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  a {
+    .arrow {
+      position: absolute;
+      left: 32%;
+      bottom: 0;
+      width: 1em;
+      height: 0.15em;
+      margin-bottom: 10px;
+      border-radius: 0.2em;
+      background-color: #000;
+      transform: translateX(50%);
+    }
+    .arrow::before,
+    .arrow::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      width: 60%;
+      height: 100%;
+      border-radius: 0.2em;
+      background-color: #000;
+      transform-origin: right center;
+    }
+    .arrow::before {
+      bottom: -30%;
+      transform: rotate(45deg);
+      margin-top: 10px;
+    }
+    .arrow::after {
+      top: -30%;
+      transform: rotate(-45deg);
+      margin-bottom: 10px;
+    }
+
+    &:hover .text {
+      color: #1b0695;
+    }
+    &:hover .arrow,
+    &:hover .arrow::before,
+    &:hover .arrow::after {
+      background: linear-gradient(to right, #1b0695, #7b65ff);
+    }
+  }
+}
