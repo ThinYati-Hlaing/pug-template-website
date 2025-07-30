@@ -54,10 +54,26 @@
 .brochure-card {
   display: flex;
   flex-direction: column;
-  border-radius: 8px;
+  border-radius: 7px;
   border: 1px solid #ddd;
-  overflow: hidden;
   position: relative;
+
+    &:hover::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 40%;
+      background: linear-gradient(
+        to top,
+        rgba(224, 249, 255, 1) 10%,
+        rgba(224, 245, 255, 0.95) 50%,
+         rgba(224, 245, 255  , 0) 100%
+      );
+      pointer-events: none;
+      z-index: 2;
+    }
 
   .brochure-thumb {
     position: relative;
@@ -79,15 +95,21 @@
       );
       pointer-events: none;
     }
+
   }
+
+
 
   /* Info section under the image */
   .brochure-info {
+    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px 15px;
-    background: #fff;
+    height: auto;
+    padding: 0px 15px;
+    background: #fff;    
+    
 
     .title-row {
       display: flex;
@@ -97,6 +119,7 @@
       gap: 10px;
 
       .brochure-icon  {
+        z-index: 3;
       }
 
       span {
@@ -107,6 +130,7 @@
         color: #000;
         transition: all 0.3s ease;
         gap: 5px;
+        z-index: 3;
       }
     }
 
@@ -116,6 +140,7 @@
       transform: translateX(5px);
       transition: all 0.3s ease;
       cursor: pointer;
+      z-index: 3;
     }
   }
 
@@ -126,6 +151,7 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+    
 
     .arrow {
       opacity: 1;
