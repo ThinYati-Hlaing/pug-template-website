@@ -1,42 +1,102 @@
-const totalDots = 4;
-
 document.addEventListener("DOMContentLoaded", function () {
-  const swiper = new Swiper(".mySwiper", {
-    loop: true,
-    slidesPerView: 1,
-    spaceBetween: 30,
-    autoplay: {
-      delay: 2500,
-      disableOnInteraction: false,
-    },
-    pagination: {
-      el: ".swiper-pagination",
-      clickable: true,
-      renderBullet: function (index, className) {
-        if (index < totalDots) {
-          return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
-        }
-        return "";
+  // Latest News Swiper
+  const latestNewsSlider = document.querySelector(".latest-news-swiper");
+  if (latestNewsSlider) {
+    const latestSwiper = new Swiper(latestNewsSlider, {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      loop: false,
+      watchOverflow: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
       },
-    },
-    on: {
-      init: function () {
-        updateCustomDots(this.realIndex);
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+        },
+        992: {
+          slidesPerView: 3,
+        },
       },
-      slideChange: function () {
-        updateCustomDots(this.realIndex);
+      on: {
+        init: function () {
+          toggleNavVisibility(this, latestNewsSlider);
+        },
+        resize: function () {
+          toggleNavVisibility(this, latestNewsSlider);
+        },
       },
-    },
-  });
-
-  function updateCustomDots(realIndex) {
-    const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
-    const activeIndex = realIndex % totalDots;
-    dots.forEach((dot, i) => {
-      dot.classList.toggle(
-        "swiper-pagination-bullet-active",
-        i === activeIndex
-      );
     });
+
+    function toggleNavVisibility(swiper, container) {
+      const totalSlides = swiper.slides.length;
+      const windowWidth = window.innerWidth;
+      let currentSlidesPerView = 1;
+
+      if (windowWidth >= 992) {
+        currentSlidesPerView = 3;
+      } else if (windowWidth >= 768) {
+        currentSlidesPerView = 2;
+      }
+
+      const showNav = totalSlides > currentSlidesPerView;
+
+      const nextBtn = container.querySelector(".swiper-button-next");
+      const prevBtn = container.querySelector(".swiper-button-prev");
+
+      if (nextBtn && prevBtn) {
+        nextBtn.style.display = showNav ? "block" : "none";
+        prevBtn.style.display = showNav ? "block" : "none";
+      }
+    }
+  }
+
+  const otherSwiper = document.querySelector(".mySwiper");
+  if (otherSwiper) {
+    const totalDots = 4;
+
+    const swiper = new Swiper(otherSwiper, {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 30,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        renderBullet: function (index, className) {
+          if (index < totalDots) {
+            return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
+          }
+          return "";
+        },
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      on: {
+        init: function () {
+          updateCustomDots(this.realIndex);
+        },
+        slideChange: function () {
+          updateCustomDots(this.realIndex);
+        },
+      },
+    });
+
+    function updateCustomDots(realIndex) {
+      const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
+      const activeIndex = realIndex % totalDots;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle(
+          "swiper-pagination-bullet-active",
+          i === activeIndex
+        );
+      });
+    }
   }
 });
