@@ -39,71 +39,47 @@ block content
                 li Easy installation
                 li Durable
                 li Optimum price-performance ratio
-                .d-flex.justify-content-start.align-items-center.mt-3
+                .d-flex.justify-content-start.align-items-center.mt-3.mb-4
                   span Share Now:
                   .d-flex.gap-2 
                     +Img({path:'icons/social',name:'facebook.svg',alt:'facebook',className:'social-icon'})
                     +Img({path:'icons/social',name:'viber.svg',alt:'viber',className:'social-icon'})
                     +Img({path:'icons/social',name:'line.svg',alt:'line',className:'social-icon'})
                     +Img({path:'icons/social',name:'telegram.svg',alt:'telegram',className:'social-icon'})
-        section.contact-group 
-          .container
-            h3.text-center Get A Quote
-            input(type='text' placeholder='Name *' class='mb-3 name' id='name' required)
-            p Prefer Method of Contact
-            .d-flex.gap-2        
-              input(type='checkbox' name='contact-method' id='emailselect' value='email') 
-              label(for='email') Email
-              input(type='checkbox' name='contact-method' id='phoneselect' value='phone')
-              label(for="phone") Phone 
-            input(type='text' placeholder='Phone *' class='mb-3 d-none' id='phone' required)
-            input(type='text' placeholder='Email *' class='mb-3 d-none' id='email' required)
-            input(type='text' placeholder='Message *' class='mb-3 name' id='message' required)
-            button(type='submit' class='btn') Send
-        section.industries-link 
-            .container
-                .row.justify-content-center.align-items-center
-                    each item in industries_image
-                        +IndustriesCard({img: item.img,title: item.title,body: item.body})   
+                .col-md-5
+                  .card.pdf-download
+                    .card-body.d-flex.align-items-center.p-0
+                      .me-3
+                        +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
+                      .flex-grow-1
+                        h5.mb-5 SanPya Brochures
+                        .d-flex.gap-2.mt-2
+                          a(href='#', target='_blank')
+                            +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})
+                          a(href='#', download)
+                            +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
+    section.contact-group 
+      .container
+        h3.text-center Get A Quote
+        input(type='text' placeholder='Name *' class='mb-3 name' id='name' required)
+        p Prefer Method of Contact
+        .d-flex.gap-2.py-2        
+          input(type='checkbox' name='contact-method' id='emailselect' value='email') 
+          label(for='email') Email
+          input(type='checkbox' name='contact-method' id='phoneselect' value='phone')
+          label(for="phone") Phone 
+        input(type='text' placeholder='Phone *' class='mb-3 d-none' id='phone' required)
+        input(type='text' placeholder='Email *' class='mb-3 d-none' id='email' required)
+        input(type='text' placeholder='Message *' class='mb-3 name' id='message' required)
+        button(type='submit' class='btn') Send
+    section.industries-link 
+      .container
+          .row.justify-content-center.align-items-center
+              each item in industries_image
+                +IndustriesCard({img: item.img,title: item.title,body: item.body})   
 block additional-scripts
-  script.
-    const totalDots = 4;
-
-    const swiper = new Swiper(".mySwiper", {
-      loop: true,
-      slidesPerView: 1,
-      spaceBetween: 30,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-        renderBullet: function (index, className) {
-          if (index < totalDots) {
-            return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
-          }
-          return ''; 
-        },
-      },
-      on: {
-        init: function () {
-          updateCustomDots(this.realIndex);
-        },
-        slideChange: function () {
-          updateCustomDots(this.realIndex);
-        },
-      },
-    });
-
-    function updateCustomDots(realIndex) {
-      const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
-      const activeIndex = realIndex % totalDots;
-      dots.forEach((dot, i) => {
-        dot.classList.toggle("swiper-pagination-bullet-active", i === activeIndex);
-      });
-    }
+  script(src='@scripts/slider.js' type='module')
+  
     
     
   

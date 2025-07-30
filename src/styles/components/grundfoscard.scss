@@ -20,11 +20,6 @@
           .viewmore {
             display: none;
           }
-          &:hover {
-            .viewmore {
-              display: inline;
-            }
-          }
         }
 
         &:hover {
@@ -33,6 +28,9 @@
             rgb(253, 253, 253) 85%,
             rgb(207, 223, 255)
           );
+          .viewmore {
+            display: inline;
+          }
         }
       }
     }

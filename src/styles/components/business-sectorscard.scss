@@ -1,0 +1,79 @@
+.business-sectorscard {
+  .card-body {
+    width: auto !important;
+    h5 {
+      font-style: none;
+    }
+    .clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .read-more-button {
+      position: relative;
+      width: 14em;
+      height: 2.5em;
+      line-height: 1;
+      background: transparent;
+      border: 0;
+      outline: none;
+      cursor: pointer;
+      display: inline-block;
+      text-decoration: none;
+      .text {
+        position: absolute;
+        left: 20%;
+        top: 50%;
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+        font-weight: bold;
+        text-align: left;
+        transform: translate(-50%, -50%);
+      }
+      .arrow {
+        position: absolute;
+        left: 2%;
+        top: 50%;
+        width: 1em;
+        height: 0.15em;
+        margin-top: -0.1rem;
+        border-radius: 0.2em;
+        background-color: #000;
+        transform: translateX(50%);
+
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          right: 0;
+          width: 60%;
+          height: 100%;
+          border-radius: 0.2em;
+          background-color: #000;
+          transform-origin: right center;
+        }
+
+        &::before {
+          bottom: -30%;
+          transform: rotate(45deg);
+        }
+
+        &::after {
+          top: -30%;
+          transform: rotate(-45deg);
+        }
+      }
+
+      &:hover .arrow,
+      &:hover .arrow::before,
+      &:hover .arrow::after {
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+      }
+    }
+  }
+}

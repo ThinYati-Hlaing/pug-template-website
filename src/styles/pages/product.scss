@@ -14,16 +14,31 @@
       text-align: justify;
     }
     ul {
+      list-style: disc;
       li {
-        list-style-type: circle;
         text-align: justify;
+      }
+    }
+    .pdf-download {
+      width: 300px;
+      background-color: #e8e6f4;
+      border: none;
+      .pdf-icon {
+        border-radius: 4px 0 0 4px;
+      }
+      h5 {
+        background: linear-gradient(to right, #1b0695, #7b65ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
       }
     }
   }
 }
 .contact-group {
   background-color: #f5f5f5;
-  padding: 20px;
+  padding: 30px;
   .container {
     width: 500px;
     #name,
