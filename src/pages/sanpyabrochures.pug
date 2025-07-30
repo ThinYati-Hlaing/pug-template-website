@@ -1,11 +1,10 @@
 extends ../app
 
 block content 
-  .brochure-wrapper
-    section.main-brochure
-      +Img({path:'image', name:"heroimage1.png", alt:'brochure hero image', className:'brochure-image'})
-
-    .brochure-section.container
+  .brochure-wrapper 
+    +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',alt: 'sanpyabrochuresystem',title: 'Sanpya Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/sanpyabrochures.html', label: 'Sanpya Brochures' }]})  
+    section.brochure-section 
+     .container 
       .brochure-header
         h3 Sanpya Brochures
         .brochure-content

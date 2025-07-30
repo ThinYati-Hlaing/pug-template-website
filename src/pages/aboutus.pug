@@ -2,11 +2,9 @@ extends ../app
 
 block content
   .about-wrapper
-    // === About Us ===
-    section.main-about
-      +Img({path:'image',name:"heroimage1.png",alt:'image 1',className:'heroimage'})
-
-    .about-section.container  
+    +Banner({imgPath: 'image/aboutImg',imgName: 'aboutusheroImg.png',alt: 'contactus',title: 'About Us',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/aboutus.html', label: 'About Us' }]})  
+    section.about-section  
+     .container  
       .about-container
         .about-box
           .image-container  

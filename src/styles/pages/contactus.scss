@@ -1,25 +1,15 @@
 .contact-wrapper {
   width: 100%;
-  height: 100%;
-    section.main-contact {
-      width: 100%;
-      height: 500px;
-      display: flex;
-       img.heroimage {
-        width: 100%;
-        height: auto;
-        position: relative;
-      }
-    }
-
+  height: 100%; 
+ 
   .contact-section {
     .contact-container {
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
+      justify-content: center; 
       width: 100%;
-      height: 100%;
+      height: 100%; 
       margin-top: 5%;
 
       h3 {
@@ -37,7 +27,6 @@
         gap:5%;
         margin-top: 40px;
         width: 100%;
-        max-width: 1200px;
 
 .form-left {
   max-width: 100%;
@@ -161,9 +150,9 @@ textarea {
             display: flex;
             align-items: center;
             width: 50%;
-            gap: 10px;
+            gap: 10px;           
             font-weight: 600;
-            padding: 6px 0;
+            padding: 6px 15px;
             border-radius: 5px;
             background: none; // Default: no gradient
 
@@ -208,22 +197,23 @@ textarea {
   background-color: #F5F5F5;
   margin-top: 60px;
   width: 100%;
-  max-width: 1200px;
 
   .details-left,
   .details-middle,
   .details-right {
     flex-direction: column;
     border-right: 1px solid #e0e0ff;
-    border-image: linear-gradient(
-      to bottom,
-      rgba(27,6,149,0.15) 0%,      // Top faded
-      #1B0695 60%,                 // Bright center start
-      #1B0695 60%,                 // Bright center middle
-      #7B65FF 70%,                 // Bright center end
-      rgba(123,101,255,0.15) 100%  // Bottom faded
-    ) 1 100%;    gap: 20px;
-    padding: 20px 0px;
+border-image: linear-gradient(
+    to bottom,
+    rgba(27, 6, 149, 0.05) 0%,    // Very light at top
+    rgba(27, 6, 149, 0.3) 15%,    // Start getting darker
+    rgba(27, 6, 149, 0.8) 40%,    // Almost solid
+    #1B0695 50%,                  // Solid middle
+    rgba(123, 101, 255, 0.8) 70%, // Start fading down
+    rgba(123, 101, 255, 0.3) 85%, // Lighter near bottom
+    rgba(123, 101, 255, 0.05) 100% // Very light bottom
+  ) 1 100%;
+  padding: 20px 0px;
 
     p {
       background: linear-gradient(0deg, #7B65FF 0%, #1B0695 100%);
@@ -257,10 +247,10 @@ textarea {
     border-right: none;
   }
 }
-// ✅ Responsive: stack left & right on small screens
 @media (max-width: 768px) {
   .contact-details {
     flex-direction: column; 
+
 
     .details-left,
     .details-middle
