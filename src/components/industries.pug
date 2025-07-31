@@ -1,5 +1,5 @@
 mixin IndustriesCard({img, title, body})
-  .col-lg-3.col-sm-6.p-2.industries-card
+  .col-lg-3.col-sm-12.col-12.p-2.industries-card
     .card
       .image-wrapper 
         +Img(img)
@@ -11,6 +11,6 @@ mixin IndustriesCard({img, title, body})
             .arrow-wrapper
               +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
               +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
-          p(style="margin-top: 10px; margin-bottom: 0px; display: column")= body
+          p= body
           button.read-more-button
             span Read More

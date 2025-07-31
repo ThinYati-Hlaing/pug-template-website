@@ -1,3 +1,40 @@
+#footer {
+  a {
+    color: #2a2a2a;
+    text-decoration: none;
+    list-style-type: none;
+    &:hover {
+      color: #1b0695;
+    }
+  }
+  .address-container,
+  .mail-container,
+  .phone-container {
+    margin-bottom: 10px;
+    img {
+      margin-right: 10px;
+    }
+  }
+  .social-link {
+    transition: background-color 0.3s ease;
+    i {
+      width: 40px;
+      height: 40px;
+      color: #968cce;
+      padding: 10px;
+      &:hover {
+        background-color: #dfdfdf;
+        border-radius: 100%;
+      }
+    }
+  }
+
+  // .social-link:hover {
+  //   background-color: #3b5998;
+  //   color: #fff;
+  //   border-radius: 100%;
+  // }
+}
 .footer-container {
   background: linear-gradient(to right, #e0f9ff, #c9d6ff);
   width: 100%;
@@ -17,10 +54,6 @@
       .content {
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-          }
         }
       }
     }
@@ -30,10 +63,10 @@
       .content {
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-          }
+          // a {
+          //   color: #2a2a2a;
+          //   text-decoration: none;
+          // }
         }
       }
     }
@@ -48,11 +81,11 @@
         // margin-left: 30px;
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-            font-size: 14px;
-          }
+          // a {
+          //   color: #2a2a2a;
+          //   text-decoration: none;
+          //   font-size: 14px;
+          // }
         }
       }
     }
@@ -78,4 +111,7 @@
   padding: 20px 10px;
   text-align: center;
   color: #2a2a2a;
+  .footer-bottom-content {
+    color: #a0aec0;
+  }
 }

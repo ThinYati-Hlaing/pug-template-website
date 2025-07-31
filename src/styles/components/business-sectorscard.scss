@@ -74,6 +74,9 @@
       &:hover .arrow::after {
         background: linear-gradient(to right, #1b0695, #7b65ff);
       }
+      @media (max-width: 576px) {
+        width: 0;
+      }
     }
   }
 }
