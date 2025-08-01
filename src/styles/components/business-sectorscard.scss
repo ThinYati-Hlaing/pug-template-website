@@ -1,6 +1,8 @@
 .business-sectorscard {
   .card-body {
     width: auto !important;
+    cursor: pointer;
+
     h5 {
       font-style: none;
     }
@@ -19,7 +21,6 @@
       background: transparent;
       border: 0;
       outline: none;
-      cursor: pointer;
       display: inline-block;
       text-decoration: none;
       .text {
@@ -68,15 +69,14 @@
           transform: rotate(-45deg);
         }
       }
-
-      &:hover .arrow,
-      &:hover .arrow::before,
-      &:hover .arrow::after {
-        background: linear-gradient(to right, #1b0695, #7b65ff);
-      }
-      @media (max-width: 576px) {
-        width: 0;
-      }
+    }
+    &:hover .arrow,
+    &:hover .arrow::before,
+    &:hover .arrow::after {
+      background: linear-gradient(to right, #1b0695, #7b65ff);
+    }
+    @media (max-width: 576px) {
+      width: 0;
     }
   }
 }

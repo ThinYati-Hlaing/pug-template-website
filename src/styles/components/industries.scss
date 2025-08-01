@@ -110,6 +110,9 @@
             .industriesarrow1 {
               opacity: 1;
               visibility: visible;
+              @media (max-width: 768px) {
+                margin-top: -10px;
+              }
             }
 
             .industriesarrow2 {
@@ -117,14 +120,23 @@
               visibility: hidden;
             }
           }
+
           .read-more-button {
+            display: block;
             width: 100%;
             padding: 8px 0;
             border: 1px solid #c9d6ff;
             border-radius: 6px;
             background: linear-gradient(120deg, #e0f9ff, #c9d6ff);
-            color: #0026a5;
-            // margin-top: 10px;
+            color: #0026a5 !important;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 500;
+
+            &:hover {
+              text-decoration: none;
+              background: linear-gradient(120deg, #c9d6ff, #e0f9ff);
+            }
           }
 
           h5 {
@@ -151,53 +163,54 @@
           display: none !important;
         }
       }
-
-      &:hover {
-        cursor: pointer;
-        .intro {
-          height: 210px;
-          background: rgb(255, 255, 255, 0.6);
-          &::before {
-            background: linear-gradient(135deg, #0026a5, #e0f9ff);
+      @media (min-width: 768px) {
+        &:hover {
+          cursor: pointer;
+          .intro {
+            height: 210px;
+            background: rgb(255, 255, 255, 0.6);
+            &::before {
+              background: linear-gradient(135deg, #0026a5, #e0f9ff);
+            }
           }
-        }
-        .intro p,
-        .intro .read-more-button {
-          visibility: visible;
-          opacity: 1;
-          font-size: 14px;
-          color: #000;
-          margin-top: 10px;
-        }
-        .intro p {
-          line-height: 1.5em;
-          height: 110px;
-          display: -webkit-box;
-          -webkit-box-orient: vertical;
-          -webkit-line-clamp: 5; // or 120 / line-height
-          overflow: hidden;
-        }
-        .intro .arrow-wrapper .industriesarrow1 {
-          opacity: 0;
-          visibility: hidden;
-        }
+          .intro p,
+          .intro .read-more-button {
+            visibility: visible;
+            opacity: 1;
+            font-size: 14px;
+            color: #000;
+            margin-top: 10px;
+          }
+          .intro p {
+            line-height: 1.5em;
+            height: 110px;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 5; // or 120 / line-height
+            overflow: hidden;
+          }
+          .intro .arrow-wrapper .industriesarrow1 {
+            opacity: 0;
+            visibility: hidden;
+          }
 
-        .intro .arrow-wrapper .industriesarrow2 {
-          opacity: 1;
-          visibility: visible;
-        }
+          .intro .arrow-wrapper .industriesarrow2 {
+            opacity: 1;
+            visibility: visible;
+          }
 
-        .intro .d-flex {
-          margin-top: 4px;
-        }
-        .intro h5 {
-          background: linear-gradient(to right, #1b0695, #7b65ff);
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
+          .intro .d-flex {
+            margin-top: 4px;
+          }
+          .intro h5 {
+            background: linear-gradient(to right, #1b0695, #7b65ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
 
-          // For better cross-browser support
-          background-clip: text;
-          color: transparent;
+            // For better cross-browser support
+            background-clip: text;
+            color: transparent;
+          }
         }
       }
     }

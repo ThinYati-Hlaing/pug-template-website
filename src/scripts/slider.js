@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const otherSwiper = document.querySelector(".mySwiper");
   if (otherSwiper) {
-    const totalDots = 4;
+    // const totalDots = 4;
 
     const swiper = new Swiper(otherSwiper, {
       loop: true,
@@ -67,36 +67,37 @@ document.addEventListener("DOMContentLoaded", function () {
       pagination: {
         el: ".swiper-pagination",
         clickable: true,
-        renderBullet: function (index, className) {
-          if (index < totalDots) {
-            return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
-          }
-          return "";
-        },
+        // renderBullet: function (index, className) {
+        //   if (index < totalDots) {
+        //     return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
+        //   }
+        //   return "";
+        // },
+        dynamicBullets: true,
       },
       navigation: {
         nextEl: ".swiper-button-next",
         prevEl: ".swiper-button-prev",
       },
-      on: {
-        init: function () {
-          updateCustomDots(this.realIndex);
-        },
-        slideChange: function () {
-          updateCustomDots(this.realIndex);
-        },
-      },
+      // on: {
+      //   init: function () {
+      //     updateCustomDots(this.realIndex);
+      //   },
+      //   slideChange: function () {
+      //     updateCustomDots(this.realIndex);
+      //   },
+      // },
     });
 
-    function updateCustomDots(realIndex) {
-      const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
-      const activeIndex = realIndex % totalDots;
-      dots.forEach((dot, i) => {
-        dot.classList.toggle(
-          "swiper-pagination-bullet-active",
-          i === activeIndex
-        );
-      });
-    }
+    // function updateCustomDots(realIndex) {
+    //   const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
+    //   const activeIndex = realIndex % totalDots;
+    //   dots.forEach((dot, i) => {
+    //     dot.classList.toggle(
+    //       "swiper-pagination-bullet-active",
+    //       i === activeIndex
+    //     );
+    //   });
+    // }
   }
 });

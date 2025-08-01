@@ -41,8 +41,9 @@ block content
                 .row.business-sectors-card
                     each item in rate_other_pages
                         +BusinessCard(item)                        
-        section.complete-projects 
-            +Img({path:'image',name:"counter.png",alt:'complete projects',className:'counter'})
+        section.complete-projects#counter-section 
+            +Img({path:'image',name:"counter.png",alt:'complete projects',classidName:'counter d-none d-sm-block'})
+            +Img({path:'image',name:"mobilecounter.jpg",alt:'complete projects',className:'mobilecounter d-block d-sm-none '})
             .container.whitebox-counter.position-absolute.z-1.py-lg-3.py-sm-0
                 .row.text-white.fw-bold
                     .col-md-4.col-sm-12

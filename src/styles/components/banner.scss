@@ -1,21 +1,25 @@
-.header {
-  .grundofshero {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    position: relative;
-    z-index: 1;
-  }
-}
+// .header {
+//   .grundofshero {
+//     width: 100%;
+//     height: 100%;
+//     object-fit: cover;
+//     position: relative;
+//     z-index: 1;
+//   }
+// }
 .image-wrapper {
   position: relative;
   width: 100%;
   // height: 300px;
   overflow: hidden;
   img {
+    display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: cover;
+    @media (max-width: 768px) {
+      height: 200px;
+    }
   }
   .gradient-overlay {
     position: absolute;
@@ -40,5 +44,8 @@
     font-weight: 600;
     color: #000;
     z-index: 2;
+    @media (max-width: 768px) {
+      font-size: 24px;
+    }
   }
 }
