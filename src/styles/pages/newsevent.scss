@@ -16,7 +16,7 @@
   .newsevent-header {
     display: flex;
     text-align: left;
-    gap: 10%;
+    gap: 6%;
     margin:  30px 20px;
     h3 {
       font-size: 28px;
@@ -81,7 +81,7 @@
 
   .news-cardbox {
     flex: 1; 
-    display: flex;
+    display: flex; 
     flex-direction: column; 
 
 .news-cards {  
@@ -91,7 +91,6 @@
 
   .news-card {
     background: #fff;
-    border: 1px solid #eee;
     display: flex;
     flex-direction: column; 
     .news-card-text{
@@ -122,7 +121,6 @@
     .news-image {
       width: 100%;
       height: auto;
-      border-radius: 4px;
       margin-bottom: 15px;
     }
 

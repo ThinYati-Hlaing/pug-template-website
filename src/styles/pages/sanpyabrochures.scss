@@ -2,7 +2,8 @@
   width: 100%;
   padding: 60px 0;
 
-  section.main-brochure{
+  // Hero / banner section
+  section.main-brochure {
     width: 100%;
     height: 500px;
     display: flex;
@@ -14,10 +15,12 @@
     }
   }
 
+  // Brochure main content
   .brochure-section {
     max-width: 1200px;
     margin: 0 auto;
 
+    // Header section
     .brochure-header {
       display: flex;
       align-items: flex-start;
@@ -44,22 +47,26 @@
           margin-bottom: 30px;
         }
 
+        // List of categories
         .brochure-list {
           width: 100%;
           border-top: 1px solid #ddd;
 
-          .brochure-item { 
+          .brochure-item {
             padding: 20px 0;
-             .brochure-item-wrapper{
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                cursor: pointer;
-                user-select: none;
-                padding: 20px 0; 
-                border-bottom: 1px solid #ddd;
-             }
 
+            // Clickable header of each accordion
+            .brochure-item-wrapper {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              cursor: pointer;
+              user-select: none;
+              padding: 20px 0; 
+              border-bottom: 1px solid #ddd;
+            }
+
+            // Icon + text
             .brochure-icon {
               display: flex;
               align-items: center;
@@ -77,6 +84,7 @@
               }
             }
 
+            // Plus / minus button
             .brochure-toggle {
               cursor: pointer;
 
@@ -87,6 +95,7 @@
             }
           }
 
+          // Accordion panel
           .brochure-panel {
             display: none; 
             margin-top: 10px;
@@ -95,44 +104,26 @@
               display: block;
             }
 
-            .brochure-panel-header {
-              display: flex;
-              align-items: center;
-              gap: 10px;
-              margin-bottom: 20px;
-
-              img {
-                width: 24px;
-                height: 24px;
-              }
-
-              span {
-                font-weight: bold;
-                color: #1A237E;
-                font-size: 1.1rem;
-              }
-            }
-
             .brochure-panel-content {
-              display: flex;
-              flex-wrap: wrap;
-              gap: 20px;
               padding: 10px 0;
             }
 
+            // Each brochure card
             .brochure-thumb {
-              flex: 0 0 calc(33.333% - 20px);
               background: #f2f1fc;
-              display: flex;
-              align-items: center;
               border-radius: 6px;
               transition: box-shadow 0.3s ease;
+              display: flex;
+              flex-direction: row;
+              align-items: center;  
+              text-align: left;
 
               &:hover {
                 box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
               }
 
               img {
+                max-width: 100%;
                 height: auto;
                 border-radius: 4px;
               }
@@ -140,35 +131,35 @@
               .thumb-content {
                 display: flex;
                 flex-direction: column;
-                margin-left: 15px;
-                gap: 40px;
- 
+                align-items: flex-start;
+                justify-content: space-between;
+                width: 100%;
+                padding: 0 8px;
+
+
                 .title {
+                  display: block;
                   font-size: 0.95rem;
-                  color: #1A237E;
-                  margin-bottom: 10px;
                   font-weight: 600;
+                  margin-bottom: 60px;
+                  background: linear-gradient(to right, #7B65FF, #1B0695);
+                  -webkit-background-clip: text;
+                  -webkit-text-fill-color: transparent;
+                  background-clip: text;
                 }
 
                 .brochure-actions {
                   display: flex;
+                  justify-content: flex-start;
                   gap: 15px;
+                  margin-top: auto;
+                  cursor: pointer;
 
-                  i {
-                    font-size: 1rem;
-                    color: #333;
+                  .preview-icon,
+                  .download-icon {
                     cursor: pointer;
-                    transition: color 0.2s;
-
-                    &:hover {
-                      color: #1A237E;
-                    }
-                  }
-                  .download-icon{
-                    cursor: pointer;
-                  }
-                  .preview-icon{
-                    cursor: pointer;
+                    width: 20px;
+                    height: 20px;
                   }
                 }
               }
@@ -180,6 +171,7 @@
   }
 }
 
+// Responsive adjustments
 @media (max-width: 768px) {
   .brochure-header {
     flex-direction: column;
@@ -189,9 +181,5 @@
 
   .brochure-content {
     width: 100%;
-  }
-
-  .brochure-panel .brochure-thumb {
-    flex: 0 0 100%;
   }
 }

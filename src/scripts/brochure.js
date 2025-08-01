@@ -5,22 +5,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
   const selectedCategory = params.get('category');
 
-  // ✅ Handle download icon click (only preview, no auto-download)
+  // File download handler
   document.querySelectorAll('.download-icon').forEach((icon) => {
     icon.addEventListener('click', (e) => {
-      e.stopPropagation(); // Prevent accordion toggle
+      e.stopPropagation();
       const fileUrl = icon.getAttribute('data-file');
-
       if (fileUrl) {
-        // Just open in a new tab
         window.open(fileUrl, '_blank');
-      } else {
-        console.warn('No file URL found.');
       }
     });
   });
 
-  // ✅ Accordion toggle logic
   document.querySelectorAll('.brochure-item').forEach((item) => {
     const wrapper = item.querySelector('.brochure-item-wrapper');
     const toggleBtn = item.querySelector('.brochure-toggle');
@@ -34,14 +29,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     toggleImg.src = plusIcon;
 
+    // Open via URL parameter
     if (selectedCategory && categoryText === selectedCategory) {
-      panel.classList.add('active');
-      toggleImg.src = minusIcon;
+      openPanel(item, panel, toggleImg);
     }
 
     wrapper.addEventListener('click', () => {
-      const isOpen = panel.classList.toggle('active');
-      toggleImg.src = isOpen ? minusIcon : plusIcon;
+      const isOpen = panel.classList.contains('active');
+
+      // Close all first
+      closeAllPanels();
+
+      // If it was closed, open it
+      if (!isOpen) {
+        openPanel(item, panel, toggleImg);
+      }
     });
 
     toggleBtn.addEventListener('click', (e) => {
@@ -49,4 +51,34 @@ document.addEventListener('DOMContentLoaded', () => {
       wrapper.click();
     });
   });
+
+  function closeAllPanels() {
+    document
+      .querySelectorAll('.brochure-panel')
+      .forEach((p) => p.classList.remove('active'));
+    document
+      .querySelectorAll('.brochure-toggle img')
+      .forEach((img) => (img.src = plusIcon));
+  }
+
+  function openPanel(item, panel, toggleImg) {
+    panel.classList.add('active');
+    toggleImg.src = minusIcon;
+
+    // Scroll to heading (.brochure-item-wrapper), with header offset
+    const heading = item.querySelector('.brochure-item-wrapper');
+    if (heading) {
+      setTimeout(() => {
+        const headerOffset = 120; // adjust for your sticky header height
+        const elementPosition =
+          heading.getBoundingClientRect().top + window.scrollY;
+        const offsetPosition = elementPosition - headerOffset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      }, 200);
+    }
+  }
 });
