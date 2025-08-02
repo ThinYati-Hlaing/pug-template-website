@@ -1,6 +1,7 @@
 const path = require('path');
 const fs = require('fs');
 const PugPlugin = require('pug-plugin');
+const isProd = process.env.NODE_ENV === 'production';
 
 const pages = fs
   .readdirSync('./src/pages')
@@ -14,6 +15,8 @@ const pages = fs
   }, {});
 
 module.exports = {
+  mode: isProd ? 'production' : 'development',
+  devtool: isProd ? false : 'cheap-module-source-map',
   output: {
     path: path.join(__dirname, 'dist/')
   },
