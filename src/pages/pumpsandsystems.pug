@@ -1,7 +1,7 @@
 extends ../app
 
 block content
-    -let child_images = [{img : {path:'image',name:'grundfos.png',alt:'grundfos',className:"grundfos"},link:"grundfos.html"}, {img : {path:'image',name:'netzsch.png',alt:'netzsch',className:"netzsch"},link:"contact.html"}, {img : {path:'image',name:'fristam.png',alt:'fristam',className:"fristam"},link:"contact.html"}, {img : {path:'image',name:'sera.png',alt:'sera',className:"sera"},link:"contact.html"}, {img : {path:'image',name:'yamada.png',alt:'yamada',className:"yamada"},link:"contact.html"}];
+    -let child_images = [{img : {path:'image/pumpsandsystem',name:'pumps1.png',alt:'grundfos',className:"grundfos"},link:"grundfos.html"}, {img : {path:'image/pumpsandsystem',name:'pumps2.png',alt:'netzsch',className:"netzsch"},link:"contact.html"}, {img : {path:'image/pumpsandsystem',name:'pumps3.png',alt:'fristam',className:"fristam"},link:"contact.html"}, {img : {path:'image/pumpsandsystem',name:'pumps4.png',alt:'sera',className:"sera"},link:"contact.html"}, {img : {path:'image/pumpsandsystem',name:'pumps5.png',alt:'yamada',className:"yamada"},link:"contact.html"}];
 
     +Banner({imgPath: 'image/heroimage',imgName: 'pumpsandsystem.png',alt: 'pumpsandsystem',title: 'Pump and Systems',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/business-sectors.html', label: 'Business sectors' },{ href: '/pumpsandsystems.html', label: 'Pump and systems' }]})  
     section.business-sectors-content 
@@ -14,12 +14,13 @@ block content
                     p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
                     .row
                         each item in child_images
-                            .col-md-4.col-sm-6.mb-4 
+                            .col-md-4.col-sm-6.col-6.mb-4 
                                 a(href=item.link class="text-decoration-none text-dark")
                                     .child-image
                                         +Img(item.img)
-                                        .d-flex.justify-content-end.align-items-center.gap-2.more-detail  
-                                            span More Detail                          
-                                            +Img({path:'icons',name:"viewmore-arrow.svg",alt:'viewmore',className:'viewmore'})
+                                        .overlay
+                                    .more-detail 
+                                        span More Detail                          
+                                        +Img({path:'icons',name:"viewmore-arrow.svg",alt:'viewmore',className:'viewmore'})
 block additional-scripts
     script(src='@scripts/app.js' type='module')

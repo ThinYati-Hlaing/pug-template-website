@@ -1,5 +1,5 @@
 mixin IndustriesCard({img, title, body})
-  .col-lg-3.col-sm-6.p-2.industries-card
+  .col-lg-3.col-sm-6.col-12.p-2.industries-card
     .card
       .image-wrapper 
         +Img(img)
@@ -7,10 +7,11 @@ mixin IndustriesCard({img, title, body})
       .intro-wrapper
         .intro
           .d-flex.justify-content-between.align-items-center
-            h5= title
+            a(href='/brewery.html', style='text-decoration: none;')
+              h5= title
             .arrow-wrapper
               +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
               +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
-          p(style="margin-top: 10px; margin-bottom: 0px; display: column")= body
-          button.read-more-button
-            span Read More
+          p= body
+          a(href='/brewery.html').read-more-button
+            | Read More

@@ -14,19 +14,20 @@ block content
     //-     a(href='/industries.html')  Industries
     +Banner({imgPath: 'image/heroimage',imgName: 'brewery.png',alt: 'brewery',title: 'Brewery & Beverages',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/industries.html', label: 'Industries' },{ href: '/brewery.html', label: 'Brewery & Beverages' }]})
     section.industries-content
-        .row.w-100
-            .col-md-4
-                h4  Brewery & Beverages Industries
-            .col-md-8
-                .industries-list
-                    p Breweries , Beverages & Soft Drinks, Drinking Water , Winery, Distillery
-                        .row 
-                            each item in rate_other_pages
-                                .col-lg-6.col-md-6.col-sm-12.industries-content-link 
-                                 a(href=item.link class="text-decoration-none text-dark")    
-                                    .d-flex.justify-content-between.align-items-center
-                                        +Img(item.img)
-                                        h6=(item.title) 
-                                        +Img({path:'icons', name:'arrow.svg', alt:'arrow', className:'arrow'})                                       
+        .container
+            .row
+                .col-md-4
+                    h4  Brewery & Beverages Industries
+                .col-md-8
+                    .industries-list
+                        p Breweries , Beverages & Soft Drinks, Drinking Water , Winery, Distillery
+                            .row 
+                                each item in rate_other_pages
+                                    .col-lg-6.col-md-6.col-sm-12.industries-content-link 
+                                        a(href=item.link class="text-decoration-none text-dark")    
+                                            .d-flex.justify-content-between.align-items-center
+                                                +Img(item.img)
+                                                h6=(item.title) 
+                                                +Img({path:'icons', name:'arrow.svg', alt:'arrow', className:'arrow'})                                       
 block additional-scripts
     script(src='@scripts/app.js' type='module')

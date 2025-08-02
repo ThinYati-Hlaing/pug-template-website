@@ -1,61 +1,71 @@
 mixin Footer
 
-  -let myanmar_contact_data = [{link: "/", title: "No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.",img : {path:'icons',name:'location.svg',alt:'location',className:"location"}},{link: "/", title: "+95 8630 816230, +95 8630 816230 ",img : {path:'icons',name:'phone.svg',alt:'phone',className:"phone"}},{link: "/", title: "info@sanpya-engineering.com",img : {path:'icons',name:'address.svg',alt:'address',className:"address"}}];
-  -let cambodia_contact_data = [{link: "/", title: "No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.",img : {path:'icons',name:'location.svg',alt:'location',className:"location"}},{link: "/", title: "+95 8630 816230, +95 8630 816230 ",img : {path:'icons',name:'phone.svg',alt:'phone',className:"phone"}},{link: "/", title: "info@sanpya-engineering.com",img : {path:'icons',name:'address.svg',alt:'address',className:"address"}}];
-  -let laos_contact_data = [{link: "/", title: "No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.",img : {path:'icons',name:'location.svg',alt:'location',className:"location"}},{link: "/", title: "+95 8630 816230, +95 8630 816230 ",img : {path:'icons',name:'phone.svg',alt:'phone',className:"phone"}},{link: "/", title: "info@sanpya-engineering.com",img : {path:'icons',name:'address.svg',alt:'address',className:"address"}}];
-  -let business_sectors_data = [{link:"/", title: "Pump And Systems"},{link:"/", title: "ACMV System Products"},{link:"/", title: "Bulk Powder Handling"},{link:"/", title: "Wastewater And Separation "}];
-  -let pages_data = [{link:"/", title:"Home"}, {link:"/", title:"Business Sectors"},{link:"/", title:"Brochures"},{link:"/", title:"Industries"},{link:"/", title:"News and Events"},{link:"/", title:"About Us"}];
+  -let business_sectors_data = [{link:"/pumpsandsystems.html", title: "Pump And Systems"},{link:"/pumpsandsystems.html", title: "ACMV System Products"},{link:"/pumpsandsystems.html", title: "Bulk Powder Handling"},{link:"/pumpsandsystems.html", title: "Wastewater And Separation "}];
+  -let pages_data = [{link:"/", title:"Home"}, {link:"/business-sectors.html", title:"Business Sectors"},{link:"/sanpyabrochures.html", title:"Brochures"},{link:"/industries.html", title:"Industries"},{link:"/newsevent.html", title:"News and Events"},{link:"/aboutus.html", title:"About Us"}];
   -let social_media_data = [{link:"/facebook", img : {path:'icons',name:'search.png',alt:'facebook',className:"facebook"}}, {link:"/linkedin", img : {path:'icons',name:'search.png',alt:'linkedin',className:"linkedin"}}, {link:"/instagram", img : {path:'icons',name:'search.png',alt:'instagram',className:"instagram"}}, {link:"viber", img : {path:'icons',name:'search.png',alt:'viber',className:"viber"}}];
 
   footer.footer-container.mb-0#footer
     .container  
       .row 
-        .first-col.col-xl-2.col-lg-3.col-md-6.col-sm-12.pages
+        .first-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6.pages
           h6 Pages   
           .content
             each item in pages_data
               div.link-container
-                a(href=item.link,style="list-style-type:none")= item.title
-        .second-col.col-xl-2.col-lg-3.col-md-6.col-sm-12
+                a(href=item.link)= item.title
+        .second-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6
           h6 Business Sectors   
           .content
             each item in business_sectors_data
               div.link-container
                 a(href=item.link)= item.title 
-          h6 Follow Us
-          .social-media.d-flex.gap-4   
-            a(href=`/`,style="display:inline-block;margin-top:10px") 
-                +Img({path:'icons',name:"facebook-fill.svg",alt:'facebook-fill',className:'facebook-fill'})   
-            a(href=`/`,style="display:inline-block;margin-top:10px") 
-                +Img({path:'icons',name:"linkedin-fill.svg",alt:'linkedin-fill',className:'linkedin-fill'})          
+            h6.mb-2 Follow Us
+            .d-flex.justify-content-start.align-items-center.gap-2
+              a(href='/')
+                //- +Img({path:'icons/social',name:"facebook.svg",alt:'facebook',className:'facebook'})
+                i.fa-brands.fa-facebook-f.facebook
+              a(href='/')
+                //- +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedin',className:'linkedin'})
+                i.fa-brands.fa-linkedin.linkedin 
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages
           h6 Contact 
           .content
             .myanmar.mb-4
               | Myanmar
-              each item in myanmar_contact_data
-                div.link-container
-                  a(href=item.link)
-                      +Img(item.img)
-                  span= item.title
+              .address-container.d-flex.justify-content-start.gap-2
+                //- +Img({path:'icons',name:"location.svg",alt:'location',className:'location'})
+                i.fa-solid.fa-location-dot
+                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-envelope
+                a(href="mailto:#") info@sanpya-engineering.com
+              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-phone
+                a(href=`tel:`) +95 8630 816230, +95 8630 816230  
             .cambodia
               | Laos
-              each item in cambodia_contact_data
-                div.link-container
-                  a(href=item.link)
-                      +Img(item.img)
-                  span= item.title  
+              .address-container.d-flex.justify-content-start.gap-2
+                i.fa-solid.fa-location-dot
+                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-envelope
+                a(href="mailto:#") info@sanpya-engineering.com
+              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-phone
+                a(href=`tel:`) +95 8630 816230, +95 8630 816230  
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages   
           .content
-            | Cambodia
-            each item in laos_contact_data
-              div.link-container
-                a(href=item.link)
-                    +Img(item.img)
-                span= item.title      
-      //- section.d-lg-none.text-center.mt-3 
-      //-     a.text-white.px-2(href="#") Terms & Conditions 
-      //-     a.text-white.px-2.link-2(href="#") Privacy Policy
+            .laos
+              | Cambodia
+              .address-container.d-flex.justify-content-start.gap-2
+                i.fa-solid.fa-location-dot
+                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-envelope
+                a(href="mailto:#") info@sanpya-engineering.com
+              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                i.fa-solid.fa-phone
+                a(href=`tel:`) +95 8630 816230, +95 8630 816230    
   .footer-bottom 
     .footer-bottom-content  
       span @2025, Powered By Innovix Solutions

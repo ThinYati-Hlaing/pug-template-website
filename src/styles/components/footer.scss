@@ -1,3 +1,38 @@
+#footer {
+  a {
+    color: #2a2a2a;
+    text-decoration: none;
+    list-style-type: none;
+    &:hover {
+      color: #1b0695;
+    }
+  }
+  // .address-container,
+  // .mail-container,
+  // .phone-container {
+  //   margin-bottom: 10px;
+  //   img {
+  //     margin-right: 10px;
+  //   }
+  // }
+
+  i {
+    width: 40px;
+    height: 40px;
+    color: #968cce;
+    text-align: center;
+    padding: 10px;
+    &:hover {
+      background-color: #dfdfdf;
+      border-radius: 100%;
+    }
+  }
+  .facebook,
+  .linkedin {
+    background: #fff;
+    border-radius: 100%;
+  }
+}
 .footer-container {
   background: linear-gradient(to right, #e0f9ff, #c9d6ff);
   width: 100%;
@@ -17,23 +52,14 @@
       .content {
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-          }
         }
       }
     }
     .second-col {
-      // padding: 0px 20px;
       border-right: 1px solid #d4d4d4;
       .content {
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-          }
         }
       }
     }
@@ -41,18 +67,9 @@
       .myanmar {
         border-right: 1px solid #d4d4d4;
       }
-      // h6 {
-      //   margin-left: 30px;
-      // }
       .content {
-        // margin-left: 30px;
         .link-container {
           line-height: 2rem;
-          a {
-            color: #2a2a2a;
-            text-decoration: none;
-            font-size: 14px;
-          }
         }
       }
     }
@@ -62,8 +79,6 @@
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-
-    // For better cross-browser support
     background-clip: text;
     color: transparent;
     font-size: 18px;
@@ -78,4 +93,7 @@
   padding: 20px 10px;
   text-align: center;
   color: #2a2a2a;
+  .footer-bottom-content {
+    color: #a0aec0;
+  }
 }
