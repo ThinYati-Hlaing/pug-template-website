@@ -8,18 +8,18 @@ mixin Footer
     .container  
       .row 
         .first-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6.pages
-          h6 Pages   
+          strong.footer-title Pages   
           .content
             each item in pages_data
               div.link-container
                 a(href=item.link)= item.title
         .second-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6
-          h6 Business Sectors   
+          strong.footer-title Business Sectors   
           .content
             each item in business_sectors_data
               div.link-container
                 a(href=item.link)= item.title 
-            h6.mb-2 Follow Us
+            .footer-title.mb-2 Follow Us
             .d-flex.justify-content-start.align-items-center.gap-2
               a(href='/')
                 //- +Img({path:'icons/social',name:"facebook.svg",alt:'facebook',className:'facebook'})
@@ -28,10 +28,10 @@ mixin Footer
                 //- +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedin',className:'linkedin'})
                 i.fa-brands.fa-linkedin.linkedin 
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages
-          h6 Contact 
+          strong.footer-title Contact 
           .content
             .myanmar.mb-4
-              | Myanmar
+              strong Myanmar
               .address-container.d-flex.justify-content-start.gap-2
                 //- +Img({path:'icons',name:"location.svg",alt:'location',className:'location'})
                 i.fa-solid.fa-location-dot
@@ -42,8 +42,8 @@ mixin Footer
               .phone-container.d-flex.justify-content-start.align-items-center.gap-2
                 i.fa-solid.fa-phone
                 a(href=`tel:`) +95 8630 816230, +95 8630 816230  
-            .cambodia
-              | Laos
+            .laos
+              strong Laos
               .address-container.d-flex.justify-content-start.gap-2
                 i.fa-solid.fa-location-dot
                 span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
@@ -55,8 +55,8 @@ mixin Footer
                 a(href=`tel:`) +95 8630 816230, +95 8630 816230  
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages   
           .content
-            .laos
-              | Cambodia
+            .cambodia 
+              strong Cambodia
               .address-container.d-flex.justify-content-start.gap-2
                 i.fa-solid.fa-location-dot
                 span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.

@@ -1,6 +1,7 @@
 #footer {
+  color: #676767;
   a {
-    color: #2a2a2a;
+    color: #676767;
     text-decoration: none;
     list-style-type: none;
     &:hover {
@@ -75,7 +76,7 @@
     }
   }
 
-  h6 {
+  .footer-title {
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
