@@ -1,44 +1,172 @@
 mixin Header()
   //- -let top_menu_data=[{title:'Company',link:'/about.html'},{title:'Contact',link:'/contact.html'}];
   -let {top_menu_data, second_menu_data } = require('../data/menus.js')
-      header#header
+
+      div#grey-screen.d-none.position-absolute.vw-100.vh-100.mw-100.bg-black.opacity-25(style="z-index: 99;")
+      header
         .top-header-bar
-          .container
-            nav.top-header-text            
-              ul.d-flex.top-header-menu.justify-content-end
-                each item in top_menu_data
-                  if item.submenu
-                    li.nav-item.dropdown.position-static.top-header-dropdown
-                      a.nav-link.dropdown-toggle(href="#", role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}
-                      ul.dropdown-menu
-                        each subItem in item.submenu
-                          li
-                            a.dropdown-item(href=subItem.link) #{subItem.title}
-                  else
-                    li
-                      a(href=item.link) #{item.title}
-                li 
-                  a(href="/").language-changer 
-                    +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag '})
-                    span Eng
-            .d-flex.justify-content-between.align-items-center
-              .logo-box
-                .d-flex.justify-content-center.align-items-center.gap-2
-                  +Img({path:'icons', name:"logo.png", alt:'Sanpya Engineering Logo', className:'logo'})
-                  span.title Sanpya Engineering Alliance Co., Ltd.
-              .border-line
-        nav.navbar.navbar-expand-lg
-          .container
-            .d-flex.justify-content-center.align-items-center.gap-2
-              +Img({path:'icons', name:"logo.png", alt:'Sanpya Engineering Logo', className:'scrolllogo'}) 
-              span.scrolltext Sanpya Engineering Alliance Co., Ltd.           
+          nav.container.d-flex.justify-content-end
+            ul.d-flex.justify-content-end.gap-5.display-desktop
+              each item in top_menu_data
+                if item.submenu
+                  li.nav-item.dropdown.position-static.top-header-dropdown.mt-3
+                    button.fs-13.color-white.gradient-hover(
+                      type="button",
+                      data-bs-toggle="dropdown",
+                      aria-expanded="false"
+                    ) #{item.title}
+                    ul.dropdown-menu
+                      each subItem in item.submenu
+                        li
+                          a.dropdown-item.fs-13.color-white.gradient-hover(href=subItem.link) #{subItem.title}
+                else
+                  li.mt-3
+                    a.fs-13.color-white.gradient-hover(href=item.link) #{item.title}
+              li.mt-3
+                button.language-changer(
+                      type="button",
+                      data-bs-toggle="dropdown",
+                      aria-expanded="false"
+                  )
+                  +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                  span.ms-1.color-white.gradient-hover.fs-12 Eng
+                ul.dropdown-menu
+                  li
+                    a.dropdown-item.language-changer(href="/") 
+                      +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                      span.ms-1.color-txt-dark.gradient-hover.fs-12 Eng
+                  li
+                    a.dropdown-item.language-changer(href="/") 
+                      +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                      span.ms-1.color-txt-dark.gradient-hover.fs-12 MM
+
+        .logo-container.w-100
+          .logo-container-group.container.d-flex.justify-content-between.align-items-center.py-0
+            picture
+              source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
+              img.logo(src='./../assets/img/icons/logo.svg', alt='Sanpya Engineering Logo') 
+            .border-line
+            nav.mobile-nav.d-md-none.d-flex.gap-2
+              ul.d-flex.justify-content-end
+                button.language-changer(
+                      type="button",
+                      data-bs-toggle="dropdown",
+                      aria-expanded="false"
+                  )
+                  +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                  span.ms-1.gradient-text.fs-12 Eng
+                ul.dropdown-menu
+                  li
+                    a.dropdown-item.language-changer(href="/") 
+                      +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                      span.ms-1.gradient-text.fs-12 Eng
+                  li
+                    a.dropdown-item.language-changer(href="/") 
+                      +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
+                      span.ms-1.gradient-text.fs-12 MM
+              ul.d-flex.justify-content-end
+                button.search-icon.search-button
+                  svg(
+                    width="24",
+                    height="25",
+                    viewBox="0 0 24 25",
+                    fill="none",
+                    xmlns="http://www.w3.org/2000/svg"
+                  )
+                    g(clip-path="url(#clip0_3038_5445)")
+                      path(
+                        fill-rule="evenodd",
+                        clip-rule="evenodd",
+                        d="M10.5 2.90973C9.1446 2.90984 7.80887 3.23409 6.60427 3.85542C5.39966 4.47675 4.3611 5.37715 3.57525 6.48148C2.78939 7.58582 2.27902 8.86208 2.08672 10.2038C1.89442 11.5455 2.02576 12.9137 2.46979 14.1943C2.91382 15.4749 3.65766 16.6308 4.63925 17.5655C5.62084 18.5001 6.81171 19.1865 8.11252 19.5673C9.41333 19.9482 10.7864 20.0124 12.117 19.7546C13.4477 19.4969 14.6975 18.9247 15.762 18.0857L19.414 21.7377C19.6026 21.9199 19.8552 22.0207 20.1174 22.0184C20.3796 22.0161 20.6304 21.911 20.8158 21.7255C21.0012 21.5401 21.1064 21.2893 21.1087 21.0271C21.111 20.7649 21.0102 20.5123 20.828 20.3237L17.176 16.6717C18.164 15.4183 18.7792 13.9121 18.9511 12.3255C19.123 10.7388 18.8448 9.13575 18.1482 7.69982C17.4517 6.2639 16.3649 5.05309 15.0123 4.20596C13.6597 3.35884 12.096 2.90962 10.5 2.90973ZM4.00001 11.4097C4.00001 9.68582 4.68483 8.03252 5.90382 6.81353C7.1228 5.59455 8.7761 4.90973 10.5 4.90973C12.2239 4.90973 13.8772 5.59455 15.0962 6.81353C16.3152 8.03252 17 9.68582 17 11.4097C17 13.1336 16.3152 14.7869 15.0962 16.0059C13.8772 17.2249 12.2239 17.9097 10.5 17.9097C8.7761 17.9097 7.1228 17.2249 5.90382 16.0059C4.68483 14.7869 4.00001 13.1336 4.00001 11.4097Z",
+                        fill="#444444"
+                      )
+                    defs
+                      clipPath(id="clip0_3038_5445")
+                        rect(
+                          width="24",
+                          height="24",
+                          fill="white",
+                          transform="translate(0 0.909729)"
+                        )
+
+                .search-dropdown.dropdown-menu.w-100.border-0.shadow.mt-2.px-4.py-3(style="display: none;")
+                  .d-flex.justify-content-center.align-items-center
+                    input.form-control.mb-3.w-50(type="text", placeholder="What are you looking for? Type to search...")                    
+                  .d-flex.flex-wrap.gap-2
+                    a(href='/searchproduct.html')
+                    span.badge.bg-light.text-dark.px-3.py-2 Building Material
+                    span.badge.bg-light.text-dark.px-3.py-2 Grundfos
+                    span.badge.bg-light.text-dark.px-3.py-2 Machining
+                    span.badge.bg-light.text-dark.px-3.py-2 Eurovent
+                    span.badge.bg-light.text-dark.px-3.py-2 Munter 
+              ul.d-flex.justify-content-end
+                button#HamburgerMenu.btn.d-inline-flex.text-dark.border-0.shadow-none.p-0(type="button")
+                  svg.openHamburgerIcon.d-block(
+                    xmlns="http://www.w3.org/2000/svg",
+                    width="24",
+                    height="24",
+                    fill="none",
+                    stroke="currentColor",
+                    viewBox="0 0 24 24"
+                  )
+                    path(
+                      stroke-linecap="round",
+                      stroke-linejoin="round",
+                      stroke-width="2",
+                      d="M4 6h16M4 12h16M4 18h16"
+                    )
+                  svg.closeHamburgerIcon.d-none(
+                    xmlns="http://www.w3.org/2000/svg",
+                    width="24",
+                    height="24",
+                    fill="none",
+                    stroke="currentColor",
+                    viewBox="0 0 24 24"
+                  )
+                    path(
+                      stroke-linecap="round",
+                      stroke-linejoin="round",
+                      stroke-width="2",
+                      d="M6 18L18 6M6 6l12 12"
+                    )
+        #drawer.position-fixed.top-0.end-0.shadow-lg.text-white(
+          style="margin-top: 50px; height: 100vh; max-height: 100vh; width: 90vw; background: white; transform: translateX(100%); transition: transform 0.3s ease-in-out; z-index: 100;"
+        )
+          //- Drawer content
+          .d-flex.flex-column.align-items-center.text-center
+            //- Navigation links
+            nav.d-flex.flex-column.align-items-center.text-center.w-100.overflow-y-scroll
+              +renderMenu(second_menu_data)
+              each item in top_menu_data
+                if item.submenu
+                  button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                    data-discover="true"
+                  ) #{item.title}
+                    i.fa-solid.fa-plus
+                    .submenus.w-100.d-none.flex-column
+                      each subItem in item.submenu
+                        a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                          href=subItem.link,
+                          data-discover="true"
+                        ) #{subItem.title}
+                else
+                a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                    href=item.link,
+                    data-discover="true"
+                  ) #{item.title}
+        
+        nav.navbar.navbar-expand-lg.p-0.py-2
+          .container.d-flex.justify-content-between.align-items-center
+            picture
+              source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
+              img.scrolllogo(src='./../assets/img/icons/logo.svg', alt='Sanpya Engineering Logo') 
             .collapse.navbar-collapse#navbarSupportedContent
               ul.navbar-nav.ms-auto.second_menu
                 -for (let i = 0; i < second_menu_data.length; i++)
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
-                    li.nav-item.dropdown.position-static#main-menu
-                      a.nav-link.dropdown-toggle.second_menu(href="#", id="dropdown#{i}", role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
+                    li.d-flex.align-items-start.nav-item.dropdown.position-static
+                      a.nav-link.dropdown-toggle.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                       .dropdown-menu.w-100.border-0.shadow(aria-labelledby="dropdown#{i}")
                         .container-fluid
                           .row
@@ -102,10 +230,10 @@ mixin Header()
                                   span|Read More
                                   +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
                   else
-                    li.nav-item
+                    li.d-flex.align-items-start.nav-item
                       a.nav-link.second_menu(href=item.link) #{item.title}
                 li.nav-item.dropdown.position-static
-                  button.search-icon#search-icon 
+                  button.search-icon.search-button
                     +Img({path:'icons',name:"search.png",alt:'search icon',className:'search-icon-logo'})
                   .search-dropdown.dropdown-menu.w-100.border-0.shadow.mt-2.px-4.py-3(style="display: none;")
                     .d-flex.justify-content-center.align-items-center
@@ -119,6 +247,43 @@ mixin Header()
                       span.badge.bg-light.text-dark.px-3.py-2 Munter 
       script(src='@scripts/header.js' type='module') 
 
-                   
-    
-        
+
+mixin renderMenu(items)
+  each item in items
+    if item.subMenuChild
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+        data-discover="true"
+      )
+        | #{item.title}
+        i.fa-solid.fa-plus
+      .submenus.ps-5.w-100.d-none.flex-column
+        +renderMenu(item.subMenuChild)
+    else if item.subMenu
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+        data-discover="true"
+      )
+        | #{item.title}
+        i.fa-solid.fa-plus
+      .submenus.ps-5.w-100.d-none.flex-column
+        +renderMenu(item.subMenu)
+    else if item.data
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+        data-discover="true"
+      )
+        | #{item.title}
+        i.fa-solid.fa-plus
+      .submenus.ps-5.w-100.d-none.flex-column
+        +renderMenu(item.data)
+    else if item.subData
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+        data-discover="true"
+      )
+        | #{item.title}
+        i.fa-solid.fa-plus
+      .submenus.ps-5.w-100.d-none.flex-column
+        +renderMenu(item.subData)
+    else
+      a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+        href="/",
+        data-discover="true"
+      ) #{item.title}

@@ -1,9 +1,9 @@
 /*========== Partial Files Import: ==========*/
 
 @use "./abstracts/variables";
-@use "abstracts/fonts";
 @use "base/reset";
 @use "base/base";
+@use "base/MyUtil";
 
 @use "components/header";
 @use "components/footer";
