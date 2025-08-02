@@ -4,7 +4,7 @@ const PugPlugin = require('pug-plugin');
 
 const pages = fs
   .readdirSync('./src/pages')
-  .filter((fileName) => fileName.endsWith('.pug'))
+  .filter((fileName) => fileName.endsWith('index.pug'))
   .reduce((acc, fileName) => {
     // Get the base name of the file without the extension
     const baseName = path.basename(fileName, '.pug');
