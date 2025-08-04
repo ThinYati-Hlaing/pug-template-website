@@ -279,7 +279,24 @@ header {
   transition: all 0.3s ease-in-out;
 }
 
-.gradient-hover:after {
+.gradient-hover-underline {
+  // color: #fff;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+.gradient-hover-underline:hover {
+  background-image: linear-gradient(
+    to right,
+    #8855e1 20%,
+    #1b0695 60%
+  ) !important;
+  color: transparent !important;
+  background-clip: text !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.gradient-hover-underline:after {
   content: '';
   position: absolute;
   left: 0;
@@ -291,7 +308,7 @@ header {
   transition: opacity 0.2s ease-in-out;
 }
 
-.gradient-hover:hover:after {
+.gradient-hover-underline:hover:after {
   content: '';
   position: absolute;
   left: 0;
