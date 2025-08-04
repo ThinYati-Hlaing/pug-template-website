@@ -166,7 +166,7 @@ mixin Header()
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
                     li.d-flex.align-items-start.nav-item.dropdown.position-static
-                      a.nav-link.dropdown-toggle.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
+                      a.nav-link.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                       .dropdown-menu.w-100.border-0.shadow(aria-labelledby="dropdown#{i}")
                         .container-fluid
                           .row
@@ -231,7 +231,7 @@ mixin Header()
                                   +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
                   else
                     li.d-flex.align-items-start.nav-item
-                      a.nav-link.second_menu(href=item.link) #{item.title}
+                      a.nav-link.second_menu.color-white.gradient-hover(href=item.link) #{item.title}
                 li.nav-item.dropdown.position-static
                   button.search-icon.search-button
                     +Img({path:'icons',name:"search.png",alt:'search icon',className:'search-icon-logo'})

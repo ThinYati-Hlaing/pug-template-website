@@ -264,6 +264,7 @@ header {
 
 .gradient-hover {
   // color: #fff;
+  position: relative;
   transition: all 0.3s ease-in-out;
 }
 
@@ -276,6 +277,34 @@ header {
   color: transparent !important;
   background-clip: text !important;
   transition: all 0.3s ease-in-out;
+}
+
+.gradient-hover:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, #8855e1 20%, #1b0695 60%);
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.gradient-hover:hover:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, #8855e1 20%, #1b0695 60%);
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.gradient-hover:hover::after {
+  // transform: scaleX(1);
 }
 
 .border-line {
