@@ -1,23 +1,23 @@
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener('DOMContentLoaded', function () {
   // Latest News Swiper
-  const latestNewsSlider = document.querySelector(".latest-news-swiper");
+  const latestNewsSlider = document.querySelector('.latest-news-swiper');
   if (latestNewsSlider) {
     const latestSwiper = new Swiper(latestNewsSlider, {
       slidesPerView: 1,
       spaceBetween: 20,
-      loop: false,
+      loop: true,
       watchOverflow: true,
       navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
       },
       breakpoints: {
         768: {
-          slidesPerView: 2,
+          slidesPerView: 2
         },
         992: {
-          slidesPerView: 3,
-        },
+          slidesPerView: 3
+        }
       },
       on: {
         init: function () {
@@ -25,8 +25,8 @@ document.addEventListener("DOMContentLoaded", function () {
         },
         resize: function () {
           toggleNavVisibility(this, latestNewsSlider);
-        },
-      },
+        }
+      }
     });
 
     function toggleNavVisibility(swiper, container) {
@@ -42,17 +42,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const showNav = totalSlides > currentSlidesPerView;
 
-      const nextBtn = container.querySelector(".swiper-button-next");
-      const prevBtn = container.querySelector(".swiper-button-prev");
+      const nextBtn = container.querySelector('.swiper-button-next');
+      const prevBtn = container.querySelector('.swiper-button-prev');
 
       if (nextBtn && prevBtn) {
-        nextBtn.style.display = showNav ? "block" : "none";
-        prevBtn.style.display = showNav ? "block" : "none";
+        nextBtn.style.display = showNav ? 'block' : 'none';
+        prevBtn.style.display = showNav ? 'block' : 'none';
       }
     }
   }
 
-  const otherSwiper = document.querySelector(".mySwiper");
+  const otherSwiper = document.querySelector('.mySwiper');
   if (otherSwiper) {
     // const totalDots = 4;
 
@@ -62,10 +62,10 @@ document.addEventListener("DOMContentLoaded", function () {
       spaceBetween: 30,
       autoplay: {
         delay: 2500,
-        disableOnInteraction: false,
+        disableOnInteraction: false
       },
       pagination: {
-        el: ".swiper-pagination",
+        el: '.swiper-pagination',
         clickable: true,
         // renderBullet: function (index, className) {
         //   if (index < totalDots) {
@@ -73,12 +73,12 @@ document.addEventListener("DOMContentLoaded", function () {
         //   }
         //   return "";
         // },
-        dynamicBullets: true,
+        dynamicBullets: true
       },
       navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      }
       // on: {
       //   init: function () {
       //     updateCustomDots(this.realIndex);

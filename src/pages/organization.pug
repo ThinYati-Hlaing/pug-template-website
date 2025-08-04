@@ -23,17 +23,18 @@ block content
                 +Img({path:'image',name:`Orgimg${index+1}.svg`,alt:'flag image',className:'img-fluid w-100'})
               .col-lg-6.team-info.d-flex.flex-column.justify-content-center.p-3
                 .info-text
-                  h4 Elena Moreau 
-                  p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
+                  .info-wrap
+                      h4 Elena Moreau 
+                      p A visionary with a passion for aesthetics and storytelling. Elena shapes the visual language behind everything we do.
                   a(href="#")
                     +Img({path:'icons/social',name:"linkedIn.png",alt:'linkedIn image',className:'flag'})
 
-      .row.card-container.g-4.mt-4
+      .row.card-container.g-4.mt-4.mb-4 
         each val, i in ['org1','org2','org3','org4','org5','org6','org7','org8']
           .col-12.col-sm-6.col-lg-3
-            .card.h-100 
+            .card
               +Img({path:'image/org',name:`${val}.png`,alt:'image',className:'img-fluid'})
-              .card-info.p-3.d-flex.justify-content-between
+              .card-info.d-flex.justify-content-between
                 .card-text
                   h4 #{['James Smith', 'Emily Nguyen', 'Aisha Rahman', 'Carlos Herrera', 'Michael Okafor', 'Rebecca Stone', 'Sophia Roberts', 'Nina Thompson'][i]}
                   p #{['(Program Director)', 'Senior Civil Engineer', 'Electrical Design Engineer', 'Automation/Software Engineer', 'Operations Manager', 'Project Manager', 'CAD Technician', 'Human Resources Manager'][i]}

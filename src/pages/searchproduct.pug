@@ -3,10 +3,14 @@ extends ../app
 block content
 
   .searchproject-wrapper
-    section.main-searchproject
-      +Img({path:'image', name:"heroimage1.png", alt:'brochure hero image', className:'brochure-image'})
-
-    .searchproject-section.container
+    +Banner({imgPath: 'image/searchProducts',imgName: 'searchbannerImg.png',alt: 'SearchProducts',title: '',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/searchproduct.html', label: 'Searchresults' }]})  
+     // Search bar overlay
+    .searchbar-wrapper
+        .container
+            form.search-form(action="#" method="GET")
+                img.search-icon(src="../assets/img/image/searchProducts/searchbaricon.svg" alt="Search")
+                input.search-input(type="text" placeholder="Products")
+    section.container.searchproject-section
       .search-header
         h3 Search Results for "Products"
         .search-content
@@ -51,5 +55,7 @@ block content
                 a.next(href="#")
                     | Next Page     
                     img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+block additional-scripts
+  script(type="module" src='@scripts/searchProduct.js')
       
       
