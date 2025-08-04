@@ -1,15 +1,10 @@
-mixin Banner({imgPath, imgName, alt, title, breadcrumbs})
+mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
   section.header.position-relative
     .image-wrapper.position-relative
-      +Img({path: imgPath, name: imgName, alt: alt, className: 'industries'})
+      +Img({path: imgPath, name: imgName, alt: alt, className: 'banner d-none d-md-block'})
+      +Img({path: imgPath, name: imgMobileName, alt: alt, className: 'banner d-block d-md-none'})
       .gradient-overlay
       .overlay-text= title
-  //- if breadcrumbs
-  //-   section.business-sectors.d-flex.gap-2
-  //-     each crumb, index in breadcrumbs
-  //-       if index > 0
-  //-         +Img({path: 'icons', name: 'vector.svg', alt: 'vector', className: 'vector'})
-  //-       a(href=crumb.href)= crumb.label
   if breadcrumbs
   .bread-crumb 
     .container
@@ -20,7 +15,7 @@ mixin Banner({imgPath, imgName, alt, title, breadcrumbs})
               |  » 
             if index === breadcrumbs.length - 1
               span.breadcrumb_last(aria-current="page")
-                strong= crumb.label
+                span= crumb.label
             else if index === 1
               span
                 a(href=crumb.href).custom_breadcrumb= crumb.label

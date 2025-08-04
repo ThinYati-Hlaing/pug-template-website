@@ -1,18 +1,17 @@
 .about-wrapper {
   width: 100%;
   padding: 60px 0;
-    section.main-about {
+  section.main-about {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    margin: 0px;
+    img.heroimage {
       width: 100%;
-      height: 500px;
-      display: flex;
-      margin: 0px;
-       img.heroimage {
-        width: 100%;
-        height: auto;
-        position: relative;
-      }
+      height: auto;
+      position: relative;
     }
-
+  }
 
   .about-section {
     width: 100%;
@@ -30,7 +29,7 @@
         gap: 20px;
       }
 
-       .image-stack {
+      .image-stack {
         flex: 1 1 30%;
         position: relative;
         display: flex;
@@ -79,27 +78,26 @@
           padding-left: 0;
           margin: 0;
 
-  li {
-    position: relative;
-    padding-left: 25px; /* space for the bullet */
-    margin-bottom: 8px;
-    font-size: 1rem;
-    line-height: 1.5;
+          li {
+            position: relative;
+            padding-left: 25px; /* space for the bullet */
+            margin-bottom: 8px;
+            font-size: 1rem;
+            line-height: 1.5;
 
-    &::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 8px; 
-      height: 8px;
-      background-color: #007bff; 
-      border-radius: 50%; 
-    }
-  }
-}
-
+            &::before {
+              content: "";
+              position: absolute;
+              left: 0;
+              top: 50%;
+              transform: translateY(-50%);
+              width: 8px;
+              height: 8px;
+              background-color: #007bff;
+              border-radius: 50%;
+            }
+          }
+        }
 
         // ul {
         //   padding-left: 20px;
@@ -133,7 +131,7 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-} 
+}
 
 .quote-box {
   background-color: #f1eefc;
@@ -142,14 +140,14 @@
   color: #000;
   border-radius: 20px;
   clip-path: polygon(
-    0% 6%,         
-    1% 0%,        
-    99% 8%,        
-    100% 11%,     
-    100% 90%,      
-    99% 96%,      
-    1% 100%,       
-    0% 95%        
+    0% 6%,
+    1% 0%,
+    99% 8%,
+    100% 11%,
+    100% 90%,
+    99% 96%,
+    1% 100%,
+    0% 95%
   );
   display: flex;
   justify-content: space-between;
@@ -172,15 +170,15 @@
   font-size: 1rem;
   line-height: 1.6;
 }
- 
+
 .quoteopen,
 .quoteclose {
   height: auto;
-  position: absolute;   
+  position: absolute;
   z-index: 0;
 }
 
-.quoteopen { 
+.quoteopen {
   top: -80px;
 }
 
@@ -201,16 +199,13 @@
   height: auto;
 }
 
-
-  .mission-bg-section {
+.mission-bg-section {
   position: relative;
   width: 100%;
   padding: 80px 0;
   overflow: hidden;
 
-    
-  
-   .mission-bg-image {
+  .mission-bg-image {
     position: absolute;
     top: 0;
     left: 0;
@@ -221,49 +216,48 @@
     z-index: 1;
   }
 
-  
   .mission-overlay {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('../../assets/img/image/missioncontactbg.svg');
+    background-image: url("../../assets/img/image/missioncontactbg.svg");
     background-size: cover;
     z-index: 2;
   }
-  
+
   .mission-content {
     position: relative;
     z-index: 3;
     display: flex;
     flex-direction: column;
     gap: 40px;
-    
+
     .mission-item {
       background-color: rgba(255, 255, 255, 0.85);
       padding: 40px;
       border-radius: 8px;
       position: relative;
 
-      .mission-icons{
+      .mission-icons {
         display: flex;
         gap: 10px;
       }
-      
+
       .mission-icon {
-        width:  8px;
+        width: 8px;
         height: 35px;
         background: #007bff;
         margin-bottom: 20px;
       }
-      
+
       h2 {
         font-size: 28px;
         margin-bottom: 20px;
         color: #333;
       }
-      
+
       p {
         font-size: 16px;
         line-height: 1.6;
@@ -303,24 +297,24 @@
     align-items: center;
   }
   .client-container {
-      width: 100%;
-    }
+    width: 100%;
+  }
   .clients-grid-box {
-     display: flex;
-      flex-direction: column;
-      gap: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
     .client-row {
-        display: flex;
-        flex-direction: row; // <-- Ensure logos are in a row
-        justify-content: center;
-        gap: 30px;    }
+      display: flex;
+      flex-direction: row; // <-- Ensure logos are in a row
+      justify-content: center;
+      gap: 30px;
+    }
     .client-logo {
-          flex: 0 1 180px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          
-        }
+      flex: 0 1 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
   }
 
   .swiper-button-next,
@@ -328,17 +322,17 @@
     width: 32px;
     height: 32px;
     background: none;
-    color: #333; 
+    color: #333;
 
-    &::after { 
-      font-size: 24px; 
+    &::after {
+      font-size: 24px;
     }
   }
 }
 
 .image-stack {
   position: relative;
-  width:  500px;
+  width: 500px;
   height: 300px;
 }
 
@@ -351,23 +345,23 @@
   transition: all 1.2s ease-in-out;
   transform: scale(0.95);
   z-index: 1;
-  pointer-events: none;  
+  pointer-events: none;
 }
 
 .image-stack img.back {
-  z-index: 2; 
+  z-index: 2;
   transform: scale(0.95);
 }
 
 .image-stack img.middle {
-  z-index: 3;  
+  z-index: 3;
   transform: scale(0.98);
 }
 
 .image-stack img.front {
-  z-index: 1; 
+  z-index: 1;
   transform: scale(1);
-} 
+}
 
 // Optional responsive tweaks
 @media (max-width: 768px) {
@@ -384,27 +378,27 @@
     position: static;
 
     img:nth-child(2),
-    img:nth-child(3) {   
+    img:nth-child(3) {
       position: static;
-    } 
+    }
   }
-      .quote-box {
-      display: flex;
-      flex-direction: column;
-      }
+  .quote-box {
+    display: flex;
+    flex-direction: column;
+  }
 
-       .mission-bg-section {
-         padding: 60px 0;
-    
-          .mission-content {
-            gap: 30px;
-      
-            .mission-item {
-              padding: 30px 20px;
-        
-              h2 {
-              font-size: 24px;
-             }
+  .mission-bg-section {
+    padding: 60px 0;
+
+    .mission-content {
+      gap: 30px;
+
+      .mission-item {
+        padding: 30px 20px;
+
+        h2 {
+          font-size: 24px;
+        }
       }
     }
   }
@@ -423,5 +417,4 @@
       }
     }
   }
-
 }
