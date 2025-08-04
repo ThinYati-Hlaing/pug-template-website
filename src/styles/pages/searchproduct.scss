@@ -1,6 +1,57 @@
 .searchproject-wrapper {
+  position: relative;
   width: 100%;
   padding: 60px 0;
+  .searchbar-wrapper {
+    position: absolute; 
+    top: 20%; 
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 50px;
+    max-width: 870px;
+    padding: 0 15px;
+    z-index: 10;
+    img{
+      color: #000;
+    }
+
+  .search-form {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #7B65FF;
+    border-radius: 6px;
+    padding: 8px 14px;
+
+    .search-icon {
+      width: 18px;
+      height: 18px;
+      margin-right: 10px;
+    }
+
+    .search-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+    .searchbar-wrapper {
+      position: absolute;
+      top: 10%;
+      left: 0;
+      right: 0;
+      transform: none;
+      margin: 15px auto; // centered inside container
+      max-width: 90%; // fits within mobile screen
+      bottom: auto;
+    }
+  }
 
   section.main-searchproject{
     width: 100%;
@@ -15,7 +66,6 @@
   }
 
   .searchproject-section {
-    max-width: 1200px;
     margin: 0 auto;
 
     .search-header {
@@ -26,6 +76,7 @@
       gap: 50px;
 
       h3 {
+        width: 300px;
         font-size: 24px;
         font-weight: 700;
         flex: 0 0 auto; // keeps h3 fixed width

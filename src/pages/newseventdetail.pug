@@ -3,27 +3,30 @@ extends ../app
 block content
 
   .newseventdetail-wrapper
-    section.main-newsevent
-      +Img({path:'image', name:"heroimage1.png", alt:'newsevent image', className:'heroimage'})
-    .newseventdetail-section.container 
+    +Banner({imgPath: 'image/newsevent',imgName: 'newseventdetail.png',alt: 'newseventdetail',title: 'News and Events',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/newsevent.html', label: 'News and Events' },{ href: 'newseventdetail.html', label: 'Detail' }]})  
+    section.newseventdetail-section
       .detail-article 
-        .detail-image-text.row 
-          .col-lg-6.col-12
-           .swiper.mySwiper  
-            .swiper-wrapper
-              each val in [1,2,3,4]
-                +Img({ path:'image/newsevent', name:`newsdetailimg.svg`, alt:`image`, className:' detail-image swiper-slide' })
-                +Img({path:'image/newsevent', name:"newsimg1.svg", alt:'image', className:' detail-image swiper-slide'})
-
-            .swiper-pagination
-          .col-lg-6.col-12 
-            .detail-text      
+        .container
+          .detail-image-text.row 
+            .col-lg-6.col-12.mt-2
+              .slider-rounded
+                .swiper.mySwiper  
+                  .swiper-wrapper
+                    each val in [1, 2, 3, 4]
+                      .swiper-slide
+                        +Img({ path:'image/newsevent', name:`newsdetailimg.svg`, alt:`image ${val}`, className:'detail-image' }) 
+                    each val in [1, 2, 3, 4]
+                      .swiper-slide
+                        +Img({ path:'image/newsevent', name:`newsimg1.svg`, alt:`image ${val+4}`, className:'detail-image' })            
+                  .swiper-pagination
+            .col-lg-6.col-12.pt-md-2            
+             .detail-text      
               h4 Digital Transformation Accelerates Across Mechanical Industries
               hr 
               span.date 5 Jan 2025
               p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagittis. 
               p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagitt Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagittis. 
-              p Share Now :
+              span.socialicon Share Now :
                 a(href="#") 
                     +Img({path:'image/newsevent', name:"facebookicon.svg", alt:'Facebook', className:'social-icon'})
                 a(href="#")
@@ -34,6 +37,7 @@ block content
                     +Img({path:'image/newsevent', name:"telegramicon.svg", alt:'Telegram', className:'social-icon'})
 
       .other-news 
+       .container 
         h3 Other News 
         .news-cards
           each val in [1,2,3]
@@ -52,42 +56,3 @@ block content
 block additional-scripts
   script(src='@scripts/slider.js' type='module')
 
-  //- script( src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js")
-  //- script.
-  //-   const totalDots = 4;
-
-  //-   const swiper = new Swiper(".mySwiper", {
-  //-     loop: true,
-  //-     slidesPerView: 1,
-  //-     spaceBetween: 30,
-  //-     autoplay: {
-  //-       delay: 2500,
-  //-       disableOnInteraction: false,
-  //-     },
-  //-     pagination: {
-  //-       el: ".swiper-pagination",
-  //-       clickable: true,
-  //-       renderBullet: function (index, className) {
-  //-         if (index < totalDots) {
-  //-           return `<span class="${className} custom-dot" data-dot-index="${index}"></span>`;
-  //-         }
-  //-         return ''; 
-  //-       },
-  //-     },
-  //-     on: {
-  //-       init: function () {
-  //-         updateCustomDots(this.realIndex);
-  //-       },
-  //-       slideChange: function () {
-  //-         updateCustomDots(this.realIndex);
-  //-       },
-  //-     },
-  //-   });
-
-  //-   function updateCustomDots(realIndex) {
-  //-     const dots = document.querySelectorAll(".swiper-pagination .custom-dot");
-  //-     const activeIndex = realIndex % totalDots;
-  //-     dots.forEach((dot, i) => {
-  //-       dot.classList.toggle("swiper-pagination-bullet-active", i === activeIndex);
-  //-     });
-  //-   }

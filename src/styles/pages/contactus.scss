@@ -59,11 +59,6 @@
   margin-bottom: 5px;
 }
 
-// .required {
-//   color: red;
-//   margin-left: 3px;
-// }
-
 input[type="text"] {
   width: 100%;
   padding: 14px 10px 10px 10px;
@@ -96,16 +91,6 @@ input:valid + label {
   background: white;
   padding: 0 4px;
 }
-
-// input{
-//   padding: 10px 12px;
-//   border: none;
-//   border-bottom: 1px solid #ccc;
-//   font-size: 15px;
-//   background-color: transparent;
-//   outline: none;
-//   transition: border-color 0.3s;
-// }
 
 input:focus, textarea:focus {
   border-bottom: 1px solid #7B65FF;
@@ -208,16 +193,16 @@ textarea {
   .details-right {
     flex-direction: column;
     border-right: 1px solid #e0e0ff;
-    border-image: linear-gradient(
-    to bottom,
-    rgba(27, 6, 149, 0.05) 0%,    // Very light at top
-    rgba(27, 6, 149, 0.3) 15%,    // Start getting darker
-    rgba(27, 6, 149, 0.8) 40%,    // Almost solid
-    #1B0695 50%,                  // Solid middle
-    rgba(123, 101, 255, 0.8) 70%, // Start fading down
-    rgba(123, 101, 255, 0.3) 85%, // Lighter near bottom
-    rgba(123, 101, 255, 0.05) 100% // Very light bottom
-  ) 1 100%;
+border-image: linear-gradient(
+  to bottom,
+  rgba(27, 6, 149, 0.05) 0%,
+  rgba(27, 6, 149, 0.3) 15%,
+  rgba(27, 6, 149, 0.8) 40%,
+  #1B0695 50%,
+  rgba(123, 101, 255, 0.8) 70%,
+  rgba(123, 101, 255, 0.3) 85%,
+  rgba(123, 101, 255, 0.05) 100%
+) 1 100%;
   padding: 20px 0px;
 
     p {
@@ -259,15 +244,36 @@ textarea {
     flex-direction: column;
 
     .details-left,
-    .details-middle
-     {
-      border-right: none;
-      border-bottom: 4px solid transparent;
-      border-image: linear-gradient(to right, #1B0695, #7B65FF) 1 100%;
+    .details-middle {
+      border-right: none; /* Remove side border */
+
+      /* Add bottom border that matches the side gradient */
+      border-bottom: 1px solid transparent;
+      border-bottom-width: 1px;
+      border-bottom-style: solid;
+
+      border-image: linear-gradient(
+        to right,
+        rgba(27, 6, 149, 0.05) 0%,
+        rgba(27, 6, 149, 0.3) 15%,
+        rgba(27, 6, 149, 0.8) 40%,
+        #1B0695 50%,
+        rgba(123, 101, 255, 0.8) 70%,
+        rgba(123, 101, 255, 0.3) 85%,
+        rgba(123, 101, 255, 0.05) 100%
+      ) 1; /* Rotated version of your border-right */
+
+      border-image-slice: 1;
+      border-image-repeat: stretch;
+
       padding-left: 0;
     }
+
+    .details-right {
+      border-bottom: none; /* No bottom border on last one */
+    }
   }
- } 
+}
 
  @media (max-width: 576px) {
   .contact-form {

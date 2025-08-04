@@ -1,6 +1,5 @@
 .newseventdetail-wrapper {
   width: 100%;
-  padding: 60px 0;
 
   section.main-newsevent {
     width: 100%;
@@ -21,103 +20,46 @@
     .detail-article {
       display: flex;
       flex-direction: column;
-
+      margin-top: 50px;
       .detail-image-text {
-        display: flex;
-        // gap: 40px;
-        flex-wrap: wrap; 
-        padding: 10px 0;
+        .detail-text a img {
+          margin-left: 5px;
+        }
+       .detail-text span {
+            font-weight: bold;
+          }
 
-        .swiper { 
-          width: 100%; 
-          // height: 100%; 
-          margin-top: 50px;
-    } 
-    
-    .swiper-slide {
-      text-align: center;
-      font-size: 18px; 
-      display: flex; 
-      justify-content: center;
-      align-items: center;
-
-     .swiper-pagination {
-  position: relative;
-  bottom: -20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-
-  .swiper-pagination-bullet {
-    width: 10px;
-    height: 10px;
-    background-color: #ccc;
-    border-radius: 50%;
-    opacity: 1;
-    transition: all 0.3s ease;
-    transform: scale(1);
+       
+        .slider-rounded {
+        border-radius: 8px;
+        overflow: hidden;
+        width: 100%;
+        height: 400px; // Fixed slider height
   }
 
-.swiper-pagination-bullet-active.custom-dot {
-  background-color: #000;
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    width: 100%;
+    height: 100%; // Fill container height
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+  }
+
+  .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // Keep same aspect & fill area
+    border-radius: 0; // Let wrapper handle rounding
+  }
 }
-.custom-dot {
-  background-color: #ccc;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  display: inline-block;
-  margin: 0 5px;
-}}
 
-    }
 
-    .swiper-slide img {
-      display: block; 
-      width: 100%; 
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .swiper-slide {
-      width: 50%; 
-    }
-          .detail-image { 
-          width: 100%;
-          height: auto;
-          border-radius: 8px; 
-          margin: 0 auto;
-          display: block;
-        } 
-      }
-
-      .detail-text {
-        flex: 1;
-
-        h4 {
-          font-size: 24px;
-          font-weight: 700;
-          margin-top: 50px;
-          margin-bottom: 10px;
-        }
-
-        .date {
-          display: block;
-          font-size: 0.9rem;
-          color: #888;
-          margin-bottom: 20px;
-        }
-
-        p {
-          line-height: 1.7;
-          margin-bottom: 15px;
-        }
-
-        a {
-          margin-right: 10px;
-        }
-      }
     }
 
     .other-news {
