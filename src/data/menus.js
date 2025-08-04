@@ -24,7 +24,7 @@ module.exports = {
               subMenu: [
                 {
                   title: 'Water Intake/Supply/Transfer',
-                  link: '/',
+                  link: '/', 
                   subMenuChild: [
                     { title: 'Ground Water Intake', link: '/' },
                     { title: 'Ground Water Intake', link: '/' },

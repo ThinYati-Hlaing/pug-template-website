@@ -2,80 +2,93 @@ extends ../app
 
 block content
   .newsevent-wrapper 
-    +Banner({imgPath: 'image/newsevent',imgName: 'newsevent.png',alt: 'newsevent',title: 'News and Events',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/newsevent.html', label: 'News and events' }]})  
-    section.newsevent-section
-     .container 
-        .newsevent-header 
-          h3 News And Events
-          p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+    +Banner({imgPath: 'image/newsevent', imgName: 'newsevent.png', alt: 'newsevent', title: 'News and Events', breadcrumbs: [{ href: '/', label: 'Home' }, { href: '/newsevent.html', label: 'News and events' }]})  
 
-        .newsevent-content
-         .newsevent-box 
-          .filter-sidebar  
+    section.newsevent-section
+      .container  
+        .row.newsevent-header 
+            .col-md-5.col-lg-3
+                h3 News And Events 
+            .col-md-7.col-lg-8 
+                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+
+        .row.newsevent-content 
+          .newsevent-box 
+           .col-md-12.col-lg-3
+            .filter-sidebar  
               .filter-box     
                 h4 Filter
                 button.clear-filter Clear Filter 
               ul   
                 li 
-                    input(type="checkbox" id="year")
-                    label(for="year") Year 
+                  input(type="checkbox" id="year")
+                  label(for="year") Year 
                 select#yearDropdown.hidden.w-100  
-                     option(value="2025") 2025 
-                     option(value="2026") 2026
-                     option(value="2027") 2027
+                  option(value="2025") 2025 
+                  option(value="2026") 2026
+                  option(value="2027") 2027
                 li
-                    input(type="checkbox" id="pumps")
-                    label(for="pumps") Pumps & Systems
+                  input(type="checkbox" id="pumps")
+                  label(for="pumps") Pumps & Systems
                 li
-                    input(type="checkbox" id="acmv")
-                    label(for="acmv") ACMV System Products
+                  input(type="checkbox" id="acmv")
+                  label(for="acmv") ACMV System Products
                 li
-                    input(type="checkbox" id="bulk")
-                    label(for="bulk") Bulk Powder Handling
+                  input(type="checkbox" id="bulk")
+                  label(for="bulk") Bulk Powder Handling
                 li
-                    input(type="checkbox" id="waste")
-                    label(for="waste") Wastewater & Separation
-          .news-cardbox
-            .news-cards 
-             each val in [1,2,3,4,5,6,7,8,9]  
-                .news-card
-                    +Img({path:'image/newsevent', name:"newsimg1.svg", alt:'newsevent image', className:'news-image'})
+                  input(type="checkbox" id="waste")
+                  label(for="waste") Wastewater & Separation
+
+            - const newsList = [
+            -   { img: 'newsimg1.svg', title: 'Top 5 Trends Transforming Mechanical And Machine Engineering In 2025', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
+            -   { img: 'newsimg1.svg', title: 'Global Machine Engineering Market Expected To Reach $500B By 2030', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
+            -   { img: 'newsimg1.svg', title: 'University Launches First Machine Engineering AI Integration Program', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
+            -   { img: 'newsimg1.svg', title: 'Labor Shortage Spurs Surge In Machine Automation Solutions', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
+            -   { img: 'newsimg1.svg', title: 'Machinery Manufactures Focus On Energy Efficiency in 2025', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
+            -   { img: 'newsimg1.svg', title: 'Digital Transformation Accelarates Across Mechanical Industries', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' }
+            - ]; 
+           .col-md-12.col-lg-8 
+            .news-cardbox
+              .row.news-cards
+                each news in newsList
+                 .col-lg-4.col-md-4.col-sm-12.mb-4
+                  .news-card
+                    +Img({ path: 'image/newsevent', name: news.img, alt: 'newsevent image', className: 'news-image' })
                     .news-card-text
-                        h4 Top 5 Trends Transforming Mechanical And Machine Engineering In 2025
-                        p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
-                        span.date 5 Jan 2025   
-                        .news-card-box 
-                            a.read-more(href="/newseventdetail.html") 
-                              span Read More 
-                              img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
-                                
-            .pagination   
+                      h4= news.title
+                      p= news.desc
+                      span.date= news.date
+                      .news-card-box
+                        a.read-more(href="/newseventdetail.html") 
+                          span Read More 
+                          img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+
+              //- Pagination
+              .pagination   
                 a.prev(href="#")
-                    img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
-                    |  Previous Page
-
+                  img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
+                  |  Previous Page
                 ul.pages
-                    li
-                        a(href="#") 1
-                    li.active
-                        a(href="#") 2
-                    li  
-                        a(href="#") 3 
-                    li  
-                        a(href="#") 4
-                    li
-                        a(href="#") 5
-
-                    li
-                        a(href="#") 6
-                    li
-                        span ... 
-                    li
-                        a(href="#") 40
+                  li
+                    a(href="#") 1
+                  li.active
+                    a(href="#") 2
+                  li  
+                    a(href="#") 3 
+                  li  
+                    a(href="#") 4
+                  li
+                    a(href="#") 5
+                  li
+                    a(href="#") 6
+                  li
+                    span ... 
+                  li
+                    a(href="#") 40
                 a.next(href="#")
-                    | Next Page     
-                    img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
-     
+                  | Next Page     
+                  img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+
 block additional-scripts  
- script(src='@scripts/newsevent.js' type='module') 
-  
+  script(src='@scripts/newsevent.js' type='module')

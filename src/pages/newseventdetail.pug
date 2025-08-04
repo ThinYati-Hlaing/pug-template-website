@@ -1,8 +1,8 @@
 extends ../app
 
 block content
-
-  .newseventdetail-wrapper
+  -let latest_news = [{img : {path:'image',name:'latestnews3.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews1.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews2.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
+  .newseventdetail-wrapper 
     +Banner({imgPath: 'image/newsevent',imgName: 'newseventdetail.png',alt: 'newseventdetail',title: 'News and Events',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/newsevent.html', label: 'News and Events' },{ href: 'newseventdetail.html', label: 'Detail' }]})  
     section.newseventdetail-section
       .detail-article 
@@ -36,21 +36,28 @@ block content
                 a(href="#")
                     +Img({path:'image/newsevent', name:"telegramicon.svg", alt:'Telegram', className:'social-icon'})
 
-      .other-news 
-       .container 
+      section.other-news 
+       .container  
         h3 Other News 
-        .news-cards
-          each val in [1,2,3]
-            .news-card 
-              +Img({path:'image/newsevent', name:"newsimg1.svg", alt:'image', className:'news-image'})
-              .news-card-text 
-                h5 Top 5 Trends Transforming Mechanical And Machine Engineering In 2025
-                p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
-                p.date 5 Jan 2025
-                .news-card-box 
-                    a.read-more(href="/newseventdetail.html") 
-                      span Read More 
-                      img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+        .swiper.latest-news-swiper.card
+          .swiper-wrapper
+            each item in latest_news
+              .swiper-slide
+                +LatestNewsCard(item) 
+          .swiper-button-next
+          .swiper-button-prev                      
+        //- .news-cards  
+        //-   each val in [1,2,3]
+        //-     .news-card 
+        //-       +Img({path:'image/newsevent', name:"newsimg1.svg", alt:'image', className:'news-image'})
+        //-       .news-card-text 
+        //-         h5 Top 5 Trends Transforming Mechanical And Machine Engineering In 2025
+        //-         p Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...
+        //-         p.date 5 Jan 2025
+        //-         .news-card-box 
+        //-             a.read-more(href="/newseventdetail.html") 
+        //-               span Read More 
+        //-               img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
 
 block additional-scripts
