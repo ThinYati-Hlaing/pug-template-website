@@ -29,12 +29,12 @@ mixin Header()
                       aria-expanded="false"
                   )
                   +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
-                  span.ms-1.color-white.gradient-hover.fs-12 Eng
+                  span.ms-1.color-white.gradient-hover.fs-12 ENG
                 ul.dropdown-menu
                   li
                     a.dropdown-item.language-changer(href="/") 
                       +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
-                      span.ms-1.color-txt-dark.gradient-hover.fs-12 Eng
+                      span.ms-1.color-txt-dark.gradient-hover.fs-12 ENG
                   li
                     a.dropdown-item.language-changer(href="/") 
                       +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
@@ -54,12 +54,12 @@ mixin Header()
                       aria-expanded="false"
                   )
                   +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
-                  span.ms-1.gradient-text.fs-12 Eng
+                  span.ms-1.gradient-text.fs-12 ENG
                 ul.dropdown-menu
                   li
                     a.dropdown-item.language-changer(href="/") 
                       +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
-                      span.ms-1.gradient-text.fs-12 Eng
+                      span.ms-1.gradient-text.fs-12 ENG
                   li
                     a.dropdown-item.language-changer(href="/") 
                       +Img({path:'icons',name:"eng.png",alt:'flag image',className:'flag'})
@@ -166,7 +166,8 @@ mixin Header()
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
                     li.d-flex.align-items-start.nav-item.dropdown.position-static
-                      a.nav-link.second_menu.color-white.gradient-hover-underline(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
+                      .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
+                        a.nav-link.second_menu.color-white.gradient-hover-underline(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                       .dropdown-menu.w-100.border-0.shadow(aria-labelledby="dropdown#{i}")
                         .container-fluid
                           .row
@@ -231,7 +232,8 @@ mixin Header()
                                   +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
                   else
                     li.d-flex.align-items-start.nav-item
-                      a.nav-link.second_menu.color-white.gradient-hover-underline(href=item.link) #{item.title}
+                      .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
+                        a.nav-link.second_menu.color-white.gradient-hover-underline(href=item.link) #{item.title}
                 li.nav-item.dropdown.position-static
                   button.search-icon.search-button
                     +Img({path:'icons',name:"search.png",alt:'search icon',className:'search-icon-logo'})
