@@ -11,20 +11,27 @@ mixin Banner({imgPath, imgName, alt, title, breadcrumbs})
   //-         +Img({path: 'icons', name: 'vector.svg', alt: 'vector', className: 'vector'})
   //-       a(href=crumb.href)= crumb.label
   if breadcrumbs
-  .bread-crumb 
-    .container
-      h6#breadcrumbs
-        span
-          each crumb, index in breadcrumbs
-            if index !== 0
-              |  » 
-            if index === breadcrumbs.length - 1
-              span.breadcrumb_last(aria-current="page")
-                strong= crumb.label
-            else if index === 1
-              span
-                a(href=crumb.href).custom_breadcrumb= crumb.label
-            else
-              span
-                a(href=crumb.href)= crumb.label
-      
+  .bread-crumb.container.d-flex.align-items-center.gap-2
+    // Show first breadcrumb always
+    - const first = breadcrumbs[0];
+    span
+      a.color-txt-dark.gradient-hover(href=first.href)= first.label
+
+    // Show ellipsis only if middle items were skipped
+    - const showEllipsis = breadcrumbs.length > 3;
+    if showEllipsis
+      i.fa-solid.fa-chevron-right
+      i.fa-solid.fa-ellipsis
+
+    // Show last two breadcrumbs
+    each crumb, index in breadcrumbs
+      - const isSecondLast = index === breadcrumbs.length - 2;
+      - const isLast = index === breadcrumbs.length - 1;
+      if (isSecondLast || isLast) && index !== 0
+        i.fa-solid.fa-chevron-right
+        if isLast
+          span.breadcrumb_last(aria-current="page")
+            a.color-txt-dark.gradient-hover(href=crumb.href)= crumb.label
+        else
+          span
+            a.color-txt-dark.gradient-hover(href=crumb.href)= crumb.label

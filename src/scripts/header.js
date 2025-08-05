@@ -18,6 +18,10 @@ document.addEventListener("DOMContentLoaded", function () {
       navbar.querySelectorAll("li").forEach((eachLi) => {
         eachLi.classList.remove("align-items-start");
         eachLi.classList.add("align-items-center");
+        eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
+          eachSecondMenu.classList.remove("gradient-hover-underline");
+          eachSecondMenu.classList.add("gradient-hover");
+        });
       });
       const activeEl = document.activeElement;
       if (
@@ -36,10 +40,11 @@ document.addEventListener("DOMContentLoaded", function () {
         topHeader.classList.remove("top-header-hidden");
         logoContainer.classList.remove("logo-container-hidden");
         navbar.classList.remove("navbar-scrolled");
-
         navbar.querySelectorAll("li").forEach((eachLi) => {
-          eachLi.classList.remove("align-items-center");
-          eachLi.classList.add("align-items-start");
+          eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
+            eachSecondMenu.classList.add("gradient-hover-underline");
+            eachSecondMenu.classList.remove("gradient-hover");
+          });
         });
       }
     }
@@ -47,22 +52,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
   document.querySelectorAll(".dropdown").forEach((dropdown) => {
     dropdown.addEventListener("show.bs.dropdown", () => {
-      navbar.querySelectorAll("li").forEach((eachLi) => {
-        eachLi.classList.remove("align-items-start");
-        eachLi.classList.add("align-items-center");
-      });
       if (!dropdown.classList.contains("top-header-dropdown")) {
         topHeader.classList.add("top-header-hidden");
         logoContainer.classList.add("logo-container-hidden");
         navbar.classList.add("navbar-scrolled");
+        navbar.querySelectorAll("li").forEach((eachLi) => {
+          eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
+            eachSecondMenu.classList.remove("gradient-hover-underline");
+            eachSecondMenu.classList.add("gradient-hover");
+          });
+        });
       }
     });
 
     dropdown.addEventListener("hide.bs.dropdown", () => {
-      navbar.querySelectorAll("li").forEach((eachLi) => {
-        eachLi.classList.remove("align-items-center");
-        eachLi.classList.add("align-items-start");
-      });
       const anyOpenDropdown = [...document.querySelectorAll(".dropdown")].some(
         (d) =>
           d.classList.contains("show") &&
@@ -72,6 +75,12 @@ document.addEventListener("DOMContentLoaded", function () {
         topHeader.classList.remove("top-header-hidden");
         logoContainer.classList.remove("logo-container-hidden");
         navbar.classList.remove("navbar-scrolled");
+        navbar.querySelectorAll("li").forEach((eachLi) => {
+          eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
+            eachSecondMenu.classList.remove("gradient-hover-underline");
+            eachSecondMenu.classList.add("gradient-hover");
+          });
+        });
       }
     });
   });
