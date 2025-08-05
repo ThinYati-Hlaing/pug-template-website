@@ -54,10 +54,11 @@ block content
                       .flex-grow-1
                         h5.mb-5 SanPya Brochures
                         .d-flex.gap-2.mt-2
-                          a(href='#', target='_blank')
+                          a(href='#')
                             +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})
-                          a(href='#', download)
-                            +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
+                          a(href='../assets/img/image/test.pdf', target='_blank', title='View PDF')
+                            +Img({path:'image/brochures', name:'download.svg', alt:'Preview PDF', className:'downloadpdf-icon'})
+          
     section.contact-group 
       .container
         h3.text-center Get A Quote

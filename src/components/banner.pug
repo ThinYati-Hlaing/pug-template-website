@@ -11,15 +11,14 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
       h6#breadcrumbs
         span
           each crumb, index in breadcrumbs
-            if index !== 0
-              |  » 
-            if index === breadcrumbs.length - 1
-              span.breadcrumb_last(aria-current="page")
-                span= crumb.label
-            else if index === 1
-              span
-                a(href=crumb.href).custom_breadcrumb= crumb.label
-            else
-              span
+            span(data-index=index)
+              if index !== 0
+                span » 
+              if index === breadcrumbs.length - 1
+                span.breadcrumb_last(aria-current="page")
+                  span= crumb.label
+              else
                 a(href=crumb.href)= crumb.label
+
+    script(src='@scripts/breadcrumb.js' type='module')
       
