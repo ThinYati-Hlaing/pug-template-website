@@ -26,26 +26,40 @@
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
    
   .team-info {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between; // pushes top and bottom apart
-
-  .info-text {
-    flex: 1; // take up available space
     display: flex;
     flex-direction: column;
-
-    .info-wrap {
-      margin-bottom: auto; // keep it at top
-      padding-top: 20%;
+    padding: 1rem; 
+     .info-text {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 3px 0px;
+      .info-wrap {
+        margin-top: 10%; 
+    }
+  i {
+    width: 40px;
+    height: 40px;
+    color: #735df0;
+    text-align: center;
+    padding: 10px;
+    &:hover {
+      background-color: #e2dff9 ;
+      border-radius: 100%;
     }
   }
-
-  a {
-    margin-top: auto; // push link to bottom
-    display: inline-block;
+  .facebook,
+  .linkedin {
+    font-size: 20px;
+    background: #fff;
+    border-radius: 100%;
   }
-}
+  }
+
+a {
+    margin-top: auto; 
+    display: inline-block;
+  }}
 
    p{
     line-height: 23px;
@@ -55,7 +69,6 @@
     overflow: hidden;
 
  .team-img {
-    flex: 0 0 50%;
     img {
       width: 100%;
       height: 100%;
@@ -64,13 +77,6 @@
     }
   }  }
 
-  @media (min-width: 992px) {
-    flex-direction: row;
-
-    .col-lg-6.p-0 {
-      height: auto; 
-    }
-  }
 }
 
 }
@@ -82,7 +88,7 @@
     border: none;
     overflow: hidden;
     transition: all 0.4s ease;
-    background: #fff; // default background
+    background: #fff;
 
     img {
       width: 100%;
@@ -93,7 +99,24 @@
 
     .card-info {
       padding: 1rem;
-      .card-text{
+        i {
+    width: 40px;
+    height: 40px;
+    color: #735df0;
+    text-align: center;
+    padding: 10px;
+    &:hover {
+      background-color: #e2dff9 ;
+      border-radius: 100%;
+    }
+  }
+  .facebook,
+  .linkedin {
+    font-size: 20px;
+    background: #fff;
+    border-radius: 100%;
+  }
+    .card-text{
 
         h4{
           font-size: 20px;
@@ -115,5 +138,10 @@
     }
   }
 }
-
 }
+@media (max-width: 768px) {
+   .info-wrap {
+      margin:0% !important;
+    }
+}
+

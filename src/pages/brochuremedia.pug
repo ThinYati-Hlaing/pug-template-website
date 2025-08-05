@@ -1,19 +1,22 @@
 extends ../app
 
 block content
-  .section.brochure-media
+  section
     +Banner({imgPath: 'image/brochures',imgName: 'brochuremediahero.png',alt: 'media&download',title: 'Media and download',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' }]})  
     section.brochure-section
-        .col-md-4
+      .container
+       .row
+        .col-md-12.col-lg-4
           h2 Media and download 
-        .col-md-8
+        .col-md-12.col-lg-8
           .brochure-content-right
             p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.
             p The sole purpose is for general information of a single product and its application in related industrial sector or research field, or results concerning of specific material, look at available media service offered in below categories.
             p Please often visit for continuous updates of industrial technologies, development of new products to fulfill challenges and demands of today’s industries, production facilities and building new projects.
 
-            .brochure-list 
-                .brochure-card 
+            
+            .row.brochure-list    
+                .brochure-card.col-lg-4.col-md-4.col-sm-12 
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info
@@ -23,7 +26,7 @@ block content
                       span SanPya Brochures 
                         a(href='/sanpyabrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-                .brochure-card 
+                .brochure-card.col-lg-4.col-md-4.col-sm-12 
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info 
@@ -33,7 +36,7 @@ block content
                       span Product Brochures
                         a(href='/productbrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-                .brochure-card 
+                .brochure-card.col-lg-4.col-md-4.col-sm-12 
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info

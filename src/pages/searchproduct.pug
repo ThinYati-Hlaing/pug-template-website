@@ -1,65 +1,68 @@
 extends ../app
 
 block content
-
   .searchproject-wrapper
-    +Banner({imgPath: 'image/searchProducts',imgName: 'searchbannerImg.png',alt: 'SearchProducts',title: '',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/searchproduct.html', label: 'Searchresults' }]})  
-     .searchbar-wrapper
-        .container
-            form.search-form(action="#" method="GET")
-                img.search-icon(src="../assets/img/image/searchProducts/searchbaricon.svg" alt="Search")
-                input.search-input(type="text" placeholder="Products")
-    section.container.searchproject-section
-      .search-header
+    +Banner({
+      imgPath: 'image/searchProducts',
+      imgName: 'searchbannerImg.png',
+      alt: 'SearchProducts',
+      title: '',
+      breadcrumbs: [
+        { href: '/', label: 'Home' },
+        { href: '/searchproduct.html', label: 'Searchresults' }
+      ]
+    })
+
+    // Search bar overlay
+    .searchbar-wrapper
+      .container
+        form.search-form(action="#" method="GET")
+          img.search-icon(src="../assets/img/image/searchProducts/searchbaricon.svg" alt="Search")
+          input.search-input(type="text" placeholder="Products")
+
+  section.container.searchproject-section
+    .row.search-header
+      .col-lg-4.col-md-12.d-flex  
         h3 Search Results for "Products"
-        .search-content
-            .search-content-text
-                h5
-                    a(href="/products/water-intake" class="product-link") Water intake Products 
-                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            .search-content-text 
-                h5 
-                    a(href="/products/water-intake" class="product-link") Products 
-                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            .search-content-text 
-                h5 
-                    a(href="/products/water-intake" class="product-link") Water intake Products 
-                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            .search-content-text 
-                h5  
-                    a(href="/products/water-intake" class="product-link") Water intake Products 
-                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            .search-content-text 
-                h5  
-                    a(href="/products/water-intake" class="product-link") Water intake Products 
-                p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            .pagination   
-                a.prev(href="#")
-                    img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
-                    |  Previous Page
+      .col-lg-8.col-md-12
+       .search-content
+        .search-content-text 
+          h5
+            a.product-link(href="/products/water-intake") Water intake Products 
+          p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+        .search-content-text
+          h5
+            a.product-link(href="/products/water-intake") Products 
+          p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+        .search-content-text
+          h5
+            a.product-link(href="/products/water-intake") Water intake Products 
+          p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
 
-                ul.pages
-                    li
-                        a(href="#") 1
-                    li.active
-                        a(href="#") 2
-                    li  
-                        a(href="#") 3 
-                    li  
-                        a(href="#") 4
-                    li 
-                        a(href="#") 5
+        .pagination
+            a.prev(href="#")
+                img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
+                | Previous Page
+            ul.pages
+                li
+                    a(href="#") 1
+                li.active
+                    a(href="#") 2
+                li
+                    a(href="#") 3 
+                li
+                    a(href="#") 4
+                li
+                    a(href="#") 5
+                li
+                    a(href="#") 6
+                li
+                    span ...
+                li
+                    a(href="#") 40
+            a.next(href="#")
+                | Next Page     
+                img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
-                    li
-                        a(href="#") 6
-                    li
-                        span ... 
-                    li
-                        a(href="#") 40
-                a.next(href="#")
-                    | Next Page     
-                    img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 block additional-scripts
   script(type="module" src='@scripts/searchProduct.js')
-      
-      

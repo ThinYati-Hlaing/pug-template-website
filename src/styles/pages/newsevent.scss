@@ -16,11 +16,7 @@
   .newsevent-header {
     display: flex;
     text-align: left;
-    margin:  30px 20px;
-    h3 {
-      font-size: 28px;
-      font-weight: 700;
-    }
+    margin:  30px 10px;
 
     p {
       max-width: 800px;
@@ -97,8 +93,6 @@
       flex: 1;
       padding: 10px; 
       h4 {
-        font-size: 1.1rem;
-        font-weight: 600;
         margin-bottom: 8px;
         display: -webkit-box;
         -webkit-line-clamp: 2; /* limit to 2 lines */
