@@ -136,7 +136,20 @@ mixin Header()
           .d-flex.flex-column.align-items-center.text-center
             //- Navigation links
             nav.d-flex.flex-column.align-items-center.text-center.w-100.overflow-y-scroll
-              +renderMenu(second_menu_data)
+              each item in second_menu_data
+                if item.data
+                  button.first-mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                    data-discover="true"
+                  )
+                    | #{item.title}
+                    i.fa-solid.fa-plus
+                  .submenus.ps-5.w-100.d-none.flex-column
+                    +renderMenu(item.data)
+                else 
+                  a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                    href="/",
+                    data-discover="true"
+                  ) #{item.title}
               each item in top_menu_data
                 if item.submenu
                   button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
@@ -167,7 +180,7 @@ mixin Header()
                   if item.data && item.data.length > 0
                     li.d-flex.align-items-start.nav-item.dropdown.position-static
                       .hover-background.d-flex.align-items-start.align-items-center.h-75
-                        a.nav-link.second_menu.color-white.gradient-hover-underline(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
+                        a.nav-link.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                           .dropdown-menu.w-100.border-0.shadow(aria-labelledby=`dropdown${i}`)
                             .container-fluid
                               .row
@@ -233,7 +246,7 @@ mixin Header()
                   else
                     li.d-flex.align-items-start.nav-item
                       .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
-                        a.nav-link.second_menu.color-white.gradient-hover-underline(href=item.link) #{item.title}
+                        a.nav-link.second_menu.color-white.gradient-hover(href=item.link) #{item.title}
                 li.nav-item.dropdown.position-static
                   button.search-icon.search-button
                     +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})
@@ -253,7 +266,7 @@ mixin Header()
 mixin renderMenu(items)
   each item in items
     if item.subMenuChild
-      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
         data-discover="true"
       )
         | #{item.title}
@@ -261,7 +274,7 @@ mixin renderMenu(items)
       .submenus.ps-5.w-100.d-none.flex-column
         +renderMenu(item.subMenuChild)
     else if item.subMenu
-      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
         data-discover="true"
       )
         | #{item.title}
@@ -269,7 +282,7 @@ mixin renderMenu(items)
       .submenus.ps-5.w-100.d-none.flex-column
         +renderMenu(item.subMenu)
     else if item.data
-      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
         data-discover="true"
       )
         | #{item.title}
@@ -277,7 +290,7 @@ mixin renderMenu(items)
       .submenus.ps-5.w-100.d-none.flex-column
         +renderMenu(item.data)
     else if item.subData
-      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+      button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
         data-discover="true"
       )
         | #{item.title}
@@ -285,7 +298,7 @@ mixin renderMenu(items)
       .submenus.ps-5.w-100.d-none.flex-column
         +renderMenu(item.subData)
     else
-      a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+      a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
         href="/",
         data-discover="true"
       ) #{item.title}

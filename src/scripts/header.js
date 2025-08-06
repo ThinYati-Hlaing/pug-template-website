@@ -267,6 +267,34 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   //mobile menu
+  document.querySelectorAll('button.first-mobile-menu').forEach(button => {
+    button.addEventListener('click', (event) => {
+      const isActive = event.currentTarget.classList.contains('active');
+      const icon = event.currentTarget.querySelector('i');
+      const submenus = event.currentTarget.nextElementSibling
+      if (isActive) {
+        event.currentTarget.classList.remove('active');
+        if (icon) {
+          icon.classList.remove('fa-minus');
+          icon.classList.add('fa-plus');
+        }
+        if (submenus) {
+          submenus?.classList.remove('d-flex');
+          submenus?.classList.add('d-none');
+        }
+      } else {
+        event.currentTarget.classList.add('active');
+        if (icon) {
+          icon.classList.remove('fa-plus');
+          icon.classList.add('fa-minus');
+        }
+        if (submenus) {
+          submenus?.classList.add('d-flex');
+          submenus?.classList.remove('d-none');
+        }
+      }
+    });
+  });
   document.querySelectorAll('button.mobile-menu').forEach(button => {
     button.addEventListener('click', (event) => {
       const isActive = event.currentTarget.classList.contains('active');
