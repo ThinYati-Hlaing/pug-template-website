@@ -16,12 +16,7 @@
   .newsevent-header {
     display: flex;
     text-align: left;
-    gap: 10%;
-    margin:  30px 20px;
-    h3 {
-      font-size: 28px;
-      font-weight: 700;
-    }
+    margin:  30px 10px;
 
     p {
       max-width: 800px;
@@ -32,12 +27,11 @@
 
     .newsevent-content {
       display: flex;
-      gap: 20px;
 
   .newsevent-box {
     display: flex;
     width: 100%; 
-    gap: 40px;  
+    gap: 20px;  
   }
 
   .filter-sidebar {
@@ -48,7 +42,6 @@
       #yearDropdown {
       margin-top: 8px;
       padding: 6px;
-      // font-size: 14px;
       }
 
       .hidden {
@@ -71,35 +64,58 @@
       }
     ul {
       padding: 0px;
+         select {
+            margin-bottom: 5px;
+          } 
       li {
         display: flex;         
         gap: 10px;             
         margin-bottom: 10px;   
+        
       }
-    } 
+    }  
    }
 
   .news-cardbox {
     flex: 1; 
-    display: flex;
+    display: flex; 
     flex-direction: column; 
 
 .news-cards {  
-  display: grid;
-  gap: 20px;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  // gap: 20px;
 
   .news-card {
-    background: #fff;
-    border: 1px solid #eee;
     display: flex;
     flex-direction: column; 
+    height: 100%;
     .news-card-text{
+      flex: 1;
       padding: 10px; 
+      h4 {
+        margin-bottom: 8px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2; /* limit to 2 lines */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      p {
+        font-size: 0.95rem;
+        color: #666;
+        margin-bottom: 10px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3; /* limit to 3 lines */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
     }
     .news-card-box{ 
       display: flex;
       gap: 10px;
+      margin-top: auto; /* stick to bottom */
+      padding: 10px;
          &:hover { 
 
     .hover-overlay {
@@ -122,7 +138,6 @@
     .news-image {
       width: 100%;
       height: auto;
-      border-radius: 4px;
       margin-bottom: 15px;
     }
 
@@ -156,7 +171,6 @@
  
 .read-more {
   position: relative;
-  display: inline-flex;
   align-items: center;
   gap: 8px;
   text-decoration: none;
@@ -166,7 +180,6 @@
       width: 24px;
       height: 24px;
       display: inline-block;
-      transition: opacity 0.2s;
       vertical-align: middle;
   }
 
@@ -200,7 +213,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 0;
-  margin: 30px;
+  margin-bottom: 20px;
    a {
     text-decoration: none;
     color: #333;
@@ -237,13 +250,10 @@
         color: #222; 
         font-size: 1rem; 
 
-
-
-
-      &.active a {
+      &.active a{
         color: blue; 
         text-decoration: underline; 
-        font-weight: 600;
+        font-weight: 600; 
       }
 
       span {
@@ -266,20 +276,11 @@
       flex-direction: column; 
     }
 
-    .filter-sidebar {
-      width: 100%;
+    .filter-sidebar { 
+      width: 100%; 
       flex: none;
     }
 
-    .news-cards {
-      grid-template-columns: repeat(2, 1fr); 
-    }
-  }
-}
-
-@media (max-width: 600px) {
-  .news-cards {
-    grid-template-columns: 1fr; 
   }
 }
 }

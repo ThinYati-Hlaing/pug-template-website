@@ -20,15 +20,23 @@ block content
                     img(alt="Toggle icon")
 
                 .brochure-panel
-                  .brochure-panel-content
+                  .brochure-panel-content.row.g-3
                     each val in [1,2,3,4,5,6]  
+                     .col-lg-4.col-md-6.col-sm-6  
                       .brochure-thumb
                         +Img({path:'image/brochures', name:"sanpyapump.svg", alt:'Brochure PDF'})
                         .thumb-content
                           span.title SanPya Brochures
                           .brochure-actions
-                            +Img({path:'image/brochures', name:"eyeicon.svg", alt:'Brochure icon'})
-                            +Img({path:'image/brochures', name:"download.svg", alt:'Brochure icon'})
-
+                            img.preview-icon(
+                              src="../assets/img/image/brochures/eyeicon.svg"
+                              alt="Preview brochure"
+                              data-file=`/assets/img/image/brochures/sanpyapump.svg`
+                            )
+                            img.download-icon(
+                              src="../assets/img/image/brochures/download.svg"
+                              alt="Download brochure"
+                              data-file=`/pdfs/brochure${val}.pdf`
+                            )
 block additional-scripts
   script(type='module' src='@scripts/brochure.js')

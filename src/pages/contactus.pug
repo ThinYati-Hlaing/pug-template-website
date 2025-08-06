@@ -5,16 +5,16 @@ block content
     +Banner({imgPath: 'image/aboutus',imgName: 'contactushero.png',imgMobileName: 'contactushero.png',alt: 'contactus',title: 'Contact Us',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/contactus.html', label: 'Contact Us' }]})  
     section.contact-section
       .contact-container 
-        .title
-          h3 Contact Us
-        p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        .container.title
+          h3 Contact Us 
+          p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
         .container.d-flex
-         .contact-form
+         .contact-form.d-flex.flex-lg-row.flex-sm-column 
           // Left side form
-          .form-left
+          .form-left 
             form(action="/contact" method="POST")
-              .form-group
+              .form-group 
                 .input-wrapper
                     input#name(type="text" name="name" required)
                     label(for="name") Name
@@ -72,7 +72,7 @@ block content
             )
         // Contact Details Block
         .contact-details
-         .container.d-flex.justify-content-between 
+         .container.d-flex.flex-column.justify-content-between.flex-lg-row.flex-md-column.flex-sm-column.flex-xs-column 
             .details-left.px-2 
               p Myanmar 
                 .detail-item   
@@ -84,7 +84,7 @@ block content
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
-            .details-middle.px-5
+            .details-middle.px-lg-5
                p Cambodia 
                 .detail-item
                     +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
@@ -96,7 +96,7 @@ block content
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
                     span info@sanpya-engineering.com 
 
-            .details-right.px-5
+            .details-right.px-lg-5
                p Laos  
                 .detail-item
                     +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 
