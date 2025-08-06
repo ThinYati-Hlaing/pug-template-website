@@ -1,8 +1,10 @@
 mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
   section.header.position-relative
     .image-wrapper.position-relative
-      +Img({path: imgPath, name: imgName, alt: alt, className: 'banner d-none d-md-block'})
-      +Img({path: imgPath, name: imgMobileName, alt: alt, className: 'banner d-block d-md-none'})
+      if imgMobileName
+        +Img({path: imgPath, name: imgMobileName, alt: alt, className: 'banner d-block d-md-none'})
+      else
+        +Img({path: imgPath, name: imgName, alt: alt, className: 'banner d-none d-md-block'})
       .gradient-overlay
       .overlay-text= title
   if breadcrumbs
