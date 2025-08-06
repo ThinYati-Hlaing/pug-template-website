@@ -17,7 +17,6 @@
 
   // Brochure main content
   .brochure-section {
-    max-width: 1200px;
     margin: 0 auto;
 
     // Header section
@@ -84,13 +83,65 @@
               }
             }
 
-            // Plus / minus button
+            // Plus / minus button (HTML controlled now)
             .brochure-toggle {
+              display: flex;
+              align-items: center;
+              justify-content: center;
               cursor: pointer;
 
-              img {
+              .icon-plus,
+              .icon-minus {
                 width: 18px;
                 height: 18px;
+                transition: opacity 0.2s ease;
+              }
+
+              .icon-minus {
+                display: none; // hidden by default
+              }
+            }
+           .brochure-icon {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              cursor: pointer;
+
+              .icon-pump,
+              .icon-acivepump {
+                // width: 18px;
+                // height: 18px;
+                transition: opacity 0.2s ease;
+              }
+
+              .icon-activepump {
+                display: none; // hidden by default
+              }
+            }
+
+
+            // When item is active, swap icons
+            &.active {
+              .icon-plus {
+                display: none;
+              }
+              .icon-minus {
+                display: inline;
+              }   
+
+              .icon-pump {
+                display: none;
+              }
+              .icon-activepump {
+                display: inline;
+              }   
+             
+
+              // Active category text style
+              .brochure-icon span {
+                background: linear-gradient(to right, #7B65FF, #1B0695);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
               }
             }
           }
@@ -136,8 +187,7 @@
                 width: 100%;
                 padding: 0 8px;
 
-
-                .title {
+                .title { 
                   display: block;
                   font-size: 0.95rem;
                   font-weight: 600;

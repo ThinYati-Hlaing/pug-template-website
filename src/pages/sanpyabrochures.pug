@@ -3,40 +3,40 @@ extends ../app
 block content 
   .brochure-wrapper 
     +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',alt: 'sanpyabrochuresystem',title: 'Sanpya Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/sanpyabrochures.html', label: 'Sanpya Brochures' }]})  
+
     section.brochure-section 
-     .container 
-      .brochure-header
-        h3 Sanpya Brochures
-        .brochure-content
-          p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
-          .brochure-list   
-            each category in ['SanPya Pumps & Systems','SanPya ACMV System Products','SanPya Bulk Powder Handling','SanPya Wastewater & Separation'] 
-              .brochure-item
-                .brochure-item-wrapper
-                  .brochure-icon 
-                    +Img({path:'image/brochures', name:"brochureicon.svg", alt:'Brochure icon'})
-                    span= category
-                  .brochure-toggle
-                    img(alt="Toggle icon") 
- 
-                .brochure-panel
-                  .brochure-panel-content.row.g-3
-                    each val in [1,2,3,4,5,6]
-                     .col-lg-4.col-md-6.col-sm-6  
-                      .brochure-thumb
-                        +Img({path:'image/brochures', name:"sanpyapump.svg", alt:'Brochure PDF'})
-                        .thumb-content
-                          span.title SanPya Brochures
-                          .brochure-actions 
-                            img.preview-icon(
-                              src="../assets/img/image/brochures/eyeicon.svg"
-                              alt="Preview brochure"
-                              data-file=`/assets/img/image/brochures/sanpyapump.svg`
-                            )
-                            img.download-icon(
-                              src="../assets/img/image/brochures/download.svg"
-                              alt="Download brochure"
-                              data-file=`/pdfs/brochure.pdf`
-                            )
+      .container 
+        .brochure-header 
+          h3 Sanpya Brochures
+          .brochure-content
+            p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
+
+            .brochure-list   
+              each category in ['SanPya Pumps & Systems','SanPya ACMV System Products','SanPya Bulk Powder Handling','SanPya Wastewater & Separation'] 
+                .brochure-item
+                  .brochure-item-wrapper
+                    .brochure-icon  
+                      img.icon-pump(src='../assets/img/image/brochures/brochureicon.svg', alt='Expand')
+                      img.icon-activepump(src='../assets/img/image/brochures/brochureactiveicon.svg', alt='Expand')
+                      span= category
+                    .brochure-toggle
+                      // Default plus icon in HTML
+                      img.icon-plus(src='../assets/img/image/brochures/plus-icon.svg', alt='Expand')
+                      img.icon-minus(src='../assets/img/image/brochures/minus-icon.svg', alt='Collapse')
+
+                  .brochure-panel
+                    .brochure-panel-content.row.g-3
+                      each val in [1,2,3,4,5,6]
+                        .col-lg-4.col-md-6.col-sm-6  
+                          .brochure-thumb        
+                            img(src='../assets/img/image/brochures/sanpyapump.svg', alt='Expand')
+                            .thumb-content 
+                              span.title SanPya Brochures
+                              .brochure-actions 
+                                a(href='#', target='_blank')
+                                  +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'preview-icon'})            
+                                a(href='#', download)  
+                                  +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
+
 block additional-scripts 
   script(type='module' src='@scripts/brochure.js')
