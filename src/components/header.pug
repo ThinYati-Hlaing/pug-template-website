@@ -166,77 +166,77 @@ mixin Header()
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
                     li.d-flex.align-items-start.nav-item.dropdown.position-static
-                      .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
+                      .hover-background.d-flex.align-items-start.align-items-center.h-75
                         a.nav-link.second_menu.color-white.gradient-hover-underline(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
-                      .dropdown-menu.w-100.border-0.shadow(aria-labelledby="dropdown#{i}")
-                        .container-fluid
-                          .row
-                            //- Level 1: Pumps & Systems, etc.
-                            .col-md-2.border-end.menu-titles
-                              ul.list-unstyled.mb-0
-                                -for (let j = 0; j < item.data.length; j++)
-                                  -let sub = item.data[j];
-                                  li.submenu-title(data-target=`panel-${i}-${j}`)
-                                    a(href=sub.link) #{sub.title}
+                          .dropdown-menu.w-100.border-0.shadow(aria-labelledby=`dropdown${i}`)
+                            .container-fluid
+                              .row
+                                //- Level 1: Pumps & Systems, etc.
+                                .col-md-2.border-end.menu-titles
+                                  ul.list-unstyled.mb-0
+                                    -for (let j = 0; j < item.data.length; j++)
+                                      -let sub = item.data[j];
+                                      li.submenu-title(data-target=`panel-${i}-${j}`)
+                                        a(href=sub.link) #{sub.title}
 
-                            //- Level 2: Brands like Grundfos
-                            .col-md-3.submenu-panels(data-parent=`dropdown${i}`)
-                              -for (let j = 0; j < item.data.length; j++)
-                                -let sub = item.data[j];
-                                div.submenu-panel(id=`panel-${i}-${j}`)
-                                  -if (sub.subData && sub.subData.length > 0)
-                                    ul.list-unstyled
+                                //- Level 2: Brands like Grundfos
+                                .col-md-3.submenu-panels(data-parent=`dropdown${i}`)
+                                  -for (let j = 0; j < item.data.length; j++)
+                                    -let sub = item.data[j];
+                                    div.submenu-panel(id=`panel-${i}-${j}`)
+                                      -if (sub.subData && sub.subData.length > 0)
+                                        ul.list-unstyled
+                                          -for (let k = 0; k < sub.subData.length; k++)
+                                            -let brand = sub.subData[k];
+                                            li.submenu-title2(data-target=`panel-${i}-${j}-${k}`)
+                                              a.dropdown-item(href=brand.link) #{brand.title}
+                                //- Level 3: Category like Water Intake
+                                .col-md-3.submenu-panels2(data-parent=`dropdown${i}`)
+                                  -for (let j = 0; j < item.data.length; j++)
+                                    -let sub = item.data[j];
+                                    -if (sub.subData && sub.subData.length > 0)
                                       -for (let k = 0; k < sub.subData.length; k++)
                                         -let brand = sub.subData[k];
-                                        li.submenu-title2(data-target=`panel-${i}-${j}-${k}`)
-                                          a.dropdown-item(href=brand.link) #{brand.title}
-                            //- Level 3: Category like Water Intake
-                            .col-md-3.submenu-panels2(data-parent=`dropdown${i}`)
-                              -for (let j = 0; j < item.data.length; j++)
-                                -let sub = item.data[j];
-                                -if (sub.subData && sub.subData.length > 0)
-                                  -for (let k = 0; k < sub.subData.length; k++)
-                                    -let brand = sub.subData[k];
-                                    div.submenu-panel2(id=`panel-${i}-${j}-${k}`)
-                                      -if (brand.subMenu && brand.subMenu.length > 0)
-                                        ul.list-unstyled
+                                        div.submenu-panel2(id=`panel-${i}-${j}-${k}`)
+                                          -if (brand.subMenu && brand.subMenu.length > 0)
+                                            ul.list-unstyled
+                                              -for (let m = 0; m < brand.subMenu.length; m++)
+                                                -let category = brand.subMenu[m];
+                                                li.submenu-title3(data-target=`panel-${i}-${j}-${k}-${m}`)
+                                                  a.dropdown-item(href=category.link) #{category.title}
+
+                                //- Level 4: Final children like "Ground Water Intake"
+                                .col-md-2.submenu-panels3(data-parent=`dropdown${i}`)
+                                  -for (let j = 0; j < item.data.length; j++)
+                                    -let sub = item.data[j];
+                                    -if (sub.subData && sub.subData.length > 0)
+                                      -for (let k = 0; k < sub.subData.length; k++)
+                                        -let brand = sub.subData[k];
+                                        -if (brand.subMenu && brand.subMenu.length > 0)
                                           -for (let m = 0; m < brand.subMenu.length; m++)
                                             -let category = brand.subMenu[m];
-                                            li.submenu-title3(data-target=`panel-${i}-${j}-${k}-${m}`)
-                                              a.dropdown-item(href=category.link) #{category.title}
-
-                            //- Level 4: Final children like "Ground Water Intake"
-                            .col-md-2.submenu-panels3(data-parent=`dropdown${i}`)
-                              -for (let j = 0; j < item.data.length; j++)
-                                -let sub = item.data[j];
-                                -if (sub.subData && sub.subData.length > 0)
-                                  -for (let k = 0; k < sub.subData.length; k++)
-                                    -let brand = sub.subData[k];
-                                    -if (brand.subMenu && brand.subMenu.length > 0)
-                                      -for (let m = 0; m < brand.subMenu.length; m++)
-                                        -let category = brand.subMenu[m];
-                                        div.submenu-panel3(id=`panel-${i}-${j}-${k}-${m}`)
-                                          -if (category.subMenuChild && category.subMenuChild.length > 0)
-                                            ul.list-unstyled
-                                              -for (let n = 0; n < category.subMenuChild.length; n++)
-                                                li
-                                                  a.dropdown-item(href=category.subMenuChild[n].link) #{category.subMenuChild[n].title}
-                            .col-md-2.submenu-panels4 
-                              +Img({path:'image', name:"latestnews1.png", alt:'Sanpya Engineering Logo', className:'logo'})
-                              h6.fw-bold Business Sectors
-                              span Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
-                              
-                              .read-more 
-                                a(href=`${item.link}`)
-                                  span|Read More
-                                  +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
+                                            div.submenu-panel3(id=`panel-${i}-${j}-${k}-${m}`)
+                                              -if (category.subMenuChild && category.subMenuChild.length > 0)
+                                                ul.list-unstyled
+                                                  -for (let n = 0; n < category.subMenuChild.length; n++)
+                                                    li
+                                                      a.dropdown-item(href=category.subMenuChild[n].link) #{category.subMenuChild[n].title}
+                                .col-md-2.submenu-panels4 
+                                  +Img({path:'image', name:"latestnews1.png", alt:'Sanpya Engineering Logo', className:'logo'})
+                                  h6.fw-bold Business Sectors
+                                  span Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
+                                  
+                                  .read-more 
+                                    a(href=`${item.link}`)
+                                      span|Read More
+                                      +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
                   else
                     li.d-flex.align-items-start.nav-item
                       .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
                         a.nav-link.second_menu.color-white.gradient-hover-underline(href=item.link) #{item.title}
                 li.nav-item.dropdown.position-static
                   button.search-icon.search-button
-                    +Img({path:'icons',name:"search.png",alt:'search icon',className:'search-icon-logo'})
+                    +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})
                   .search-dropdown.dropdown-menu.w-100.border-0.shadow.mt-2.px-4.py-3(style="display: none;")
                     .d-flex.justify-content-center.align-items-center
                       input.form-control.mb-3.w-50(type="text", placeholder="What are you looking for? Type to search...")                    
