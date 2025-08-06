@@ -2,16 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
   const selectedCategory = params.get('category');
 
-  // Download handler
-  document.querySelectorAll('.download-icon').forEach((icon) => {
-    icon.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const fileUrl = icon.getAttribute('data-file');
-      if (fileUrl) window.open(fileUrl, '_blank');
-    });
-  });
-
-  // Accordion handler
   document.querySelectorAll('.brochure-item').forEach((item) => {
     const wrapper = item.querySelector('.brochure-item-wrapper');
     const panel = item.querySelector('.brochure-panel');
@@ -19,18 +9,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!wrapper || !panel) return;
 
-    // Open from URL param
     if (
       selectedCategory &&
       categorySpan?.textContent?.trim() === selectedCategory
     ) {
-      openPanel(item, panel);
+      openPanel(item, panel, true); // true = scroll
     }
 
     wrapper.addEventListener('click', () => {
       const isOpen = panel.classList.contains('active');
       closeAllPanels();
-      if (!isOpen) openPanel(item, panel);
+      if (!isOpen) {
+        openPanel(item, panel, false); // false = no scroll
+      }
     });
   });
 
@@ -43,10 +34,10 @@ document.addEventListener('DOMContentLoaded', () => {
       .forEach((p) => p.classList.remove('active'));
   }
 
-  function openPanel(item, panel) {
+  function openPanel(item, panel, shouldScroll) {
     panel.classList.add('active');
     item.classList.add('active');
-    scrollToHeading(item);
+    if (shouldScroll) scrollToHeading(item);
   }
 
   function scrollToHeading(item) {
