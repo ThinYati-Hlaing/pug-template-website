@@ -65,7 +65,30 @@ block content
                           img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
               //- Pagination
-              .pagination   
+              .pagination
+                ul.page-numbers.ul-container
+
+                  a.prev.page-numbers(href="#")
+                    li
+                      img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
+
+                  span.page-numbers(href-="#")
+                    li.li-con 1
+                  a.page-numbers.current(aria-current="page")
+                    li.li-con 2
+                  a.page-numbers(href="#")
+                    li.li-con 3
+
+                  span.page-numbers.dots ...
+
+                  a.page-numbers(href="#")
+                    li.li-con 6
+
+                  a.next.page-numbers(href="#")
+                    li
+                      img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+ 
+              //- .pagination   
                 a.prev(href="#")
                   img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
                   |  Previous Page
