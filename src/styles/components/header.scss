@@ -218,10 +218,20 @@ header {
     }
   }
 
-  button.mobile-menu.active {
+  button.first-mobile-menu.active {
     color: white !important;
     background: linear-gradient(to right, #1b0695, #7b65ff) !important;
     background-clip: border-box !important;
+  }
+
+  button.mobile-menu.active {
+    background-image: linear-gradient(
+      to right,
+      #8855e1 20%,
+      #1b0695 60%
+    ) !important;
+    color: transparent !important;
+    background-clip: text !important;
   }
 
   #drawer {

@@ -12,8 +12,8 @@ document.addEventListener('DOMContentLoaded', function () {
         prevEl: '.swiper-button-prev'
       },
       breakpoints: {
-        768: {
-          slidesPerView: 2
+        576: {
+          slidesPerView: 2,
         },
         992: {
           slidesPerView: 3

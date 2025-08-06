@@ -1,10 +1,10 @@
 mixin LatestNewsCard(item)
-    .card.latest-newscard
-      .card-body-2
-        +Img(item.img)
-        h6.mt-3.mb-0.px-2= item.title
-        p.mt-3.mb-0.px-2= item.body
-        span.date.d-block.px-2 5 Jan 2025
-        a.read-more.d-block.px-2.mt-2(href='about.html', style='text-decoration: none; color: inherit;')
-          span.text Read More 
-          span.arrow
+  .card.flex-fill.latest-newscard.d-flex.flex-column
+    .card-body.d-flex.flex-column.flex-grow-1
+      +Img(item.img)
+      h6.mt-3.mb-0.px-2= item.title
+      p.mt-3.mb-0.px-2.flex-grow-1= item.body
+      span.date.d-block.px-2.mt-auto 5 Jan 2025
+    a.read-more.ps-4(href='about.html', style='text-decoration: none; color: inherit;')
+      span.text Read More 
+      span.arrow
