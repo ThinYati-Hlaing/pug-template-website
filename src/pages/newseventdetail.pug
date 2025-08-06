@@ -3,7 +3,7 @@ extends ../app
 block content
   -let latest_news = [{img : {path:'image',name:'latestnews3.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews1.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews2.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
   .newseventdetail-wrapper 
-    +Banner({imgPath: 'image/newsevent',imgName: 'newseventdetail.png',alt: 'newseventdetail',title: 'News and Events',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/newsevent.html', label: 'News and Events' },{ href: 'newseventdetail.html', label: 'Detail' }]})  
+    +Banner({imgPath: 'image/newsevent',imgName: 'newseventdetail.png',imgMobileName: 'newseventdetail.png',alt: 'newseventdetail',title: 'News and Events',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/newsevent.html', label: 'News and Events' },{ href: 'newseventdetail.html', label: 'Detail' }]})  
     section.newseventdetail-section
       .detail-article 
         .container
@@ -28,13 +28,13 @@ block content
               p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagitt Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac nunc sit amet lectus rutrum aliquam nec eget nisi. Etiam lacinia arcu quis enim suscipit placerat. Nullam a cursus libero. Curabitur elementum nisi lacinia lectus tincidunt, vel molestie purus sagittis. 
               span.socialicon Share Now :
                 a(href="#") 
-                    +Img({path:'image/newsevent', name:"facebookicon.svg", alt:'Facebook', className:'social-icon'})
+                  +Img({path:'image/newsevent', name:"facebookicon.svg", alt:'Facebook', className:'social-icon'})
                 a(href="#")
-                    +Img({path:'image/newsevent', name:"vibericon.svg", alt:'Viber', className:'social-icon'})
+                  +Img({path:'image/newsevent', name:"vibericon.svg", alt:'Viber', className:'social-icon'})
                 a(href="#")
-                    +Img({path:'image/newsevent', name:"lineicon.svg", alt:'Line', className:'social-icon'})
+                  +Img({path:'image/newsevent', name:"lineicon.svg", alt:'Line', className:'social-icon'})
                 a(href="#")
-                    +Img({path:'image/newsevent', name:"telegramicon.svg", alt:'Telegram', className:'social-icon'})
+                  +Img({path:'image/newsevent', name:"telegramicon.svg", alt:'Telegram', className:'social-icon'})
 
       section.other-news 
        .container  
@@ -59,7 +59,5 @@ block content
         //-               span Read More 
         //-               img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
-
-block additional-scripts
   script(src='@scripts/slider.js' type='module')
 

@@ -40,12 +40,12 @@
     top: 60%;
     left: 50px;
     transform: translateY(-50%);
-    font-size: 32px;
+    font-size: 2rem;
     font-weight: 600;
     color: #000;
     z-index: 2;
     @media (max-width: 768px) {
-      font-size: 24px;
+      font-size: 1.5rem;
     }
   }
 }
