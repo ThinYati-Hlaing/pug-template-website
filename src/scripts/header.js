@@ -1,5 +1,7 @@
 import { disableScroll, enableScroll } from "./disableScroll";
 import { getClosestSiblingWithClass } from "./getClosestSiblingWithClass";
+import searchWhite from '../assets/img/icons/search-white.svg';
+import searchDark from '../assets/img/icons/search-black.svg';
 
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".dropdown-menu.show").forEach((el) => {
@@ -15,6 +17,9 @@ document.addEventListener("DOMContentLoaded", function () {
       topHeader.classList.add("top-header-hidden");
       logoContainer.classList.add("logo-container-hidden");
       navbar.classList.add("navbar-scrolled");
+      navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
+        eachSearchBtn.querySelector("img").src = searchDark;
+      })
       navbar.querySelectorAll("li").forEach((eachLi) => {
         eachLi.classList.remove("align-items-start");
         eachLi.classList.add("align-items-center");
@@ -40,6 +45,9 @@ document.addEventListener("DOMContentLoaded", function () {
         topHeader.classList.remove("top-header-hidden");
         logoContainer.classList.remove("logo-container-hidden");
         navbar.classList.remove("navbar-scrolled");
+        navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
+          eachSearchBtn.querySelector("img").src = searchWhite;
+        })
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
             eachSecondMenu.classList.add("gradient-hover-underline");
@@ -47,6 +55,9 @@ document.addEventListener("DOMContentLoaded", function () {
           });
         });
       }
+      document.querySelectorAll(".dropdown-menu").forEach((eachDropdown) => {
+        eachDropdown?.classList.remove("show");
+      })
     }
   });
 
@@ -56,6 +67,9 @@ document.addEventListener("DOMContentLoaded", function () {
         topHeader.classList.add("top-header-hidden");
         logoContainer.classList.add("logo-container-hidden");
         navbar.classList.add("navbar-scrolled");
+        navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
+          eachSearchBtn.querySelector("img").src = searchDark;
+        })
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
             eachSecondMenu.classList.remove("gradient-hover-underline");
@@ -75,6 +89,9 @@ document.addEventListener("DOMContentLoaded", function () {
         topHeader.classList.remove("top-header-hidden");
         logoContainer.classList.remove("logo-container-hidden");
         navbar.classList.remove("navbar-scrolled");
+        navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
+          eachSearchBtn.querySelector("img").src = searchWhite;
+        })
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.querySelectorAll(".second_menu").forEach((eachSecondMenu) => {
             eachSecondMenu.classList.remove("gradient-hover-underline");
