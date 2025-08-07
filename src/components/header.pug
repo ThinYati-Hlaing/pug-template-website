@@ -88,17 +88,18 @@ mixin Header()
                           fill="white",
                           transform="translate(0 0.909729)"
                         )
-
-                .search-dropdown.dropdown-menu.w-100.border-0.shadow.mt-2.px-4.py-3(style="display: none;")
-                  .d-flex.justify-content-center.align-items-center
-                    input.form-control.mb-3.w-50(type="text", placeholder="What are you looking for? Type to search...")                    
-                  .d-flex.flex-wrap.gap-2
-                    a(href='/searchproduct.html')
-                    span.badge.bg-light.text-dark.px-3.py-2 Building Material
-                    span.badge.bg-light.text-dark.px-3.py-2 Grundfos
-                    span.badge.bg-light.text-dark.px-3.py-2 Machining
-                    span.badge.bg-light.text-dark.px-3.py-2 Eurovent
-                    span.badge.bg-light.text-dark.px-3.py-2 Munter 
+                .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
+                  .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
+                    .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
+                      +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
+                      input.w-100.pb-2(type="text", placeholder="What are you looking for? Type to search...")                    
+                    .col-12.col-md-8
+                      a.d-flex.flex-wrap.gap-2(href='/searchproduct.html')
+                        span.badge.text-dark.px-3.py-2 Building Material
+                        span.badge.text-dark.px-3.py-2 Grundfos
+                        span.badge.text-dark.px-3.py-2 Machining
+                        span.badge.text-dark.px-3.py-2 Eurovent
+                        span.badge.text-dark.px-3.py-2 Munter 
               ul.d-flex.justify-content-end
                 button#HamburgerMenu.btn.d-inline-flex.text-dark.border-0.shadow-none.p-0(type="button")
                   svg.openHamburgerIcon.d-block(
@@ -173,12 +174,12 @@ mixin Header()
             picture
               source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
               img.scrolllogo(src='./../assets/img/icons/logo.svg', alt='Sanpya Engineering Logo') 
-            .collapse.navbar-collapse#navbarSupportedContent
-              ul.navbar-nav.ms-auto.second_menu
+            #navbarSupportedContent.collapse.navbar-collapse.align-self-stretch
+              ul.navbar-nav.ms-auto.second_menu.align-self-stretch
                 -for (let i = 0; i < second_menu_data.length; i++)
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
-                    li.d-flex.align-items-start.nav-item.dropdown.position-static
+                    li.d-flex.align-items-start.nav-item.dropdown.position-static.align-self-stretch
                       .hover-background.d-flex.align-items-start.align-items-center.h-75
                         a.nav-link.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                           .dropdown-menu.w-100.border-0.shadow(aria-labelledby=`dropdown${i}`)
@@ -250,16 +251,18 @@ mixin Header()
                 li.nav-item.dropdown.position-static
                   button.search-icon.search-button
                     +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})
-                  .search-dropdown.dropdown-menu.w-100.border-0.shadow.mt-2.px-4.py-3(style="display: none;")
-                    .d-flex.justify-content-center.align-items-center
-                      input.form-control.mb-3.w-50(type="text", placeholder="What are you looking for? Type to search...")                    
-                    .d-flex.flex-wrap.gap-2
-                     a(href='/searchproduct.html')
-                      span.badge.bg-light.text-dark.px-3.py-2 Building Material
-                      span.badge.bg-light.text-dark.px-3.py-2 Grundfos
-                      span.badge.bg-light.text-dark.px-3.py-2 Machining
-                      span.badge.bg-light.text-dark.px-3.py-2 Eurovent
-                      span.badge.bg-light.text-dark.px-3.py-2 Munter 
+                  .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
+                    .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
+                      .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
+                        +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
+                        input.w-100.pb-2(type="text", placeholder="What are you looking for? Type to search...")                    
+                      .col-12.col-md-8
+                        a.d-flex.flex-wrap.gap-2(href='/searchproduct.html')
+                          span.badge.text-dark.px-3.py-2 Building Material
+                          span.badge.text-dark.px-3.py-2 Grundfos
+                          span.badge.text-dark.px-3.py-2 Machining
+                          span.badge.text-dark.px-3.py-2 Eurovent
+                          span.badge.text-dark.px-3.py-2 Munter 
       script(src='@scripts/header.js' type='module') 
 
 

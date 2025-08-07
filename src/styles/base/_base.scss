@@ -144,6 +144,9 @@ button:focus {
 .color-white {
   color: white;
 }
+.color-white:focus {
+  color: white!important;
+}
 
 .underline {
   border-style: solid;
