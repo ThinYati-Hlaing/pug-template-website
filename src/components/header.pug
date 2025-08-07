@@ -174,12 +174,12 @@ mixin Header()
             picture
               source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
               img.scrolllogo(src='./../assets/img/icons/logo.svg', alt='Sanpya Engineering Logo') 
-            .collapse.navbar-collapse#navbarSupportedContent
-              ul.navbar-nav.ms-auto.second_menu
+            #navbarSupportedContent.collapse.navbar-collapse.align-self-stretch
+              ul.navbar-nav.ms-auto.second_menu.align-self-stretch
                 -for (let i = 0; i < second_menu_data.length; i++)
                   -let item = second_menu_data[i];
                   if item.data && item.data.length > 0
-                    li.d-flex.align-items-start.nav-item.dropdown.position-static
+                    li.d-flex.align-items-start.nav-item.dropdown.position-static.align-self-stretch
                       .hover-background.d-flex.align-items-start.align-items-center.h-75
                         a.nav-link.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
                           .dropdown-menu.w-100.border-0.shadow(aria-labelledby=`dropdown${i}`)
