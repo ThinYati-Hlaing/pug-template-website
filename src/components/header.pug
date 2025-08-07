@@ -90,10 +90,10 @@ mixin Header()
                         )
                 .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
                   .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
-                    .col-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
+                    .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
                       +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
                       input.w-100.pb-2(type="text", placeholder="What are you looking for? Type to search...")                    
-                    .col-8
+                    .col-12.col-md-8
                       a.d-flex.flex-wrap.gap-2(href='/searchproduct.html')
                         span.badge.text-dark.px-3.py-2 Building Material
                         span.badge.text-dark.px-3.py-2 Grundfos
@@ -253,10 +253,10 @@ mixin Header()
                     +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})
                   .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
                     .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
-                      .col-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
+                      .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
                         +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
                         input.w-100.pb-2(type="text", placeholder="What are you looking for? Type to search...")                    
-                      .col-8
+                      .col-12.col-md-8
                         a.d-flex.flex-wrap.gap-2(href='/searchproduct.html')
                           span.badge.text-dark.px-3.py-2 Building Material
                           span.badge.text-dark.px-3.py-2 Grundfos
