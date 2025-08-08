@@ -8,13 +8,13 @@
   .col-md-8 {
     .col-md-4 {
       position: relative;
-
       .child-image {
         border: 1px solid #dfdfdf;
         border-radius: 10px;
         overflow: hidden;
         position: relative;
         transition: transform 0.5s ease;
+        background: white;
         img {
           width: 100%;
           height: auto;

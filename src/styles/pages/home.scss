@@ -119,6 +119,10 @@
       object-fit: cover;
       width: 100%;
       height: 100%;
+      @media (max-width: 768px) {
+        background-position: center;
+        height: 350px;
+      }
     }
     .whitebox-counter {
       top: 50%;
