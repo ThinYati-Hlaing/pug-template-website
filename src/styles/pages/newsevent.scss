@@ -83,25 +83,30 @@
     display: flex; 
     flex-direction: column; 
 
+
 .news-cards {  
   display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
   // gap: 20px;
 
   .news-card {
     display: flex;
     flex-direction: column; 
-    height: 100%;
+    flex: 1;
+    height: 100%; 
     .news-card-text{
       flex: 1;
+      display: flex;
+      flex-direction: column;
       padding: 10px; 
-      h4 {
+      min-height: 15rem;
+               
+      h6 {
         margin-bottom: 8px;
-        display: -webkit-box;
-        -webkit-line-clamp: 2; /* limit to 2 lines */
-        -webkit-box-orient: vertical;
-        overflow: hidden;
+        white-space: normal;
+        overflow-wrap: break-word;
       }
-
       p {
         font-size: 0.95rem;
         color: #666;
