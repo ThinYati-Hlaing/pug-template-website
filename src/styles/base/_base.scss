@@ -80,6 +80,11 @@ body {
     }
   }
 
+  h6{
+    font-weight: 600;
+    font-size: 24px !important;
+  }
+
   /* For medium screens (md) */
   @media (min-width: 768px) {
     font-size: 0.9rem;

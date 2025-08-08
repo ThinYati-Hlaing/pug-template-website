@@ -22,7 +22,6 @@
     // Header section
     .brochure-header {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
       margin: 30px 0;
       gap: 50px;
@@ -224,9 +223,13 @@
 // Responsive adjustments
 @media (max-width: 768px) {
   .brochure-header {
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 0px !important;
+    gap: 0px !important;
+
   }
 
   .brochure-content {
