@@ -40,7 +40,6 @@
       }
       @media (min-width: 768px) and (max-width: 991.98px) {
         margin-left: -40px;
-
       }
       @media (min-width: 992px) and (max-width: 1199.98px) {
         margin-left: -30px;
@@ -177,7 +176,10 @@
   height: 300px;
   padding: 2rem 2.5rem;
   color: #000;
-  border-radius: 20px;
+  border-top-left-radius: 8% 17%;
+  border-top-right-radius: 31% 17%;
+  border-bottom-right-radius: 14% 14%;
+  border-bottom-left-radius: 8% 19%;
   clip-path: polygon(
     0% 6%,
     1% 0%,
@@ -261,7 +263,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url("../../assets/img/image/missioncontactbg.svg");
+    background-image: url('../../assets/img/image/missioncontactbg.svg');
     background-size: cover;
     z-index: 2;
   }

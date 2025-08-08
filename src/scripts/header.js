@@ -78,23 +78,28 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   document.querySelectorAll(".dropdown").forEach((dropdown) => {
-    dropdown.addEventListener("show.bs.dropdown", () => {
-      setMenuState("opened")
-      console.log("show.bs.dropdown")
-      headerToggle("scrolled")
-    });
-
-    dropdown.addEventListener("hide.bs.dropdown", () => {
-      console.log("hide.bs.dropdown")
-      if (window.scrollY > 80) {
+    if (dropdown.classList.contains('top-header-dropdown')) {
+      console.log('It contains the class!');
+    }
+    else {
+      dropdown.addEventListener("show.bs.dropdown", () => {
+        setMenuState("opened")
+        console.log("show.bs.dropdown")
         headerToggle("scrolled")
-      } else {
-        if (anyMenuState === "closed") {
-          headerToggle("default")
+      });
+
+      dropdown.addEventListener("hide.bs.dropdown", () => {
+        console.log("hide.bs.dropdown")
+        if (window.scrollY > 80) {
+          headerToggle("scrolled")
+        } else {
+          if (anyMenuState === "closed") {
+            headerToggle("default")
+          }
         }
-      }
-      setMenuState("closed")
-    });
+        setMenuState("closed")
+      });
+    }
   });
 
   if (searchIcon?.length > 0) {
