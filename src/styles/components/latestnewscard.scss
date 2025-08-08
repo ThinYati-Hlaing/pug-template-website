@@ -11,52 +11,87 @@
       border-radius: 6px 6px 0 0;
       position: relative;
     }
-    h6 {
-      font-size: 20px;
-      font-weight: 600;
+  }
+  .card-content {
+    span {
+      font-size: 1.125rem;
     }
   }
-  a {
-    .arrow {
-      position: absolute;
-      left: 32%;
-      bottom: 0;
-      width: 1em;
-      height: 0.15em;
-      margin-bottom: 10px;
-      border-radius: 0.2em;
-      background-color: #000;
-      transform: translateX(50%);
-    }
-    .arrow::before,
-    .arrow::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      width: 60%;
-      height: 100%;
-      border-radius: 0.2em;
-      background-color: #000;
-      transform-origin: right center;
-    }
-    .arrow::before {
-      bottom: -30%;
-      transform: rotate(45deg);
-      margin-top: 10px;
-    }
-    .arrow::after {
-      top: -30%;
-      transform: rotate(-45deg);
-      margin-bottom: 10px;
-    }
+  // a {
+  //   .arrow {
+  //     position: absolute;
+  //     left: 32%;
+  //     bottom: 0;
+  //     width: 1em;
+  //     height: 0.15em;
+  //     margin-bottom: 10px;
+  //     border-radius: 0.2em;
+  //     background-color: #000;
+  //     transform: translateX(50%);
+  //   }
+  //   .arrow::before,
+  //   .arrow::after {
+  //     content: "";
+  //     position: absolute;
+  //     right: 0;
+  //     width: 60%;
+  //     height: 100%;
+  //     border-radius: 0.2em;
+  //     background-color: #000;
+  //     transform-origin: right center;
+  //   }
+  //   .arrow::before {
+  //     bottom: -30%;
+  //     transform: rotate(45deg);
+  //     margin-top: 10px;
+  //   }
+  //   .arrow::after {
+  //     top: -30%;
+  //     transform: rotate(-45deg);
+  //     margin-bottom: 10px;
+  //   }
 
-    &:hover .text {
-      color: #1b0695;
-    }
-    &:hover .arrow,
-    &:hover .arrow::before,
-    &:hover .arrow::after {
-      background: linear-gradient(to right, #1b0695, #7b65ff);
-    }
+  //   &:hover .text {
+  //     color: #1b0695;
+  //   }
+  //   &:hover .arrow,
+  //   &:hover .arrow::before,
+  //   &:hover .arrow::after {
+  //     background: linear-gradient(to right, #1b0695, #7b65ff);
+  //   }
+  // }
+  .read-more {
+    display: inline-flex; /* Keep text and icon aligned */
+    align-items: center;
+    color: #333;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.125rem;
+  }
+
+  .read-more i {
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .read-more:hover {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+  }
+
+  .read-more:hover i {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    // For better cross-browser support
+    background-clip: text;
+    color: transparent;
   }
 }
