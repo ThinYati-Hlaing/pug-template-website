@@ -88,7 +88,7 @@ body {
     }
   }
 
-  h6{
+  h6 {
     font-weight: 600;
     font-size: 24px !important;
   }
@@ -120,11 +120,10 @@ img {
   cursor: default;
 }
 #custom-bullet {
-  // list-style: disc;
-  list-style: none; // remove default bullets
+  list-style: none;
   padding-left: 0;
   font-size: 1.125rem;
-  line-height: 1.8;
+  line-height: 2.5;
 
   li {
     position: relative;
@@ -135,10 +134,10 @@ img {
       content: "";
       position: absolute;
       left: 0;
-      top: 0.4em;
+      top: 1em;
       width: 10px;
       height: 10px;
-      background-image: url("../../assets/img/icons/list.svg"); // your icon path
+      background-image: url("../../assets/img/icons/list.svg");
       background-size: contain;
       background-repeat: no-repeat;
     }
@@ -161,7 +160,7 @@ button:focus {
   color: white;
 }
 .color-white:focus {
-  color: white!important;
+  color: white !important;
 }
 
 .underline {

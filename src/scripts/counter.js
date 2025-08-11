@@ -35,9 +35,10 @@ document.addEventListener("DOMContentLoaded", function () {
             startCounting();
             hasAnimated = true;
           }
-        } else {
-          hasAnimated = false; // Reset flag when section leaves view
         }
+        // } else {
+        //   hasAnimated = false; // Reset flag when section leaves view
+        // }
       });
     },
     {
