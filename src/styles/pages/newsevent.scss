@@ -213,13 +213,13 @@
   }
 }  }
 } 
-.pagination {
+.pagination-wrapper {
   display: flex;
   align-items: center;
   margin-bottom: 20px;
 }
 
-.pagination .ul-container {
+.pagination-wrapper .pagination {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -229,38 +229,46 @@
   margin: 0;
 }
 
-.pagination a,
-.pagination span {
+.pagination-wrapper a,
+.pagination-wrapper span {
   text-decoration: none;
   color: #333;
   font-size: 1rem;
   font-weight: 500;
 }
 
-.pagination a li,
-.pagination span li {
+.pagination-wrapper li span,
+.pagination-wrapper li a {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-width: 32px;
-  min-height: 32px;
-  border-radius: 4px;
   cursor: pointer;
+  border: none; 
+  background: none;
 }
 
-.pagination .current li {
-  color: blue;
+.pagination-wrapper .page-item.active .page-link.current {
+  color: transparent;
+  background: linear-gradient(90deg, #1B0695, #7B65FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   font-weight: 600;
-  text-decoration: underline;
+  border: none; 
 }
 
-.pagination .dots {
+.pagination-wrapper .page-item.active{
+  border-bottom: 2px solid;
+  border-image: linear-gradient(90deg, #7B65FF, #1B0695) 1;
+}
+
+.pagination-wrapper .dots {
   color: #555;
   font-size: 1rem;
 }
 
-.pagination .prev,
-.pagination .next {
+.pagination-wrapper .prev.page-link,
+.pagination-wrapper .next.page-link {
   display: flex;
   align-items: center;
   justify-content: center;

@@ -63,28 +63,24 @@ block content
                           span Read More 
                           img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
-              
-              .pagination
-                ul.page-numbers.ul-container
-                  a.prev.page-numbers(href="#")
-                    li
-                      img.arrow(src='../assets/img/icons/leftarrow.svg', alt='icon')
-
-                  span.page-numbers(href-="#")
-                    li.li-con 1
-                  a.page-numbers.current(aria-current="page")
-                    li.li-con 2
-                  a.page-numbers(href="#")
-                    li.li-con 3
-
-                  span.page-numbers.dots ...
-
-                  a.page-numbers(href="#")
-                    li.li-con 6
-
-                  a.next.page-numbers(href="#")
-                    li
-                      img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
+              .pagination-wrapper
+                ul.pagination
+                  li.page-item
+                    a.prev.page-link(href="#")
+                      i.fas.fa-chevron-left
+                  li.page-item.active
+                    span.page-link.current(aria-current="page") 1
+                  li.page-item
+                    a.page-link(href="#") 2
+                  li.page-item
+                    a.page-link(href="#") 3
+                  li.page-item
+                    span.page-link.dots ...
+                  li.page-item
+                    a.page-link(href="#") 6
+                  li.page-item
+                    a.next.page-link(href="#")
+                      i.fas.fa-chevron-right
 
 block additional-scripts  
   script(src='@scripts/newsevent.js' type='module')

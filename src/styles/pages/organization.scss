@@ -28,16 +28,7 @@
   .team-info {
     display: flex;
     flex-direction: column;
-    padding: 1rem; 
-     .info-text {
-        display: flex;
-        flex-direction: column;
-        height: 100%;
-        padding: 3px 0px;
-      .info-wrap {
-        margin-top: 10%; 
-    }
-  i {
+      i {
     width: 40px;
     height: 40px;
     color: #735df0;
@@ -54,16 +45,20 @@
     background: #fff;
     border-radius: 100%;
   }
-  }
-
-a {
+  a {
     margin-top: auto; 
     display: inline-block;
-  }}
+  }
+  .info-text {
+        display: flex;
+        flex-direction: column;
+        // height: 100%;
+      .info-wrap {
+        margin-top: 10%; 
+    }
+  }
 
-   p{
-    line-height: 23px;
-   }
+}
 
 
  .team-img {
@@ -140,6 +135,12 @@ a {
 @media (max-width: 768px) {
    .info-wrap {
       margin:0% !important;
+    }
+}
+
+@media (max-width: 1024px) {
+   .info-wrap p{
+    line-height: 1.5rem !important;
     }
 }
 
