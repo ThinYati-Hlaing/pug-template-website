@@ -4,51 +4,49 @@
     height: 500px;
     display: flex;
   }
-      img.brochure-image {
-      width: 100%;
-      height: auto;
-      position: relative;
+  img.brochure-image {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+}
+
+.brochure-section {
+  display: flex;
+  padding-top: 20px !important;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.brochure-content-right {
+  p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+
+  .brochure-list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    margin: 20px 0;
+    padding-bottom: 10px;
+    @media screen and (max-width: 768px) {
+      display: flex;
+      flex-wrap: wrap;
     }
   }
 
-  .brochure-section {
+  .brochure-card {
     display: flex;
-    padding-top: 20px !important;
-
-  }
-
-  .row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-  }
-    .brochure-content-right {
-      p {
-        margin-bottom: 1rem;
-        line-height: 1.6;
-      }
-
-.brochure-list {
-  display: flex;
-  flex-wrap: nowrap; 
-  gap: 10px; 
-  margin: 20px 0;
-  padding-bottom: 10px;
-   @media screen and (max-width: 768px) {
-    display: flex;
-    flex-wrap: wrap; 
-
-   }
-      }
-
-.brochure-card {
-  display: flex;
-  flex-direction: column;
-  border-radius: 8px;
-  padding: 0px;
-  border: 1px solid #dddd;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  position: relative;
+    flex-direction: column;
+    border-radius: 8px;
+    padding: 0px;
+    border: 1px solid #dddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
 
     &:hover::after {
       content: "";
@@ -61,122 +59,116 @@
         to top,
         rgba(224, 249, 255, 1) 10%,
         rgba(224, 245, 255, 0.95) 50%,
-         rgba(224, 245, 255  , 0) 100%
+        rgba(224, 245, 255, 0) 100%
       );
       pointer-events: none;
       z-index: 2;
     }
 
-  .brochure-thumb {
-    position: relative;
-    overflow: hidden;
-    border-radius: 8px;
-    img{
-      width: 100%;
+    .brochure-thumb {
+      position: relative;
+      overflow: hidden;
       border-radius: 8px;
+      img {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      /* White fade at the bottom of the image */
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 40%;
+        background: linear-gradient(
+          to top,
+          rgba(255, 255, 255, 1) 0%,
+          rgba(255, 255, 255, 0.95) 40%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        pointer-events: none;
+      }
     }
 
-    /* White fade at the bottom of the image */
-    &::after {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 40%;
-      background: linear-gradient(
-        to top,
-        rgba(255, 255, 255, 1) 0%,
-        rgba(255, 255, 255, 0.95) 40%,
-        rgba(255, 255, 255, 0) 100%
-      );
-      pointer-events: none;
-    }
-
-  }
-
-
-
-  /* Info section under the image */
-  .brochure-info {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: auto;
-    border-radius: 8px;
-    padding: 0px 15px;
-    background: #fff;    
-    
-
-    .title-row {
+    /* Info section under the image */
+    .brochure-info {
+      position: relative;
       display: flex;
       justify-content: space-between;
-      width: 100%;
-      flex-direction: column;
-      gap: 10px;
+      align-items: center;
+      height: auto;
+      border-radius: 8px;
+      padding: 0px 15px;
+      background: #fff;
 
-      .brochure-icon  {
-        z-index: 3;
-      }
-
-      span {
+      .title-row {
         display: flex;
         justify-content: space-between;
-        font-weight: 600;
-        font-size: 1rem;
-        color: #000;
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+
+        .brochure-icon {
+          z-index: 3;
+        }
+
+        span {
+          display: flex;
+          justify-content: space-between;
+          font-weight: 600;
+          font-size: 1rem;
+          color: #000;
+          transition: all 0.3s ease;
+          gap: 5px;
+          z-index: 3;
+        }
+      }
+
+      .arrow {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateX(5px);
         transition: all 0.3s ease;
-        gap: 5px;
+        cursor: pointer;
         z-index: 3;
       }
     }
 
-    .arrow {
-      opacity: 0;
-      visibility: hidden;
-      transform: translateX(5px);
-      transition: all 0.3s ease;
-      cursor: pointer;
-      z-index: 3;
-    }
-  }
+    /* Hover state */
+    &:hover {
+      .title-row span {
+        background: linear-gradient(90deg, #1b0695, #7b65ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
 
-  /* Hover state */
-  &:hover {
-    .title-row span {
-      background: linear-gradient(90deg, #1B0695, #7B65FF);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    
-
-    .arrow {
-      opacity: 1;
-      visibility: visible;
-      transform: translateX(0);
+      .arrow {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(0);
+      }
     }
   }
 }
-     }
 
 @media (max-width: 768px) {
   .brochure-list {
-    flex-wrap: nowrap !important; 
-    gap: 20px; 
+    flex-wrap: nowrap !important;
+    gap: 20px;
   }
 }
 
 @media (max-width: 576px) {
   .brochure-list {
     width: 300px;
-    flex-wrap: wrap !important; 
-    gap: 20px; 
+    flex-wrap: wrap !important;
+    gap: 20px;
   }
-  .brochure-content-right{
+  .brochure-content-right {
     display: flex;
     flex-direction: column;
     align-items: center;
   }
 }
-
