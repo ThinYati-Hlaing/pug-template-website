@@ -19,20 +19,27 @@
   // }
 
   i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 40px;
     height: 40px;
     color: #968cce;
-    text-align: center;
     padding: 10px;
     &:hover {
       background-color: #dfdfdf;
       border-radius: 100%;
+      width: 40px;
+      height: 40px;
     }
   }
   .facebook,
   .linkedin {
     background: #fff;
     border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 }
 .footer-container {

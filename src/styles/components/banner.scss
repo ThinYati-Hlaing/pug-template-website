@@ -26,6 +26,9 @@
     top: 0;
     left: 0;
     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     height: 100%;
     background: linear-gradient(
       to right,
@@ -34,19 +37,10 @@
       rgba(255, 255, 255, 0)
     );
     pointer-events: none;
-  }
-  .overlay-text {
-    position: absolute;
-    top: 60%;
-    left: 50px;
-    transform: translateY(-50%);
-    font-size: 2rem;
-    font-weight: 600;
-    color: #000;
-    z-index: 2;
-    @media (max-width: 768px) {
-      font-size: 1.5rem;
-      left: 20px;
+    .overlay-text {
+      color: #2a2a2a;
+      font-size: 1.75rem;
+      font-weight: 600;
     }
   }
 }

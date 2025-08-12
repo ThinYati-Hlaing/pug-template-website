@@ -7,7 +7,8 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
       else
         +Img({path: imgPath, name: imgName, alt: alt, className: 'banner d-block'})
       .gradient-overlay
-      .overlay-text= title
+          .container
+            .overlay-text= title
   if breadcrumbs
   .bread-crumb 
     .container
