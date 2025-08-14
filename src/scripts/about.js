@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
       images.forEach(img => {
         stack.appendChild(img);
       });
-    }, 250);
+    }, 10);
 
     setTimeout(() => {
       const last = images.pop();
@@ -24,9 +24,10 @@ document.addEventListener('DOMContentLoaded', () => {
       images.forEach(img => {
         img.classList.remove('fade-out');
       });
-    }, 500);
+    }, 20);
 
-    setTimeout(animateStack, 6000);
+    setTimeout(animateStack, 5000);
+    //must be the same millisecond as fade-out opacity transition
   }
 
   animateStack();
