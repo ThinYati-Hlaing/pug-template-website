@@ -43,19 +43,19 @@ block content
 
           .form-right
            .contact-info
-            .country(data-country="myanmar")
+            .country(data-country="myanmar" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.131721251795!2d96.15582631487228!3d16.84093978840971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1949b94a71eb7%3A0x33a7a229c2e6a1df!2sYangon!5e0!3m2!1sen!2smm!4v1625151835031!5m2!1sen!2smm")
               .country-map  
                 +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
                 +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
                 span Myanmar
 
-            .country(data-country="cambodia")
+            .country(data-country="cambodia" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.4820316802793!2d104.91415531481294!3d11.55637359179866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513a6b7d57fb%3A0xbee6a6d86b564b2a!2sPhnom%20Penh!5e0!3m2!1sen!2skh!4v1625152000000!5m2!1sen!2skh")
               .country-map 
                 +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
                 +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
                 span Cambodia  
 
-            .country(data-country="laos")
+            .country(data-country="laos" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3776.3482107397264!2d102.63409781490998!3d17.975705789567914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3124682a1e5b37ad%3A0xf6c33e6aa9f59b54!2sVientiane!5e0!3m2!1sen!2sla!4v1625152100000!5m2!1sen!2sla")
               .country-map
                 +Img({path:'image/aboutus',name:"radiobtn.svg",alt:'img',className:'radiobtn'}) 
                 +Img({path:'image/aboutus',name:"radiofillbtn.svg",alt:'img',className:'radiofillbtn'}) 
@@ -63,7 +63,6 @@ block content
 
             // Google Map embed 
            iframe(
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.131721251795!2d96.15582631487228!3d16.84093978840971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1949b94a71eb7%3A0x33a7a229c2e6a1df!2sYangon!5e0!3m2!1sen!2smm!4v1625151835031!5m2!1sen!2smm",
               width="100%",
               height="100%",
               style="border:0;",
@@ -80,10 +79,10 @@ block content
                     span No.99, Room(2-D),99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
                 .detail-item
                     +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
-                    span +95 8630 816230, +95 8630 816230 
+                    a(href=`tel:`) +95 8630 816230, +95 8630 816230  
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
-                    span info@sanpya-engineering.com 
+                    a(href="mailto:#") info@sanpya-engineering.com
             .details-middle.px-lg-5
                p Cambodia 
                 .detail-item
@@ -91,10 +90,10 @@ block content
                     span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
                 .detail-item 
                     +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
-                    span  +95 8630 816230, +95 8630 816230 
+                    a(href=`tel:`) +95 8630 816230, +95 8630 816230  
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
-                    span info@sanpya-engineering.com 
+                    a(href="mailto:#") info@sanpya-engineering.com
 
             .details-right.px-lg-5
                p Laos  
@@ -103,10 +102,10 @@ block content
                     span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
                 .detail-item 
                     +Img({path:'image',name:"phoneicon.svg",alt:'Phone Icon',className:'flag'}) 
-                    span  +95 8630 816230, +95 8630 816230 
+                    a(href=`tel:`) +95 8630 816230, +95 8630 816230  
                 .detail-item
                     +Img({path:'image',name:"emailicon.svg",alt:'Email Icon',className:'flag'})
-                    span info@sanpya-engineering.com 
+                    a(href="mailto:#") info@sanpya-engineering.com
 
 block additional-scripts 
   script(type='module' src='@scripts/aboutus.js')
