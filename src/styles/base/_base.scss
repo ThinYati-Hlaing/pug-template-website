@@ -12,7 +12,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Source Sans Pro', sans-serif;
+  font-family: "Source Sans Pro", sans-serif;
 }
 html {
   font-size: 12.8px;
@@ -119,27 +119,31 @@ img {
   pointer-events: none;
   cursor: default;
 }
-#custom-bullet {
-  list-style: none;
-  padding-left: 0;
-  font-size: 1.125rem;
-  line-height: 2.5;
+.about-section,
+.product-detail-content {
+  ul,
+  ol {
+    list-style: none;
+    padding-left: 0;
+    font-size: 1.125rem;
+    line-height: 2.5;
 
-  li {
-    position: relative;
-    padding-left: 1.5em;
-    text-align: justify;
+    li {
+      position: relative;
+      padding-left: 1.5em;
+      text-align: justify;
 
-    &::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 1em;
-      width: 10px;
-      height: 10px;
-      background-image: url("../../assets/img/icons/list.svg");
-      background-size: contain;
-      background-repeat: no-repeat;
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 1em;
+        width: 10px;
+        height: 10px;
+        background-image: url("../../assets/img/icons/list.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
     }
   }
 }
@@ -147,11 +151,11 @@ img {
 button {
   background: none;
 }
-button:focus {
-  // outline: none; /* Removes the default outline */
-  // border: none; /* Removes any border that might appear on focus */
-  // box-shadow: none; /* Removes any shadow that might appear on focus */
-}
+// button:focus {
+//   // outline: none; /* Removes the default outline */
+//   // border: none; /* Removes any border that might appear on focus */
+//   // box-shadow: none; /* Removes any shadow that might appear on focus */
+// }
 
 .color-txt-dark {
   color: $txt-dark;

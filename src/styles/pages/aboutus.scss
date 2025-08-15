@@ -127,7 +127,7 @@
         line-height: 1.5;
 
         &::before {
-          content: '';
+          content: "";
           position: absolute;
           left: 0;
           top: 50%;
@@ -263,7 +263,7 @@
   }
 
   .mission-content {
-    position: relative; 
+    position: relative;
     z-index: 3;
     display: flex;
     flex-direction: column;
@@ -328,7 +328,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 30px 0; 
+    // margin: 30px 0;
   }
   .client-container {
     width: 100%;
@@ -362,7 +362,7 @@
       font-size: 24px;
     }
   }
-  .swiper-pagination{
+  .swiper-pagination {
     padding: 10px 0;
   }
 }
