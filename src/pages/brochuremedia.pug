@@ -15,8 +15,9 @@ block content
             p Please often visit for continuous updates of industrial technologies, development of new products to fulfill challenges and demands of today’s industries, production facilities and building new projects.
 
             
-            .row.brochure-list    
-                .brochure-card.col-lg-4.col-md-4.col-sm-12 
+            .row.g-4.brochure-list    
+              .col-lg-4.col-md-6.col-sm-12 
+                .brochure-card
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info
@@ -26,7 +27,8 @@ block content
                       span SanPya Brochures 
                         a(href='/sanpyabrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-                .brochure-card.col-lg-4.col-md-4.col-sm-12 
+              .col-lg-4.col-md-6.col-sm-12 
+                .brochure-card
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info 
@@ -36,14 +38,15 @@ block content
                       span Product Brochures
                         a(href='/productbrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-                .brochure-card.col-lg-4.col-md-4.col-sm-12 
+              .col-lg-4.col-md-6.col-sm-12 
+                .brochure-card
                   .brochure-thumb  
-                    +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
+                      +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
                   .brochure-info
-                    .title-row 
-                      .brochure-icon   
-                        +Img({path:'image/brochures', name:"brochureicon.svg", alt:'Brochure icon'})
-                      span Industry Brochures
-                        a(href='/industrybrochures.html')                 
+                      .title-row 
+                        .brochure-icon   
+                         +Img({path:'image/brochures', name:"brochureicon.svg", alt:'Brochure icon'})
+                        span Industry Brochures
+                          a(href='/industrybrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
                   
