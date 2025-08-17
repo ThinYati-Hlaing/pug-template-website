@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
       },
       breakpoints: {
         576: {
-          slidesPerView: 2,
+          slidesPerView: 2
         },
         992: {
           slidesPerView: 3
@@ -60,10 +60,10 @@ document.addEventListener('DOMContentLoaded', function () {
       loop: true,
       slidesPerView: 1,
       spaceBetween: 30,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false
-      },
+      // autoplay: {
+      //   delay: 3000,
+      //   disableOnInteraction: false
+      // },
       pagination: {
         el: '.swiper-pagination',
         clickable: true,
@@ -78,7 +78,8 @@ document.addEventListener('DOMContentLoaded', function () {
       navigation: {
         nextEl: '.swiper-button-next',
         prevEl: '.swiper-button-prev'
-      }
+      },
+      autoHeight: true
       // on: {
       //   init: function () {
       //     updateCustomDots(this.realIndex);
