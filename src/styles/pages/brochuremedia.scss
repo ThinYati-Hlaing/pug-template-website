@@ -99,7 +99,7 @@
     height: auto;
     border-radius: 8px;
     margin-top: -30px;
-    padding: 0px 15px;
+    padding: 0px 10px;
     background: #fff;    
     
 
@@ -169,10 +169,6 @@
 }
 
 @media (max-width: 576px) {
-  .brochure-list {
-    width: 300px;
-    flex-wrap: wrap !important; 
-  }
   .brochure-content-right{
     display: flex;
     flex-direction: column;
