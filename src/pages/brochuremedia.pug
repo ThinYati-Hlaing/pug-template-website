@@ -3,9 +3,8 @@ extends ../app
 block content
   .section.brochure-media
     +Banner({imgPath: 'image/brochures',imgName: 'brochuremediahero.png',imgMobileName: 'brochuremediahero.png',alt: 'media&download',title: 'Media and download',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' }]})  
-    section.brochure-section
-      .container
-       .row
+    section.container
+       .row.pt-4
         .col-md-12.col-lg-4
           h2 Media and download 
         .col-md-12.col-lg-8
@@ -16,7 +15,7 @@ block content
 
             
             .row.g-4.brochure-list    
-              .col-lg-4.col-md-6.col-sm-12 
+              .col-lg-4.col-md-6.col-sm-6 
                 .brochure-card
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
@@ -27,7 +26,7 @@ block content
                       span SanPya Brochures 
                         a(href='/sanpyabrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-              .col-lg-4.col-md-6.col-sm-12 
+              .col-lg-4.col-md-6.col-sm-6
                 .brochure-card
                   .brochure-thumb  
                     +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
@@ -38,7 +37,7 @@ block content
                       span Product Brochures
                         a(href='/productbrochures.html')                 
                           img.arrow(src='../assets/img/icons/activearrow.svg', alt='arrow icon')
-              .col-lg-4.col-md-6.col-sm-12 
+              .col-lg-4.col-md-6.col-sm-6 
                 .brochure-card
                   .brochure-thumb  
                       +Img({path:'image/brochures', name:"sanpyabrochure.png", alt:'Brochure icon'})
