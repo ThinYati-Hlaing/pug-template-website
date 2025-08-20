@@ -27,7 +27,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (allowed.has(value)) {
       if (value === "scrolled") {
         topHeader.classList.add("top-header-hidden");
-        logoContainer.classList.add("logo-container-hidden");
+        if (window.innerWidth >= 768) {
+          logoContainer.classList.add("logo-container-hidden");
+        }
         navbar.classList.add("navbar-scrolled");
         navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
           eachSearchBtn.querySelector("img").src = searchDark;
@@ -52,7 +54,9 @@ document.addEventListener("DOMContentLoaded", function () {
         );
         if (!anyOpenDropdown) {
           topHeader.classList.remove("top-header-hidden");
-          logoContainer.classList.remove("logo-container-hidden");
+          if (window.innerWidth >= 768) {
+            logoContainer.classList.remove("logo-container-hidden");
+          }
           navbar.classList.remove("navbar-scrolled");
           navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
             eachSearchBtn.querySelector("img").src = searchWhite;
