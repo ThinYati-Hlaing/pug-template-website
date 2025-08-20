@@ -41,17 +41,17 @@ module.exports = {
         use: ['css-loader', 'sass-loader']
       },
       {
-        test: /\.(png|jpg|jpeg|ico)/,
+        test: /\.(png|jpg|jpeg|ico|svg)/,
         type: 'asset/resource',
         generator: {
-          filename: 'assets/img/[name].[hash:8][ext]'
+          filename: 'template-assets/img/[name].[hash:8][ext]'
         }
       },
       {
-        test: /\.(woff|woff2|eot|ttf|otf|svg)$/i,
+        test: /\.(woff|woff2|eot|ttf|otf)$/i,
         type: 'asset/resource',
         generator: {
-          filename: 'assets/fonts/[name][ext][query]'
+          filename: 'template-assets/fonts/[name][ext][query]'
         }
       },
       {
