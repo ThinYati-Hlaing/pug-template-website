@@ -1,9 +1,14 @@
-.grundfos-content {
-  background-image: "../../assets/img/image/drawing.png";
-  margin-top: 30px;
-  .container {
-    p {
-      text-align: justify;
+.bg-wrapper {
+  background-image: url("../../assets/img/image/drawing.png");
+  background-size: auto;
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  .grundfos-content {
+    margin-top: 30px;
+    .container {
+      p {
+        text-align: justify;
+      }
     }
   }
 }
