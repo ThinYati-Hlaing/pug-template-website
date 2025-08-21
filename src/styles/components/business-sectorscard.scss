@@ -1,4 +1,9 @@
 .business-sectorscard {
+  // background-color: transparent 70% !important;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(6px);
+  // color: white;
   .card-body {
     width: auto !important;
     cursor: pointer;
