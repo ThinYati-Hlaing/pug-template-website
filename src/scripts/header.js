@@ -1,7 +1,7 @@
 import { disableScroll, enableScroll } from "./disableScroll";
 import { getClosestSiblingWithClass } from "./getClosestSiblingWithClass";
-import searchWhite from '../assets/img/icons/search-white.svg';
-import searchDark from '../assets/img/icons/search-black.svg';
+import searchWhite from "../assets/img/icons/search-white.svg";
+import searchDark from "../assets/img/icons/search-black.svg";
 
 let anyMenuState = "closed";
 function setMenuState(state) {
@@ -33,21 +33,19 @@ document.addEventListener("DOMContentLoaded", function () {
         navbar.classList.add("navbar-scrolled");
         navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
           eachSearchBtn.querySelector("img").src = searchDark;
-        })
+        });
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.classList.remove("align-items-start");
           eachLi.classList.add("align-items-center");
         });
         const activeEl = document.activeElement;
-        if (
-          topHeader.contains(activeEl) &&
-          activeEl instanceof HTMLElement
-        ) {
+        if (topHeader.contains(activeEl) && activeEl instanceof HTMLElement) {
           activeEl.blur();
         }
-      }
-      else {
-        const anyOpenDropdown = [...document.querySelectorAll(".dropdown")].some(
+      } else {
+        const anyOpenDropdown = [
+          ...document.querySelectorAll(".dropdown"),
+        ].some(
           (d) =>
             d.classList.contains("show") &&
             !d.classList.contains("top-header-dropdown")
@@ -60,48 +58,47 @@ document.addEventListener("DOMContentLoaded", function () {
           navbar.classList.remove("navbar-scrolled");
           navbar.querySelectorAll(".search-button").forEach((eachSearchBtn) => {
             eachSearchBtn.querySelector("img").src = searchWhite;
-          })
+          });
         }
         document.querySelectorAll(".dropdown-menu").forEach((eachDropdown) => {
           eachDropdown?.classList.remove("show");
-        })
+        });
         document.activeElement.blur();
-        console.log("document.activeElement.blur();")
+        console.log("document.activeElement.blur();");
       }
     }
   }
 
   window.addEventListener("scroll", () => {
     if (window.scrollY > 80) {
-      headerToggle("scrolled")
+      headerToggle("scrolled");
     } else {
       if (anyMenuState === "closed") {
-        headerToggle("default")
+        headerToggle("default");
       }
     }
   });
 
   document.querySelectorAll(".dropdown").forEach((dropdown) => {
-    if (dropdown.classList.contains('top-header-dropdown')) {
-      console.log('It contains the class!');
-    }
-    else {
+    if (dropdown.classList.contains("top-header-dropdown")) {
+      console.log("It contains the class!");
+    } else {
       dropdown.addEventListener("show.bs.dropdown", () => {
-        setMenuState("opened")
-        console.log("show.bs.dropdown")
-        headerToggle("scrolled")
+        setMenuState("opened");
+        console.log("show.bs.dropdown");
+        headerToggle("scrolled");
       });
 
       dropdown.addEventListener("hide.bs.dropdown", () => {
-        console.log("hide.bs.dropdown")
+        console.log("hide.bs.dropdown");
         if (window.scrollY > 80) {
-          headerToggle("scrolled")
+          headerToggle("scrolled");
         } else {
           if (anyMenuState === "closed") {
-            headerToggle("default")
+            headerToggle("default");
           }
         }
-        setMenuState("closed")
+        setMenuState("closed");
       });
     }
   });
@@ -109,30 +106,33 @@ document.addEventListener("DOMContentLoaded", function () {
   if (searchIcon?.length > 0) {
     searchIcon?.forEach((eachIcon) => {
       eachIcon.addEventListener("click", function (e) {
-        console.log("clicked")
-        e.preventDefault(); // prevents form or link behavior
+        console.log("clicked");
+        e.preventDefault();
 
         document.querySelectorAll(".dropdown-menu.show").forEach((el) => {
           el.classList.remove("show");
         });
-        const dropdown = getClosestSiblingWithClass(eachIcon, 'search-dropdown');
+        const dropdown = getClosestSiblingWithClass(
+          eachIcon,
+          "search-dropdown"
+        );
         if (dropdown) {
           const isVisible = dropdown.style.display === "block";
           if (isVisible) {
             enableScroll();
-            setMenuState("closed")
+            setMenuState("closed");
             if (window.scrollY > 80) {
-              headerToggle("scrolled")
+              headerToggle("scrolled");
             } else {
               if (anyMenuState === "closed") {
-                headerToggle("default")
+                headerToggle("default");
               }
             }
             dropdown.style.display = "none";
           } else {
             disableScroll();
-            setMenuState("opened")
-            headerToggle("scrolled")
+            setMenuState("opened");
+            headerToggle("scrolled");
             dropdown.style.display = "block";
           }
         }
@@ -140,13 +140,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
   document.addEventListener("click", function (e) {
-    // Close search dropdown if clicked outside
     if (
       !e.target.closest(".search-dropdown") &&
       !e.target.closest(".search-button")
     ) {
       document.querySelectorAll(".search-dropdown").forEach((el) => {
-        setMenuState("closed")
+        setMenuState("closed");
         // if (window.scrollY > 80) {
         //   headerToggle("scrolled")
         // } else {
@@ -224,8 +223,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Optional: Add inline toggle
       if (drawer.classList.contains("open")) {
-        disableScroll()
-        document.body.style.overflow = 'hidden';
+        disableScroll();
+        document.body.style.overflow = "hidden";
         openHamburgerIcon.classList.remove("d-block");
         openHamburgerIcon.classList.add("d-none");
 
@@ -233,14 +232,13 @@ document.addEventListener("DOMContentLoaded", function () {
         closeHamburgerIcon.classList.add("d-block");
         drawer.style.transform = "translateX(0)";
 
-
         if (scrollable) {
           scrollable.setAttribute("tabindex", "-1"); // make it focusable
           scrollable.focus();
         }
       } else {
-        enableScroll()
-        document.body.style.overflow = '';
+        enableScroll();
+        document.body.style.overflow = "";
         closeHamburgerIcon.classList.remove("d-block");
         closeHamburgerIcon.classList.add("d-none");
 
@@ -256,7 +254,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   if (closeDrawerBtn && drawer) {
     closeDrawerBtn.addEventListener("click", function () {
-      enableScroll()
+      enableScroll();
       // Toggle drawer visibility using class or transform
       drawer.classList.toggle("close");
 
@@ -270,12 +268,12 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   //handle hamburger on resize
-  window.addEventListener('resize', () => {
+  window.addEventListener("resize", () => {
     const width = window.innerWidth;
-    console.log('Screen width is now:', width);
+    console.log("Screen width is now:", width);
 
     if (width >= 768) {
-      enableScroll()
+      enableScroll();
       closeHamburgerIcon.classList.remove("d-block");
       closeHamburgerIcon.classList.add("d-none");
 
@@ -286,63 +284,62 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   //mobile menu
-  document.querySelectorAll('button.first-mobile-menu').forEach(button => {
-    button.addEventListener('click', (event) => {
-      const isActive = event.currentTarget.classList.contains('active');
-      const icon = event.currentTarget.querySelector('i');
-      const submenus = event.currentTarget.nextElementSibling
+  document.querySelectorAll("button.first-mobile-menu").forEach((button) => {
+    button.addEventListener("click", (event) => {
+      const isActive = event.currentTarget.classList.contains("active");
+      const icon = event.currentTarget.querySelector("i");
+      const submenus = event.currentTarget.nextElementSibling;
       if (isActive) {
-        event.currentTarget.classList.remove('active');
+        event.currentTarget.classList.remove("active");
         if (icon) {
-          icon.classList.remove('fa-minus');
-          icon.classList.add('fa-plus');
+          icon.classList.remove("fa-minus");
+          icon.classList.add("fa-plus");
         }
         if (submenus) {
-          submenus?.classList.remove('d-flex');
-          submenus?.classList.add('d-none');
+          submenus?.classList.remove("d-flex");
+          submenus?.classList.add("d-none");
         }
       } else {
-        event.currentTarget.classList.add('active');
+        event.currentTarget.classList.add("active");
         if (icon) {
-          icon.classList.remove('fa-plus');
-          icon.classList.add('fa-minus');
+          icon.classList.remove("fa-plus");
+          icon.classList.add("fa-minus");
         }
         if (submenus) {
-          submenus?.classList.add('d-flex');
-          submenus?.classList.remove('d-none');
+          submenus?.classList.add("d-flex");
+          submenus?.classList.remove("d-none");
         }
       }
     });
   });
 
   //mobile hamburger button icon handled
-  document.querySelectorAll('button.mobile-menu').forEach(button => {
-    button.addEventListener('click', (event) => {
-      const isActive = event.currentTarget.classList.contains('active');
-      const icon = event.currentTarget.querySelector('i');
-      const submenus = event.currentTarget.nextElementSibling
+  document.querySelectorAll("button.mobile-menu").forEach((button) => {
+    button.addEventListener("click", (event) => {
+      const isActive = event.currentTarget.classList.contains("active");
+      const icon = event.currentTarget.querySelector("i");
+      const submenus = event.currentTarget.nextElementSibling;
       if (isActive) {
-        event.currentTarget.classList.remove('active');
+        event.currentTarget.classList.remove("active");
         if (icon) {
-          icon.classList.remove('fa-minus');
-          icon.classList.add('fa-plus');
+          icon.classList.remove("fa-minus");
+          icon.classList.add("fa-plus");
         }
         if (submenus) {
-          submenus?.classList.remove('d-flex');
-          submenus?.classList.add('d-none');
+          submenus?.classList.remove("d-flex");
+          submenus?.classList.add("d-none");
         }
       } else {
-        event.currentTarget.classList.add('active');
+        event.currentTarget.classList.add("active");
         if (icon) {
-          icon.classList.remove('fa-plus');
-          icon.classList.add('fa-minus');
+          icon.classList.remove("fa-plus");
+          icon.classList.add("fa-minus");
         }
         if (submenus) {
-          submenus?.classList.add('d-flex');
-          submenus?.classList.remove('d-none');
+          submenus?.classList.add("d-flex");
+          submenus?.classList.remove("d-none");
         }
       }
     });
   });
-
 });

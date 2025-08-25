@@ -15,11 +15,17 @@
   .industries-card {
     display: flex;
     .card {
-      margin: 10px;
       overflow: hidden;
       width: 100%;
+      // padding: 10px;
+
       .image-wrapper {
         position: relative;
+        img {
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+        }
       }
       .solution1,
       .solution2,
@@ -51,18 +57,19 @@
           padding: 0 6px;
           box-sizing: border-box;
           position: absolute;
-          bottom: 5px;
+          bottom: 10px;
           border-radius: 10px;
           transition: 0.3s;
-          margin: 5px 10px;
           z-index: 1;
           background: rgba(255, 255, 255, 0.3);
           backdrop-filter: blur(3px);
           -webkit-backdrop-filter: blur(6px);
           color: white;
 
-          contain: layout;
+          // contain: layout;
           will-change: backdrop-filter;
+          width: 90%;
+          left: 5%;
 
           &::before {
             content: "";
@@ -82,10 +89,25 @@
               linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
           }
-
           .d-flex {
-            transform: translateY(50%);
-            margin-top: 9px;
+            h5 {
+              position: absolute;
+              top: 50%;
+              transform: translateY(-50%);
+              color: white;
+            }
+            .arrow-wrapper {
+              .industriesarrow1 {
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                color: white;
+              }
+              .industriesarrow2 {
+                opacity: 0;
+                visibility: hidden;
+              }
+            }
           }
           p,
           .read-more-button {
@@ -94,36 +116,10 @@
             transition: opacity 0.3s ease, visibility 0.3s ease;
             line-height: 25px;
           }
-          .arrow-wrapper {
-            position: relative;
-            width: 24px;
-            height: 24px;
-
-            .industriesarrow1,
-            .industriesarrow2 {
-              position: absolute;
-              top: 0;
-              left: 0;
-              transition: opacity 0.3s ease;
-            }
-
-            .industriesarrow1 {
-              opacity: 1;
-              visibility: visible;
-              @media (max-width: 768px) {
-                margin-top: -10px;
-              }
-            }
-
-            .industriesarrow2 {
-              opacity: 0;
-              visibility: hidden;
-            }
-          }
 
           .read-more-button {
             display: block;
-            width: 100%;
+            width: 95%;
             padding: 8px 0;
             border: 1px solid #c9d6ff;
             border-radius: 6px;
@@ -132,6 +128,8 @@
             text-align: center;
             text-decoration: none;
             font-weight: 500;
+            position: absolute;
+            bottom: 8%;
 
             &:hover {
               text-decoration: none;
@@ -139,17 +137,15 @@
             }
           }
 
-          h5 {
-            margin-bottom: 0px;
-            color: white;
-          }
           p {
-            margin-bottom: 0 !important;
+            position: absolute;
+            top: 15%;
+            // margin-bottom: 0 !important;
           }
           @media (max-width: 576px) {
             height: 50px;
             h5 {
-              margin-top: -20px;
+              width: 90%;
               font-size: 1.125rem !important;
             }
           }
@@ -183,24 +179,31 @@
           }
           .intro p {
             line-height: 1.5em;
-            height: 110px;
+            // height: 110px;
             display: -webkit-box;
             -webkit-box-orient: vertical;
-            -webkit-line-clamp: 5; // or 120 / line-height
+            -webkit-line-clamp: 5;
             overflow: hidden;
-          }
-          .intro .arrow-wrapper .industriesarrow1 {
-            opacity: 0;
-            visibility: hidden;
-          }
-
-          .intro .arrow-wrapper .industriesarrow2 {
-            opacity: 1;
-            visibility: visible;
           }
 
           .intro .d-flex {
-            margin-top: 4px;
+            h5 {
+              // margin-top: 4px;
+              top: 10%;
+            }
+            .arrow-wrapper {
+              .industriesarrow1 {
+                opacity: 0;
+                visibility: hidden;
+              }
+              .industriesarrow2 {
+                opacity: 1;
+                visibility: visible;
+                position: absolute;
+                top: 3%;
+                right: 5%;
+              }
+            }
           }
           .intro h5 {
             background: linear-gradient(to right, #1b0695, #7b65ff);

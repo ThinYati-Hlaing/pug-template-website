@@ -103,6 +103,14 @@ header {
       }
     }
     .submenu-panels4 {
+      .logo {
+        width: 180px;
+        height: 120px;
+        max-height: 120px;
+      }
+      h6 {
+        font-size: 20px !important;
+      }
       .read-more {
         a {
           text-decoration: none;
