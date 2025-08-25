@@ -110,7 +110,6 @@
     }
 
     p {
-      font-size: 1rem;
       line-height: 1.7;
     }
 
@@ -178,7 +177,7 @@
   min-height: 300px;
   padding: 2rem 2.5rem;
   color: #000;
-  border-top-left-radius: 10% 10%;
+  border-top-left-radius: 7% 12%;
   border-top-right-radius: 31% 17%;
   border-bottom-right-radius: 14% 14%;
   border-bottom-left-radius: 8% 19%;
@@ -212,7 +211,6 @@
   padding: 1rem;
   position: relative;
   z-index: 1;
-  font-size: 1rem;
   line-height: 1.6;
 }
 
@@ -294,7 +292,6 @@
       }
 
       p {
-        font-size: 16px;
         line-height: 1.6;
         color: #555;
       }
@@ -313,15 +310,14 @@
       color: #333;
       display: inline-block;
     }
-    p {
-      font-size: 16px;
+    p { 
       line-height: 1.7;
-      color: #666;
+      color: #666; 
     }
   }
   .swiper {
-  width: 100%;
-  position: relative;
+  width: 100%;    
+  position: relative; 
   .swiper-slide {
     display: flex;
     justify-content: center;
