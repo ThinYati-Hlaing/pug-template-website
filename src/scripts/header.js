@@ -165,10 +165,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       container
         .querySelectorAll(".submenu-panel, .submenu-panel2, .submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel = container.querySelector(`#${targetId}`);
-      if (panel) panel.style.display = "block";
+      if (panel) panel.classList.add("active");
     });
   });
 
@@ -180,10 +180,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       container
         .querySelectorAll(".submenu-panel2, .submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel2 = container.querySelector(`#${targetId}`);
-      if (panel2) panel2.style.display = "block";
+      if (panel2) panel2.classList.add("active");;
     });
   });
 
@@ -195,17 +195,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
       container
         .querySelectorAll(".submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel3 = container.querySelector(`#${targetId}`);
-      if (panel3) panel3.style.display = "block";
+      if (panel3) panel3.classList.add("active");;
     });
   });
 
   // Default: Show only first of Level 1 (submenu-panel)
   document.querySelectorAll(".submenu-panels").forEach((container) => {
     const first = container.querySelector(".submenu-panel");
-    if (first) first.style.display = "block";
+    if (first) first.classList.add("active");;
   });
 
   const hamburger = document.querySelector("#HamburgerMenu");
