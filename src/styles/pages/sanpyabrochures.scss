@@ -38,7 +38,7 @@
         align-items: flex-start;
         max-width: 800px;
 
-        p { 
+        p {
           font-size: 1rem;
           line-height: 1.7;
           color: #555;
@@ -60,7 +60,7 @@
               justify-content: space-between;
               cursor: pointer;
               user-select: none;
-              padding: 20px 0; 
+              padding: 20px 0;
               border-bottom: 1px solid #ddd;
             }
 
@@ -100,7 +100,7 @@
                 display: none; // hidden by default
               }
             }
-           .brochure-icon {
+            .brochure-icon {
               display: flex;
               align-items: center;
               justify-content: center;
@@ -118,7 +118,6 @@
               }
             }
 
-
             // When item is active, swap icons
             &.active {
               .icon-plus {
@@ -126,19 +125,18 @@
               }
               .icon-minus {
                 display: inline;
-              }   
+              }
 
               .icon-pump {
                 display: none;
               }
               .icon-activepump {
                 display: inline;
-              }   
-             
+              }
 
               // Active category text style
               .brochure-icon span {
-                background: linear-gradient(to right, #7B65FF, #1B0695);
+                background: linear-gradient(to right, #7b65ff, #1b0695);
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
               }
@@ -147,7 +145,7 @@
 
           // Accordion panel
           .brochure-panel {
-            display: none; 
+            display: none;
             margin-top: 10px;
 
             &.active {
@@ -159,60 +157,60 @@
             }
 
             // Each brochure card
-            .brochure-thumb {
-              background: #f2f1fc;
-              border-radius: 6px;
-              transition: box-shadow 0.3s ease;
-              display: flex;
-              flex-direction: row;
-              align-items: center;  
-              text-align: left;
+            // .brochure-thumb {
+            //   background: #f2f1fc;
+            //   border-radius: 6px;
+            //   transition: box-shadow 0.3s ease;
+            //   display: flex;
+            //   flex-direction: row;
+            //   align-items: center;
+            //   text-align: left;
 
-              &:hover {
-                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-              }
+            //   &:hover {
+            //     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            //   }
 
-              img {
-                max-width: 100%;
-                height: auto;
-                border-radius: 4px;
-              }
+            //   img {
+            //     max-width: 100%;
+            //     height: auto;
+            //     border-radius: 4px;
+            //   }
 
-              .thumb-content {
-                display: flex;
-                flex-direction: column;
-                align-items: flex-start;
-                justify-content: space-between;
-                width: 100%;
-                padding: 0 8px;
+            //   .thumb-content {
+            //     display: flex;
+            //     flex-direction: column;
+            //     align-items: flex-start;
+            //     justify-content: space-between;
+            //     width: 100%;
+            //     padding: 0 8px;
 
-                .title { 
-                  display: block;
-                  font-size: 0.95rem;
-                  font-weight: 600;
-                  margin-bottom: 60px;
-                  background: linear-gradient(to right, #7B65FF, #1B0695);
-                  -webkit-background-clip: text;
-                  -webkit-text-fill-color: transparent;
-                  background-clip: text;
-                }
+            //     .title {
+            //       display: block;
+            //       font-size: 0.95rem;
+            //       font-weight: 600;
+            //       margin-bottom: 60px;
+            //       background: linear-gradient(to right, #7B65FF, #1B0695);
+            //       -webkit-background-clip: text;
+            //       -webkit-text-fill-color: transparent;
+            //       background-clip: text;
+            //     }
 
-                .brochure-actions {
-                  display: flex;
-                  justify-content: flex-start;
-                  gap: 15px;
-                  margin-top: auto;
-                  cursor: pointer;
+            //     .brochure-actions {
+            //       display: flex;
+            //       justify-content: flex-start;
+            //       gap: 15px;
+            //       margin-top: auto;
+            //       cursor: pointer;
 
-                  .preview-icon,
-                  .download-icon {
-                    cursor: pointer;
-                    width: 20px;
-                    height: 20px;
-                  }
-                }
-              }
-            }
+            //       .preview-icon,
+            //       .download-icon {
+            //         cursor: pointer;
+            //         width: 20px;
+            //         height: 20px;
+            //       }
+            //     }
+            //   }
+            // }
           }
         }
       }
@@ -230,7 +228,7 @@
     margin: 0px !important;
     gap: 0px !important;
   }
-  
+
   .brochure-content {
     width: 100%;
   }

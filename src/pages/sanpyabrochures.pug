@@ -26,16 +26,27 @@ block content
                   .brochure-panel
                     .brochure-panel-content.row.g-3
                       each val in [1,2,3,4,5,6]
-                        .col-lg-4.col-md-6.col-sm-6  
-                          .brochure-thumb        
-                            img(src='../assets/img/image/brochures/sanpyapump.svg', alt='Expand')
-                            .thumb-content 
-                              span.title SanPya Brochures
-                              .brochure-actions 
-                                a(href='#', target='_blank')
-                                  +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'preview-icon'})            
-                                a(href='#', download)  
-                                  +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
+                        .col-lg-4.col-md-6.col-sm-6.gap-3
+                          .card.pdf-download 
+                            .card-body.d-flex.align-items-stretch.p-0
+                              .me-3
+                                +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
+                              .flex-col.justify-content-between.p-2 
+                                h5 SanPya Brochures
+                                .d-flex.gap-2.mt-2
+                                  a(href='#')
+                                    +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})
+                                  a(href='../assets/img/image/test.pdf', target='_blank', title='View PDF')
+                                    +Img({path:'image/brochures', name:'download.svg', alt:'Preview PDF', className:'downloadpdf-icon'}) 
+                          //- .brochure-thumb        
+                          //-   img(src='../assets/img/image/brochures/sanpyapump.svg', alt='Expand')
+                          //-   .thumb-content 
+                          //-     span.title SanPya Brochures
+                          //-     .brochure-actions 
+                          //-       a(href='#', target='_blank')
+                          //-         +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'preview-icon'})            
+                          //-       a(href='#', download)  
+                          //-         +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
 
 block additional-scripts 
   script(type='module' src='@scripts/brochure.js')

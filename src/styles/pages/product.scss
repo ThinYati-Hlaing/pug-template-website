@@ -24,21 +24,6 @@
       font-size: 20px;
       text-align: justify;
     }
-    .pdf-download {
-      width: 300px;
-      background-color: #e8e6f4;
-      border: none;
-      .pdf-icon {
-        border-radius: 4px 0 0 4px;
-      }
-      h5 {
-        background: linear-gradient(to right, #1b0695, #7b65ff);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        color: transparent;
-      }
-    }
   }
 }
 .contact-group {
@@ -90,6 +75,23 @@
     -webkit-text-fill-color: transparent;
 
     // For better cross-browser support
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.pdf-download {
+  background-color: #e8e6f4;
+  border: none;
+  .pdf-icon {
+    border-radius: 4px 0 0 4px;
+    min-width: 100px !important;
+    height: 100% !important;
+  }
+  h5 {
+    background: linear-gradient(to right, #1b0695, #7b65ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
   }

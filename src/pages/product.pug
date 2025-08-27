@@ -49,11 +49,11 @@ block content
                     +Img({path:'icons/social',name:'telegram.svg',alt:'telegram',className:'social-icon'})
                 .col-md-5
                   .card.pdf-download
-                    .card-body.d-flex.align-items-center.p-0
+                    .card-body.d-flex.align-items-stretch.p-0
                       .me-3
                         +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
-                      .flex-grow-1 
-                        h5.mb-5 SanPya Brochures
+                      .flex-col.justify-content-between.p-2 
+                        h5 SanPya Brochures
                         .d-flex.gap-2.mt-2
                           a(href='#')
                             +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})

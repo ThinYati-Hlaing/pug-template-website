@@ -208,20 +208,20 @@
       background-clip: text;
       color: transparent;
     }
-    .swiper {
-      width: 100% !important;
-      @media (max-width: 576px) {
-        .swiper-button-next,
-        .swiper-button-prev {
-          top: 25% !important;
-        }
-        .swiper-button-next {
-          right: -6%;
-        }
-        .swiper-button-prev {
-          left: 0;
-        }
-      }
-    }
+    // .swiper {
+    //   width: 100% !important;
+    //   @media (max-width: 576px) {
+    //     .swiper-button-next,
+    //     .swiper-button-prev {
+    //       top: 25% !important;
+    //     }
+    //     .swiper-button-next {
+    //       right: -6%;
+    //     }
+    //     .swiper-button-prev {
+    //       left: 0;
+    //     }
+    //   }
+    // }
   }
 }
