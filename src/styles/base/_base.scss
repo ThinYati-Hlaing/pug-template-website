@@ -1,8 +1,8 @@
-@use "../abstracts/variables" as *;
+@use '../abstracts/variables' as *;
 
 @font-face {
-  font-family: "Source Sans Pro";
-  src: url("../../assets/fonts/SourceSansPro-Regular.ttf") format("truetype");
+  font-family: 'Source Sans Pro';
+  src: url('../../assets/fonts/SourceSansPro-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   // font-display: swap;
@@ -12,7 +12,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Source Sans Pro", sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
 }
 html {
   font-size: 12.8px;
@@ -133,13 +133,13 @@ main {
       // text-align: justify;
 
       &::before {
-        content: "";
+        content: '';
         position: absolute;
         left: 0;
         top: 1em;
         width: 10px;
         height: 10px;
-        background-image: url("../../assets/img/icons/list.svg");
+        background-image: url('../../assets/img/icons/list.svg');
         background-size: contain;
         background-repeat: no-repeat;
       }
@@ -159,13 +159,13 @@ main {
         text-align: justify;
 
         &::before {
-          content: "";
+          content: '';
           position: absolute;
           left: 0;
           top: 0.9em;
           width: 15px;
           height: 15px;
-          background-image: url("../../assets/img/icons/business-sectors-list-icon.svg");
+          background-image: url('../../assets/img/icons/business-sectors-list-icon.svg');
           background-size: contain;
           background-repeat: no-repeat;
         }
@@ -186,11 +186,9 @@ button {
 .color-txt-dark {
   color: $txt-dark;
 }
+.color-white:focus,
 .color-white {
   color: white;
-}
-.color-white:focus {
-  color: white !important;
 }
 
 .underline {

@@ -38,6 +38,9 @@ document.addEventListener("DOMContentLoaded", function () {
           eachLi.classList.remove("align-items-start");
           eachLi.classList.add("align-items-center");
         });
+        document.querySelectorAll(".nav-link.show").forEach((eachNavLink) => {
+          eachNavLink?.classList.remove("show");
+        });
         const activeEl = document.activeElement;
         if (topHeader.contains(activeEl) && activeEl instanceof HTMLElement) {
           activeEl.blur();
