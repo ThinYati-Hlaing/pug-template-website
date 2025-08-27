@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   const searchIcon = document.querySelectorAll(".search-icon");
 
-  function headerToggle(value = "default") {
+  async function headerToggle(value = "default") {
     const topHeader = document.querySelector(".top-header-bar");
     const logoContainer = document.querySelector(".logo-container");
     const navbar = document.querySelector(".navbar");
@@ -40,6 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
         document.querySelectorAll(".nav-link.show").forEach((eachNavLink) => {
           eachNavLink?.classList.remove("show");
+          eachNavLink?.nextElementSibling?.classList?.remove("show")
         });
         const activeEl = document.activeElement;
         if (topHeader.contains(activeEl) && activeEl instanceof HTMLElement) {
