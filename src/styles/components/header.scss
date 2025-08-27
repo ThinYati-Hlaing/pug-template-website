@@ -68,27 +68,46 @@ header {
         }
       }
       .dropdown-menu {
+        margin-top: 0px;
         padding: 0px;
         background: rgba(255, 255, 255, 0.8) !important;
-        backdrop-filter: blur(20px) !important;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
       }
     }
     a {
       background-color: transparent !important;
     }
     .menu-titles {
-      background-color: blue;
+      background-color: #1b0695;
       min-height: 300px;
       .submenu-title {
         padding: 0.5rem 1rem;
         cursor: pointer;
-
         a {
           color: #fff !important;
           text-decoration: none !important;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
         }
-        .submenu-title2:hover {
-          color: blue;
+        a:hover {
+          background-image: linear-gradient(
+            to right,
+            #e0f9ff 20%,
+            #c9d6ff 60%
+          ) !important;
+          color: transparent !important;
+          background-clip: text !important;
+        }
+        a::after {
+          content: '';
+          opacity: 0;
+          transition: opacity 0.3s ease;
+        }
+        a:hover::after {
+          content: '→';
+          opacity: 1;
         }
       }
     }
@@ -100,14 +119,25 @@ header {
       .submenu-panel2,
       .submenu-panel3 {
         display: none;
+        a:hover {
+          background-image: linear-gradient(
+            to right,
+            #8855e1 1%,
+            #1b0695 30%
+          ) !important;
+          color: transparent !important;
+          background-clip: text !important;
+        }
       }
       .submenu-panel.active:not(:empty),
-      .submenu-panel2.active:not(:empty),
-      .submenu-panel3.active:not(:empty) {
+      .submenu-panel2.active:not(:empty) {
         border-right: 1px solid white;
         display: block;
         height: 100%;
       }
+    }
+    .submenu-panels3 {
+      border-right: 1px solid white;
     }
     // .submenu-panels.active,
     // .submenu-panels2.active,
@@ -120,6 +150,7 @@ header {
         width: 180px;
         height: 120px;
         max-height: 120px;
+        margin-top: 20px;
       }
       h6 {
         font-size: 20px !important;
@@ -139,11 +170,10 @@ header {
   }
   .navbar-scrolled {
     @media (min-width: 992px) {
-      background: rgba(255, 255, 255, 0.8);
+      // background: rgba(255, 255, 255, 0.8);
+      background: white;
       position: fixed;
       top: 0 !important;
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
       // padding-top: 15px !important;
       .second_menu {
