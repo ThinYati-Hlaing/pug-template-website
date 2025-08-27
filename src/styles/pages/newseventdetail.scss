@@ -6,17 +6,17 @@
     height: 500px;
     display: flex;
     margin: 0;
-    
+
     img.heroimage {
       width: 100%;
-      height: auto; 
+      height: auto;
       object-fit: cover;
     }
   }
 
   .newseventdetail-section {
     margin: 0 auto;
- 
+
     .detail-article {
       display: flex;
       flex-direction: column;
@@ -25,56 +25,53 @@
         .detail-text a img {
           margin-left: 5px;
         }
-       .detail-text span {
-            font-weight: bold;
-          }
+        .detail-text span {
+          font-weight: bold;
+        }
 
-          h4 {
-            font-weight: 600;
-            font-size: 28px;
-          }
+        h4 {
+          font-weight: 600;
+          font-size: 28px;
+        }
 
-       
         .slider-rounded {
-        border-radius: 8px;
-        overflow: hidden;
-        width: 100%;
-        height: 400px; // Fixed slider height
-  }
+          border-radius: 8px;
+          overflow: hidden;
+          width: 100%;
+          height: 400px; // Fixed slider height
+        }
 
-  .swiper {
-    width: 100%;
-    height: 100%;
-  }
+        .swiper {
+          width: 100%;
+          height: 100%;
+        }
 
-  .swiper-slide {
-    width: 100%;
-    height: 100%; // Fill container height
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff;
-  }
+        .swiper-slide {
+          width: 100%;
+          height: 100%; // Fill container height
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #fff;
+        }
 
-  .swiper-slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover; // Keep same aspect & fill area
-    border-radius: 0; // Let wrapper handle rounding
-  }
-}
-
-
+        .swiper-slide img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover; // Keep same aspect & fill area
+          border-radius: 0; // Let wrapper handle rounding
+        }
+      }
     }
 
     .other-news {
       margin-top: 30px;
-      padding: 30px;
-      background-color: #F5F5F5; 
-        .card{ 
-          background: none !important;
-          border: none !important;
-        }
+      // padding: 30px;
+      background-color: #f5f5f5;
+      .card {
+        background: none !important;
+        border: none !important;
+      }
       h3 {
         font-weight: 700;
         text-align: center;
@@ -95,69 +92,66 @@
 
           .news-card-text {
             padding: 10px;
-            background-color: #F5F5F5;
-              .news-card-box{ 
-      display: flex;
-      gap: 10px;
-         &:hover { 
+            background-color: #f5f5f5;
+            .news-card-box {
+              display: flex;
+              gap: 10px;
+              &:hover {
+                .hover-overlay {
+                  opacity: 1;
+                  visibility: visible;
+                  bottom: 20px;
+                }
 
-    .hover-overlay {
-      opacity: 1;  
-      visibility: visible;
-      bottom: 20px;
-    }
-
-    span { 
-      background: linear-gradient(90deg, #1B0695, #7B65FF);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      color: transparent;
-    }
-  }
-
-    }
+                span {
+                  background: linear-gradient(90deg, #1b0695, #7b65ff);
+                  -webkit-background-clip: text;
+                  -webkit-text-fill-color: transparent;
+                  background-clip: text;
+                  color: transparent;
+                }
+              }
+            }
           }
-.read-more {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  text-decoration: none;
-  color: #000;
-  .arrow {
-    width: 24px;
-    height: 24px;
-    display: inline-block;
-    transition: opacity 0.2s;
-    vertical-align: middle;
-  }
+          .read-more {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #000;
+            .arrow {
+              width: 24px;
+              height: 24px;
+              display: inline-block;
+              transition: opacity 0.2s;
+              vertical-align: middle;
+            }
 
-  // Pseudo-element for active arrow
-  &::after {
-    content: "";
-    display: none;
-    width: 24px;
-    height: 24px;
-    background: url('../../assets/img/icons/activearrow.svg') no-repeat center/contain;
-    position: absolute;
-    right: 0; 
-    top: 50%;
-    transform: translateY(-50%);
-    pointer-events: none;
-  }
+            // Pseudo-element for active arrow
+            &::after {
+              content: "";
+              display: none;
+              width: 24px;
+              height: 24px;
+              background: url("../../assets/img/icons/activearrow.svg")
+                no-repeat center/contain;
+              position: absolute;
+              right: 0;
+              top: 50%;
+              transform: translateY(-50%);
+              pointer-events: none;
+            }
 
-  &:hover {
-    .arrow {
-      opacity: 0;
-    }
-    &::after {
-      display: inline-block;
-    }
-  }
-       }
-
-          
+            &:hover {
+              .arrow {
+                opacity: 0;
+              }
+              &::after {
+                display: inline-block;
+              }
+            }
+          }
 
           .news-image {
             width: 100%;
