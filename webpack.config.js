@@ -25,11 +25,11 @@ module.exports = {
       entry: pages,
       js: {
         // JS output filename with hash for unique id
-        filename: 'js/[name].[contenthash:8].js'
+        filename: 'js/[name].js'
       },
       css: {
         // CSS output filename with hash for unique id
-        filename: 'css/[name].[contenthash:8].css'
+        filename: 'css/[name].css'
       },
       pretty: 'auto' // Format HTML in development mode only
     })
@@ -44,7 +44,7 @@ module.exports = {
         test: /\.(png|jpg|jpeg|ico|svg)/,
         type: 'asset/resource',
         generator: {
-          filename: 'template-assets/img/[name].[hash:8][ext]'
+          filename: 'template-assets/img/[name].[ext]'
         }
       },
       {

@@ -42,6 +42,13 @@ document.addEventListener("DOMContentLoaded", function () {
           eachNavLink?.classList.remove("show");
           eachNavLink?.nextElementSibling?.classList?.remove("show")
         });
+        document.querySelectorAll(
+          `.submenu-title > a.active, .submenu-title2 > a.active, 
+          .submenu-title3 > a.active, .submenu-panel.active,
+          .submenu-panel2.active, .submenu-panel3.active`
+        ).forEach((el) => {
+          el.classList.remove("active");
+        });
         const activeEl = document.activeElement;
         if (topHeader.contains(activeEl) && activeEl instanceof HTMLElement) {
           activeEl.blur();
@@ -166,6 +173,10 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel, .submenu-panel2, .submenu-panel3")
@@ -181,6 +192,10 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title2 > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel2, .submenu-panel3")
@@ -196,6 +211,10 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title3 > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel3")
