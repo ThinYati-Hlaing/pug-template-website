@@ -247,7 +247,7 @@ mixin Header()
               else
                 li.d-flex.align-items-start.nav-item
                   .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
-                    a.nav-link.color-white.gradient-hover(href=item.link) #{item.title}
+                    a.nav-link.color-white.gradient-hover.no-dropdown(href=item.link) #{item.title}
             li.nav-item.dropdown.position-static.align-self-center
               button.search-icon.search-button
                 +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})

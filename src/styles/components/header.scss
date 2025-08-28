@@ -5,7 +5,7 @@
   font-style: normal;
   font-display: swap;
 }
-.nav-link::after {
+.nav-link:not(.no-dropdown)::after {
   position: relative;
   content: '';
   display: inline-block;
@@ -129,9 +129,19 @@ header {
           opacity: 0;
           transition: opacity 0.3s ease;
         }
+        a:first-of-type::after {
+          content: '→';
+          opacity: 1;
+          transition: opacity 0.3s ease;
+        }
         a:hover::after {
           content: '→';
           opacity: 1;
+        }
+        a:hover::after a:first-of-type::after {
+          content: '';
+          opacity: 0;
+          transition: opacity 0.3s ease;
         }
       }
     }
@@ -296,6 +306,7 @@ header {
     max-height: 40px;
     @media (min-width: 768px) {
       height: 3.7rem;
+      max-height: 50px;
     }
   }
   .scrolllogo {
