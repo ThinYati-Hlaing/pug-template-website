@@ -33,6 +33,9 @@
 .nav-link:hover {
   color: unset;
 }
+.dropdown-item{
+  text-wrap: auto;
+}
 header {
   transition: top 0.3s ease-in-out, opacity 0.3s ease-in-out;
 
@@ -159,8 +162,8 @@ header {
         opacity: 0;
         transition: opacity 0.3s ease;
       }
-      a.active::after,
-      a:hover::after {
+      a.active:not(.noSubMenu)::after,
+      a:hover:not(.noSubMenu)::after {
         content: '→';
         opacity: 1;
         transition: opacity 0.3s ease;
@@ -216,6 +219,7 @@ header {
       .read-more {
         a {
           text-decoration: none;
+          font-weight: 900;
           background: linear-gradient(to right, #1b0695, #7b65ff);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;

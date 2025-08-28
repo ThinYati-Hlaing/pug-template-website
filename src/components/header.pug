@@ -241,8 +241,8 @@ mixin Header()
                               h6.fw-bold.mt-3 Business Sectors
                               span Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
                               
-                              .read-more 
-                                a(href=`${item.link}`)
+                              .read-more.my-3
+                                a.gradient-text(href=`${item.link}`)
                                   span|Read More
                                   +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
               else
