@@ -1,10 +1,10 @@
 // /* Base bullet style: DASH (inactive) */
 .swiper-pagination-bullet {
-  width: 28px !important;
-  height: 4px !important;
+  width: 24px !important;
+  height: 6px !important;
   background-color: #ddd !important;
   border-radius: 4px !important;
-  margin: 0 4px;
+  // margin: 0 4px;
   transition: all 0.3s ease;
   opacity: 1 !important;
 }
@@ -13,8 +13,8 @@
 .swiper-pagination-bullet-active,
 .swiper-pagination-bullet-active-main {
   background-color: #1b0695 !important;
-  width: 28px !important;
-  height: 5px !important;
+  width: 24px !important;
+  height: 6px !important;
   border-radius: 4px !important;
   transform: scale(1.3);
 }

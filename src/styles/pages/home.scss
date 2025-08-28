@@ -26,6 +26,13 @@
         }
       }
     }
+    @media (min-width: 992px) {
+      .swiper-pagination-bullets-dynamic {
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        bottom: 15% !important;
+      }
+    }
   }
   .info-section {
     display: flex;
