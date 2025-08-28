@@ -8,13 +8,13 @@ mixin Footer
     .container  
       .row 
         .first-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6.pages
-          strong.footer-title Pages   
+          .text.footer-title Pages   
           .content
             each item in pages_data
               div.link-container
                 a(href=item.link)= item.title
         .second-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6
-          strong.footer-title Business Sectors   
+          .text.footer-title Business Sectors   
           .content
             each item in business_sectors_data
               div.link-container
@@ -29,7 +29,7 @@ mixin Footer
                 i.fa-brands.fa-linkedin.linkedin 
         .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages          
           .content
-            strong.footer-title Contact 
+            .text.footer-title Contact 
             .myanmar.mb-4
               strong Myanmar
               .address-container.d-flex.justify-content-start.gap-2
