@@ -1,6 +1,6 @@
 .brochure-wrapper {
   width: 100%;
-  padding: 60px 0;
+  // padding: 60px 0;
 
   // Hero / banner section
   section.main-brochure {
@@ -18,203 +18,151 @@
   // Brochure main content
   .brochure-section {
     margin: 0 auto;
+    h3 {
+      font-weight: 700;
+    }
 
-    // Header section
-    .brochure-header {
-      display: flex;
-      justify-content: space-between;
-      margin: 30px 0;
-      gap: 50px;
+    .brochure-list {
+      width: 100%;
+      border-top: 1px solid #ddd;
 
-      h3 {
-        font-size: 24px;
-        font-weight: 700;
-      }
+      .brochure-item {
+        // padding: 20px 0;
 
-      .brochure-content {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        max-width: 800px;
-
-        p {
-          font-size: 1rem;
-          line-height: 1.7;
-          color: #555;
-          margin-bottom: 30px;
+        // Clickable header of each accordion
+        .brochure-item-wrapper {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          cursor: pointer;
+          user-select: none;
+          padding: 20px 0;
+          border-bottom: 1px solid #ddd;
         }
 
-        // List of categories
-        .brochure-list {
-          width: 100%;
-          border-top: 1px solid #ddd;
+        // Icon + text
+        .brochure-icon {
+          display: flex;
+          align-items: center;
+          gap: 15px;
 
-          .brochure-item {
-            padding: 20px 0;
-
-            // Clickable header of each accordion
-            .brochure-item-wrapper {
-              display: flex;
-              align-items: center;
-              justify-content: space-between;
-              cursor: pointer;
-              user-select: none;
-              padding: 20px 0;
-              border-bottom: 1px solid #ddd;
-            }
-
-            // Icon + text
-            .brochure-icon {
-              display: flex;
-              align-items: center;
-              gap: 15px;
-
-              img {
-                width: 24px;
-                height: 24px;
-              }
-
-              span {
-                font-size: 1rem;
-                color: #333;
-                font-weight: 500;
-              }
-            }
-
-            // Plus / minus button (HTML controlled now)
-            .brochure-toggle {
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              cursor: pointer;
-
-              .icon-plus,
-              .icon-minus {
-                width: 18px;
-                height: 18px;
-                transition: opacity 0.2s ease;
-              }
-
-              .icon-minus {
-                display: none; // hidden by default
-              }
-            }
-            .brochure-icon {
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              cursor: pointer;
-
-              .icon-pump,
-              .icon-acivepump {
-                // width: 18px;
-                // height: 18px;
-                transition: opacity 0.2s ease;
-              }
-
-              .icon-activepump {
-                display: none; // hidden by default
-              }
-            }
-
-            // When item is active, swap icons
-            &.active {
-              .icon-plus {
-                display: none;
-              }
-              .icon-minus {
-                display: inline;
-              }
-
-              .icon-pump {
-                display: none;
-              }
-              .icon-activepump {
-                display: inline;
-              }
-
-              // Active category text style
-              .brochure-icon span {
-                background: linear-gradient(to right, #7b65ff, #1b0695);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-              }
-            }
+          img {
+            width: 24px;
+            height: 24px;
           }
 
-          // Accordion panel
-          .brochure-panel {
+          span {
+            font-size: 1.125rem;
+            color: #333;
+            font-weight: 600;
+          }
+        }
+
+        // Plus / minus button (HTML controlled now)
+        .brochure-toggle {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+
+          .icon-plus,
+          .icon-minus {
+            width: 18px;
+            height: 18px;
+            transition: opacity 0.2s ease;
+          }
+
+          .icon-minus {
+            display: none; // hidden by default
+          }
+        }
+        .brochure-icon {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+
+          .icon-pump,
+          .icon-acivepump {
+            // width: 18px;
+            // height: 18px;
+            transition: opacity 0.2s ease;
+          }
+
+          .icon-activepump {
+            display: none; // hidden by default
+          }
+        }
+
+        // When item is active, swap icons
+        &.active {
+          .icon-plus {
             display: none;
-            margin-top: 10px;
-
-            &.active {
-              display: block;
-            }
-
-            .brochure-panel-content {
-              padding: 10px 0;
-            }
-
-            // Each brochure card
-            // .brochure-thumb {
-            //   background: #f2f1fc;
-            //   border-radius: 6px;
-            //   transition: box-shadow 0.3s ease;
-            //   display: flex;
-            //   flex-direction: row;
-            //   align-items: center;
-            //   text-align: left;
-
-            //   &:hover {
-            //     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            //   }
-
-            //   img {
-            //     max-width: 100%;
-            //     height: auto;
-            //     border-radius: 4px;
-            //   }
-
-            //   .thumb-content {
-            //     display: flex;
-            //     flex-direction: column;
-            //     align-items: flex-start;
-            //     justify-content: space-between;
-            //     width: 100%;
-            //     padding: 0 8px;
-
-            //     .title {
-            //       display: block;
-            //       font-size: 0.95rem;
-            //       font-weight: 600;
-            //       margin-bottom: 60px;
-            //       background: linear-gradient(to right, #7B65FF, #1B0695);
-            //       -webkit-background-clip: text;
-            //       -webkit-text-fill-color: transparent;
-            //       background-clip: text;
-            //     }
-
-            //     .brochure-actions {
-            //       display: flex;
-            //       justify-content: flex-start;
-            //       gap: 15px;
-            //       margin-top: auto;
-            //       cursor: pointer;
-
-            //       .preview-icon,
-            //       .download-icon {
-            //         cursor: pointer;
-            //         width: 20px;
-            //         height: 20px;
-            //       }
-            //     }
-            //   }
-            // }
           }
+          .icon-minus {
+            display: inline;
+          }
+
+          .icon-pump {
+            display: none;
+          }
+          .icon-activepump {
+            display: inline;
+          }
+
+          // Active category text style
+          .brochure-icon span {
+            background: linear-gradient(to right, #7b65ff, #1b0695);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+        }
+      }
+
+      // Accordion panel
+      .brochure-panel {
+        display: none;
+        margin-top: 10px;
+
+        &.active {
+          display: block;
+        }
+
+        .brochure-panel-content {
+          padding: 10px 0;
         }
       }
     }
+
+    // Header section
+    // .brochure-header {
+    //   display: flex;
+    //   justify-content: space-between;
+    //   margin: 30px 0;
+    //   gap: 50px;
+
+    //   h3 {
+    //     font-size: 24px;
+    //     font-weight: 700;
+    //   }
+
+    //   .brochure-content {
+    //     flex: 1;
+    //     display: flex;
+    //     flex-direction: column;
+    //     align-items: flex-start;
+    //     max-width: 800px;
+
+    //     p {
+    //       font-size: 1rem;
+    //       line-height: 1.7;
+    //       color: #555;
+    //       margin-bottom: 30px;
+    //     }
+
+    //     // List of categories
+    //   }
+    // }
   }
 }
 

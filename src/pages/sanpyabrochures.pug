@@ -5,9 +5,10 @@ block content
     +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',imgMobileName: 'brochureheroImg.png',alt: 'sanpyabrochuresystem',title: 'Sanpya Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/sanpyabrochures.html', label: 'Sanpya Brochures' }]})  
     section.brochure-section 
       .container 
-        .brochure-header 
-          h3 Sanpya Brochures
-          .brochure-content
+        .row 
+          .col-md-4.col-12 
+            h3 Sanpya Brochures
+          .col-md-8.col-12.pb-4
             p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
 
             .brochure-list   
@@ -22,22 +23,23 @@ block content
                       // Default plus icon in HTML
                       img.icon-plus(src='../assets/img/image/brochures/plus-icon.svg', alt='Expand')
                       img.icon-minus(src='../assets/img/image/brochures/minus-icon.svg', alt='Collapse')
-
                   .brochure-panel
                     .brochure-panel-content.row.g-3
                       each val in [1,2,3,4,5,6]
                         .col-lg-4.col-md-6.col-sm-6.gap-3
                           .card.pdf-download 
                             .card-body.d-flex.align-items-stretch.p-0
-                              .me-3
+                              .me-1
                                 +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
-                              .flex-col.justify-content-between.p-2 
-                                h5 SanPya Brochures
+                              .flex-col.justify-content-between.p-1 
+                                h5.clamp-3 SanPya Brochures
                                 .d-flex.gap-2.mt-2
                                   a(href='#')
                                     +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})
                                   a(href='../assets/img/image/test.pdf', target='_blank', title='View PDF')
                                     +Img({path:'image/brochures', name:'download.svg', alt:'Preview PDF', className:'downloadpdf-icon'}) 
+
+            
                           //- .brochure-thumb        
                           //-   img(src='../assets/img/image/brochures/sanpyapump.svg', alt='Expand')
                           //-   .thumb-content 
