@@ -83,16 +83,24 @@
 .pdf-download {
   background-color: #e8e6f4;
   border: none;
+  height: 120px;
   .pdf-icon {
     border-radius: 4px 0 0 4px;
     min-width: 100px !important;
-    height: 100% !important;
+    max-width: 100px !important;
+    height: 120px !important;
   }
-  h5 {
+  .clamp-3 {
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 }
