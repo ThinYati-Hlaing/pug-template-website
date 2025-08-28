@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.classList.remove("align-items-start");
-          eachLi.classList.add("align-items-center");
+          eachLi.classList.add("align-items-left");
         });
         document.querySelectorAll(".nav-link.show").forEach((eachNavLink) => {
           eachNavLink?.classList.remove("show");

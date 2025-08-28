@@ -97,10 +97,10 @@ header {
         padding: 0px;
         background: linear-gradient(
           to right,
-          #1b0695 0%,
-          #1b0695 10.01%,
-          rgba(255, 255, 255, 0.8) 10.01%,
-          rgba(255, 255, 255, 0.8) 99.99%
+          #1b0695 0vw,
+          #1b0695 19.01vw,
+          rgba(255, 255, 255, 0.8) 10.01vw,
+          rgba(255, 255, 255, 0.8) 99.99vw
         ) !important;
         backdrop-filter: blur(6px);
         -webkit-backdrop-filter: blur(6px);
@@ -114,12 +114,12 @@ header {
       min-height: 300px;
     }
     .submenu-title {
-      padding-left: 0.75rem;
+      padding-left: 0rem;
       padding-right: 0.75rem;
     }
     .submenu-title a {
       color: #fff !important;
-      padding: 0.5rem 0rem 0.5rem 1rem;
+      padding: 0.5rem 0rem 0.5rem 0rem;
     }
     .submenu-title a.active,
     .submenu-title a:hover {
