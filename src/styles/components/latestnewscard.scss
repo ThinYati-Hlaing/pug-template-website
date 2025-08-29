@@ -1,18 +1,14 @@
 .latest-newscard {
-  display: block !important;
-  flex-direction: column;
+  height: 100%;
   border: none !important;
-  background: #fafafa;
+  // background: #fafafa;
   .card-body {
     img {
       width: 100%;
-      object-fit: cover;
-      // border-radius: 6px 6px 0 0;
-      position: relative;
-      // height: 270px;
+      height: auto;
     }
   }
-  .card-content {
+  .card-body {
     span {
       font-size: 1.125rem;
     }

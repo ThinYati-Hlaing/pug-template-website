@@ -13,9 +13,9 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
   .bread-crumb 
     .container
       h6#breadcrumbs
-        span
+        span.d-flex.gap-3 
           each crumb, index in breadcrumbs
-            span(data-index=index)
+            span.d-flex.gap-3(data-index=index)
               if index !== 0
                 span » 
               if index === breadcrumbs.length - 1
