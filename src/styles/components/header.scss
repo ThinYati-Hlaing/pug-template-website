@@ -334,13 +334,17 @@ header {
   .logo {
     height: 12.5vw;
     max-height: 40px;
+    padding-top: 5px;
+    padding-bottom: 5px;
     @media (min-width: 768px) {
       height: 3.7rem;
-      max-height: 50px;
+      max-height: 80px;
+      padding-top: 0px;
+      padding-bottom: 0px;
     }
   }
   .scrolllogo {
-    height: 3rem;
+    max-height: 50px;
     display: none;
   }
   .mobile-nav {
