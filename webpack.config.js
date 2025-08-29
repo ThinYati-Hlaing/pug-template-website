@@ -41,10 +41,10 @@ module.exports = {
         use: ['css-loader', 'sass-loader']
       },
       {
-        test: /\.(png|jpg|jpeg|gif|ico|svg)/,
+        test: /\.(png|jpe?g|gif|svg|ico)$/i,
         type: 'asset/resource',
         generator: {
-          filename: 'template-assets/img/[name].[ext]'
+          filename: 'template-assets/img/[name][ext]'
         }
       },
       {
