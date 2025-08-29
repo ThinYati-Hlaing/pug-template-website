@@ -41,7 +41,7 @@ module.exports = {
         use: ['css-loader', 'sass-loader']
       },
       {
-        test: /\.(png|jpg|jpeg|ico|svg)/,
+        test: /\.(png|jpg|jpeg|gif|ico|svg)/,
         type: 'asset/resource',
         generator: {
           filename: 'template-assets/img/[name].[ext]'
@@ -54,10 +54,6 @@ module.exports = {
           filename: 'template-assets/fonts/[name][ext][query]'
         }
       },
-      {
-        test: /\.(png|jpe?g|gif|svg)$/i,
-        type: 'asset/resource'
-      }
     ]
   },
   devServer: {

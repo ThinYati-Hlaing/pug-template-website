@@ -98,6 +98,10 @@ header {
         // left: unset;
         margin-top: 0px;
         padding: 0px;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+      }
+      .dropdown-menu:not(.search-dropdown){
         background: linear-gradient(
           to right,
           #1b0695 0vw,
@@ -105,8 +109,6 @@ header {
           rgba(255, 255, 255, 0.8) 10.01vw,
           rgba(255, 255, 255, 0.8) 99.99vw
         ) !important;
-        backdrop-filter: blur(6px);
-        -webkit-backdrop-filter: blur(6px);
       }
     }
     a {
