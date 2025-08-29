@@ -90,6 +90,7 @@
             -webkit-mask-composite: xor;
           }
           .d-flex {
+            padding: 0 5px;
             h5 {
               position: absolute;
               top: 50%;
@@ -140,7 +141,8 @@
 
           p {
             position: absolute;
-            top: 15%;
+            top: 25%;
+            padding: 0 5px;
             // margin-bottom: 0 !important;
           }
           @media (max-width: 576px) {
@@ -190,7 +192,7 @@
           .intro .d-flex {
             h5 {
               // margin-top: 4px;
-              top: 10%;
+              top: 15%;
             }
             .arrow-wrapper {
               .industriesarrow1 {
@@ -201,7 +203,7 @@
                 opacity: 1;
                 visibility: visible;
                 position: absolute;
-                top: 3%;
+                top: 8%;
                 right: 5%;
               }
             }
