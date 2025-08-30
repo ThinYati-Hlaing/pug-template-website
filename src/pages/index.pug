@@ -30,7 +30,7 @@ block content
                 .row.justify-content-center.align-items-center
                     each item in industries_image
                         +IndustriesCard({img: item.img,title: item.title,body: item.body})
-        section.engineering-solutions.bg-wrapper.mt-5
+        section.engineering-solutions.bg-wrapper
             .container
                 .row
                     .col-lg-5.col-md-6.col-sm-12
@@ -38,7 +38,7 @@ block content
                     .col-lg-7.col-md-6.col-sm-12
                         p.text-solutions 
                             | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
-                .row.business-sectors-card
+                .row.business-sectors-card 
                     each item in rate_other_pages
                         +BusinessCard(item)                        
         section.complete-projects#counter-section 
