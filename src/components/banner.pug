@@ -13,11 +13,11 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
   .bread-crumb 
     .container
       h6#breadcrumbs
-        span.d-flex.gap-3 
+        span.d-flex 
           each crumb, index in breadcrumbs
-            span.d-flex.gap-3(data-index=index)
+            span.d-flex.align-items-center(data-index=index)
               if index !== 0
-                span » 
+                +Img({path:'icons',name:"bannarIcon.svg",alt:'arrow-icon',className:''})
               if index === breadcrumbs.length - 1
                 span.breadcrumb_last(aria-current="page")
                   span= crumb.label

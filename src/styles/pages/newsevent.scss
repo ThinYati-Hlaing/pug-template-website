@@ -1,3 +1,5 @@
+@use '../abstracts/variables' as *;
+
 .newsevent-wrapper {
   width: 100%;
   height: 100%;
@@ -42,7 +44,7 @@
     }
 
     .filter-sidebar {
-      background: #f9f9f9;
+      background:#F5F5F5;
       padding: 20px;
       #yearDropdown {
         margin-top: 8px;
@@ -55,27 +57,26 @@
 
       .filter-box {
         display: flex;
-        gap: 20px;
         justify-content: space-between;
+        height: 30px;
       }
+      
       .clear-filter {
-        background: #333;
+        background: #2A2A2A;
         color: #fff;
-        border: none;
-        padding: 6px 12px;
-        font-size: 0.9rem;
-        margin-bottom: 20px;
+        padding: 5px 10px;
+        font-size: 16px;
         cursor: pointer;
+        border-radius: 4px;
       }
       ul {
-        padding: 0px;
         select {
           margin-bottom: 5px;
         }
         li {
           display: flex;
-          gap: 10px;
-          margin-bottom: 10px;
+          gap: 4px;
+          margin: 10px 0px;
         }        
     }
 
@@ -85,7 +86,6 @@
       flex: 1;
       display: flex;
       flex-direction: column;
-
       .news-cards {
         display: flex;
         flex-wrap: wrap;
@@ -217,25 +217,24 @@
       .card-bottom {
         margin-bottom: 60px;
       }
-      .pagination-wrapper {
+    }
+       .pagination-wrapper {
         display: flex;
         align-items: center;
-        margin-bottom: 29px !important;
      }
       .pagination-wrapper .pagination {
-        display: flex !important;
+        display: flex;
         justify-content: space-between;
         align-items: center;
         list-style: none;
         gap: 10px;
         padding: 0;
-        margin: 0;
       }
 
       .pagination-wrapper a,
       .pagination-wrapper span {
         text-decoration: none;
-        color: #333;
+        color: $txt-dark;
         font-size: 1rem;
         font-weight: 500;
       }
@@ -252,7 +251,7 @@
 
       .pagination-wrapper .page-item.active .page-link.current {
         color: transparent;
-        background: linear-gradient(90deg, #1b0695, #7b65ff);
+        background: linear-gradient(90deg, #1b0695, #7b65ff) ;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -260,24 +259,27 @@
         border: none;
       }
 
-      .pagination-wrapper .page-item.active {
+      .pagination-wrapper .page-item.active a{
         border-bottom: 2px solid;
         border-image: linear-gradient(90deg, #7b65ff, #1b0695) 1;
-      }
+        background: linear-gradient(90deg, #7b65ff, #1b0695);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 600;     
+       }
 
       .pagination-wrapper .dots {
-        color: #555;
+        color: $txt-dark;
         font-size: 1rem;
       }
 
-      .pagination-wrapper .prev.page-link,
-      .pagination-wrapper .next.page-link {
+      .pagination-wrapper .pagination .page-item .page-link a
+       {
         display: flex;
         align-items: center;
         justify-content: center;
       }
-
-    }
   }
   @media (max-width: 768px) {
     .newsevent-header {
