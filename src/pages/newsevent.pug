@@ -6,9 +6,10 @@ block content
     section.newsevent-section
       .container  
         .row.newsevent-header
+          .newsevent-box
             .col-md-5.col-lg-3
                 h3 News And Events 
-            .col-md-7.col-lg-8 
+            .col-md-7.col-lg-9 
                 p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
 
         .row.newsevent-content 
@@ -39,20 +40,12 @@ block content
                   input(type="checkbox" id="waste")
                   label(for="waste") Wastewater & Separation
 
-            - const newsList = [
-            -   { img: 'newsimg1.svg', title: 'Top 5 Trends Transforming Mechanical And Machine Engineering In 2025', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
-            -   { img: 'newsimg1.svg', title: 'Global Machine Engineering Market Expected To Reach $500B By 2030', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
-            -   { img: 'newsimg1.svg', title: 'University Launches First Machine Engineering AI Integration Program', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
-            -   { img: 'newsimg1.svg', title: 'Labor Shortage Spurs Surge In Machine Automation Solutions', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
-            -   { img: 'newsimg1.svg', title: 'Machinery Manufactures Focus On Energy Efficiency in 2025', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' },
-            -   { img: 'newsimg1.svg', title: 'Digital Transformation Accelarates Across Mechanical Industries', date: '5 Jan 2025', desc: 'Lorem ipsum dolor sit amet consectetur. Viverra laoreet morbi consectetur eleifend turpis lor sit amet consec...' }
-            - ]; 
-            -let latest_news = [{img : {path:'image',name:'latestnews3.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews1.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image',name:'latestnews2.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}];
-           .col-md-12.col-lg-8 
+            -let latest_news = [{img : {path:'image/newsevent',name:'newImg1.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025"}, {img : {path:'image/newsevent',name:'newImg2.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030"}, {img : {path:'image/newsevent',name:'newImg3.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program"},{img : {path:'image/newsevent',name:'newImg4.png',alt:'latestnews4',className:"latestnews4"}, title : "Labor Shortage Spurs Surge in Machine Automation Solutions"},{img : {path:'image/newsevent',name:'newImg5.png',alt:'latestnews5',className:"latestnews5"}, title : "Machinery Manufactures Focus on Energy Efficiency in 2025"},{img : {path:'image/newsevent',name:'newImg6.png',alt:'latestnews6',className:"latestnews6"}, title : "Digital Transformation Accelerates Across Mechanical Industries"}];
+           .col-md-12.col-lg-9 
               .news-cardbox
                 .row.news-cards
                   each item in latest_news
-                    .col-lg-4.col-md-4.col-sm-12.mb-4
+                    .col-lg-4.col-md-4.col-sm-12.card-bottom
                       +LatestNewsCard(item)                 
                   //- .news-card
                   //-   +Img({ path: 'image/newsevent', name: news.img, alt: 'newsevent image', className: 'news-image' })
@@ -65,14 +58,14 @@ block content
                   //-         span Read More 
                   //-         img.arrow(src='../assets/img/icons/arrow.svg', alt='icon')
 
-              .pagination-wrapper
-                ul.pagination
-                  li.page-item
+              .pagination-wrapper 
+                ul.pagination.mb-4.d-flex 
+                  li.page-item.color-txt-dark.color-txt-dark
                     a.prev.page-link(href="#")
                       i.fas.fa-chevron-left
-                  li.page-item.active
-                    span.page-link.current(aria-current="page") 1
                   li.page-item
+                    span.page-link.current(aria-current="page") 1
+                  li.page-item.active
                     a.page-link(href="#") 2
                   li.page-item
                     a.page-link(href="#") 3

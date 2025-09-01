@@ -25,11 +25,11 @@ module.exports = {
       entry: pages,
       js: {
         // JS output filename with hash for unique id
-        filename: 'js/[name].[contenthash:8].js'
+        filename: 'js/[name].js'
       },
       css: {
         // CSS output filename with hash for unique id
-        filename: 'css/[name].[contenthash:8].css'
+        filename: 'css/[name].css'
       },
       pretty: 'auto' // Format HTML in development mode only
     })
@@ -41,10 +41,10 @@ module.exports = {
         use: ['css-loader', 'sass-loader']
       },
       {
-        test: /\.(png|jpg|jpeg|ico|svg)/,
+        test: /\.(png|jpe?g|gif|svg|ico)$/i,
         type: 'asset/resource',
         generator: {
-          filename: 'template-assets/img/[name].[hash:8][ext]'
+          filename: 'template-assets/img/[name][ext]'
         }
       },
       {
@@ -54,10 +54,6 @@ module.exports = {
           filename: 'template-assets/fonts/[name][ext][query]'
         }
       },
-      {
-        test: /\.(png|jpe?g|gif|svg)$/i,
-        type: 'asset/resource'
-      }
     ]
   },
   devServer: {

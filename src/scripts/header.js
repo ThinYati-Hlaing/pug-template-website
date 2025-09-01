@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   const searchIcon = document.querySelectorAll(".search-icon");
 
-  function headerToggle(value = "default") {
+  async function headerToggle(value = "default") {
     const topHeader = document.querySelector(".top-header-bar");
     const logoContainer = document.querySelector(".logo-container");
     const navbar = document.querySelector(".navbar");
@@ -37,6 +37,17 @@ document.addEventListener("DOMContentLoaded", function () {
         navbar.querySelectorAll("li").forEach((eachLi) => {
           eachLi.classList.remove("align-items-start");
           eachLi.classList.add("align-items-center");
+        });
+        document.querySelectorAll(".nav-link.show").forEach((eachNavLink) => {
+          eachNavLink?.classList.remove("show");
+          eachNavLink?.nextElementSibling?.classList?.remove("show")
+        });
+        document.querySelectorAll(
+          `.submenu-title > a.active, .submenu-title2 > a.active, 
+          .submenu-title3 > a.active, .submenu-panel.active,
+          .submenu-panel2.active, .submenu-panel3.active`
+        ).forEach((el) => {
+          el.classList.remove("active");
         });
         const activeEl = document.activeElement;
         if (topHeader.contains(activeEl) && activeEl instanceof HTMLElement) {
@@ -162,13 +173,17 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel, .submenu-panel2, .submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel = container.querySelector(`#${targetId}`);
-      if (panel) panel.style.display = "block";
+      if (panel) panel.classList.add("active");
     });
   });
 
@@ -177,13 +192,17 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title2 > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel2, .submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel2 = container.querySelector(`#${targetId}`);
-      if (panel2) panel2.style.display = "block";
+      if (panel2) panel2.classList.add("active");;
     });
   });
 
@@ -192,20 +211,24 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("mouseenter", function () {
       const targetId = this.getAttribute("data-target");
       const container = this.closest(".dropdown-menu");
+      document.querySelectorAll(".submenu-title3 > a.active").forEach((el) => {
+        el.classList.remove("active");
+      })
+      this.querySelector("a").classList.add("active");
 
       container
         .querySelectorAll(".submenu-panel3")
-        .forEach((p) => (p.style.display = "none"));
+        .forEach((p) => (p.classList.remove("active")));
 
       const panel3 = container.querySelector(`#${targetId}`);
-      if (panel3) panel3.style.display = "block";
+      if (panel3) panel3.classList.add("active");;
     });
   });
 
   // Default: Show only first of Level 1 (submenu-panel)
   document.querySelectorAll(".submenu-panels").forEach((container) => {
     const first = container.querySelector(".submenu-panel");
-    if (first) first.style.display = "block";
+    if (first) first.classList.add("active");;
   });
 
   const hamburger = document.querySelector("#HamburgerMenu");

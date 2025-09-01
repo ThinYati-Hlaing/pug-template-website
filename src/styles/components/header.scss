@@ -1,13 +1,40 @@
 @font-face {
-  font-family: "ITC Garamond Std";
-  src: url("../../assets/fonts/itc-garamond-std-bold.otf") format("opentype"); // use '/' path from public folder
+  font-family: 'ITC Garamond Std';
+  src: url('../../assets/fonts/itc-garamond-std-bold.otf') format('opentype'); // use '/' path from public folder
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
-.nav-link:hover,
-.nav-link:focus {
+.nav-link:not(.no-dropdown)::after {
+  position: relative;
+  content: '';
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 0.1em solid;
+  border-top: 0.1em solid;
+  margin-right: 0.6em;
+  transform: rotate(135deg) translate(-6px, 0px);
+}
+.nav-link:hover:not(.no-dropdown)::after,
+.nav-link.show:not(.no-dropdown)::after {
+  position: relative;
+  content: '';
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 0.1em solid #1b0695;
+  border-top: 0.1em solid #1b0695;
+  margin-right: 0.6em;
+  transform: rotate(135deg) translate(-6px, 0px);
+
+  transition: all 0.3s ease-in-out;
+}
+.nav-link:hover {
   color: unset;
+}
+.dropdown-item{
+  text-wrap: auto;
 }
 header {
   transition: top 0.3s ease-in-out, opacity 0.3s ease-in-out;
@@ -26,7 +53,7 @@ header {
     padding: 0 !important;
     top: 0;
     display: none;
-    @media (min-width: 768px) {
+    @media (min-width: 1200px) {
       display: block;
     }
     nav {
@@ -60,7 +87,7 @@ header {
     ul {
       gap: 20px;
       .nav-item {
-        .second_menu {
+        .nav-link {
           font-size: 16px;
           text-decoration: none;
           padding-top: 0 !important ;
@@ -68,28 +95,80 @@ header {
         }
       }
       .dropdown-menu {
+        // left: unset;
+        margin-top: 0px;
         padding: 0px;
-        background: rgba(255, 255, 255, 0.8) !important;
-        backdrop-filter: blur(20px) !important;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+      }
+      .dropdown-menu:not(.search-dropdown){
+        background: linear-gradient(
+          to right,
+          #1b0695 0vw,
+          #1b0695 19.01vw,
+          rgba(255, 255, 255, 0.8) 10.01vw,
+          rgba(255, 255, 255, 0.8) 99.99vw
+        ) !important;
       }
     }
     a {
       background-color: transparent !important;
     }
     .menu-titles {
-      background-color: blue;
+      background-color: #1b0695;
       min-height: 300px;
-      .submenu-title {
-        padding: 0.5rem 1rem;
-        cursor: pointer;
-
-        a {
-          color: #fff !important;
-          text-decoration: none !important;
-        }
-        .submenu-title2:hover {
-          color: blue;
-        }
+    }
+    .submenu-title {
+      padding-left: 0rem;
+      padding-right: 0.75rem;
+    }
+    .submenu-title a {
+      color: #fff !important;
+      padding: 0.5rem 0rem 0.5rem 0rem;
+    }
+    .submenu-title a.active,
+    .submenu-title a:hover {
+      background-image: linear-gradient(
+        to right,
+        #e0f9ff 20%,
+        #c9d6ff 60%
+      ) !important;
+    }
+    .submenu-title2 a.active,
+    .submenu-title3 a.active,
+    .submenu-title2 a:hover,
+    .submenu-title3 a:hover {
+      background-image: linear-gradient(
+        to right,
+        #8855e1 20%,
+        #1b0695 60%
+      ) !important;
+    }
+    .submenu-title,
+    .submenu-title2,
+    .submenu-title3 {
+      cursor: pointer;
+      a {
+        text-decoration: none !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      a.active,
+      a:hover {
+        color: transparent !important;
+        background-clip: text !important;
+      }
+      a::after {
+        content: '';
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      a.active:not(.noSubMenu)::after,
+      a:hover:not(.noSubMenu)::after {
+        content: '→';
+        opacity: 1;
+        transition: opacity 0.3s ease;
       }
     }
     .submenu-panels,
@@ -100,13 +179,41 @@ header {
       .submenu-panel2,
       .submenu-panel3 {
         display: none;
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+        a:hover {
+          background-image: linear-gradient(
+            to right,
+            #8855e1 1%,
+            #1b0695 30%
+          ) !important;
+          color: transparent !important;
+          background-clip: text !important;
+        }
+      }
+      .submenu-panel.active:not(:empty),
+      .submenu-panel2.active:not(:empty),
+      .submenu-panel3.active:not(:empty) {
+        border-right: 1px solid white;
+        display: block;
+        height: 100%;
       }
     }
+    .submenu-panels3 {
+      border-right: 1px solid white;
+    }
+    // .submenu-panels.active,
+    // .submenu-panels2.active,
+    // .submenu-panels3.active,
+    // .submenu-panels4.active {
+    //   border-right: 1px solid white;
+    // }
     .submenu-panels4 {
       .logo {
         width: 180px;
         height: 120px;
         max-height: 120px;
+        margin-top: 20px;
       }
       h6 {
         font-size: 20px !important;
@@ -114,6 +221,7 @@ header {
       .read-more {
         a {
           text-decoration: none;
+          font-weight: 900;
           background: linear-gradient(to right, #1b0695, #7b65ff);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
@@ -125,16 +233,15 @@ header {
     }
   }
   .navbar-scrolled {
-    @media (min-width: 768px) {
-      background: rgba(255, 255, 255, 0.8);
+    @media (min-width: 1200px) {
+      // background: rgba(255, 255, 255, 0.8);
+      background: white;
       position: fixed;
       top: 0 !important;
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
       // padding-top: 15px !important;
       .second_menu {
-        color: #000;
+        color: black;
         .hover-background {
           background-color: transparent;
           transition: all 0.3s ease-in-out;
@@ -149,6 +256,10 @@ header {
           border-radius: 8px;
           transition: all 0.3s ease-in-out;
         }
+      }
+      .nav-link:focus,
+      .nav-link {
+        color: black;
       }
       .scrolllogo {
         display: block;
@@ -195,7 +306,7 @@ header {
   }
   .logo-container {
     &::before {
-      content: "";
+      content: '';
       position: absolute;
       top: -21px;
       left: 0;
@@ -212,7 +323,7 @@ header {
     z-index: 777;
     position: relative;
     background: linear-gradient(to right, #e0f9ff, #c9d6ff);
-    @media (min-width: 768px) {
+    @media (min-width: 1200px) {
       margin-top: 21px;
       // margin-top: -15px;
       margin-bottom: 0;
@@ -222,13 +333,18 @@ header {
   }
   .logo {
     height: 12.5vw;
-    max-height: 50px;
+    max-height: 40px;
+    padding-top: 5px;
+    padding-bottom: 5px;
     @media (min-width: 768px) {
       height: 3.7rem;
+      max-height: 80px;
+      padding-top: 0px;
+      padding-bottom: 0px;
     }
   }
   .scrolllogo {
-    height: 3rem;
+    max-height: 50px;
     display: none;
   }
   .mobile-nav {
@@ -276,7 +392,7 @@ header {
   top: -100px !important;
   pointer-events: none;
   transition: all 0.3s ease-in-out;
-  @media (min-width: 768px) {
+  @media (min-width: 1200px) {
     transition: all 0.3s ease-in-out;
     // transition: none;
   }
@@ -285,7 +401,7 @@ header {
   top: -100px !important;
   pointer-events: none;
   transition: all 0.3s ease-in-out;
-  @media (min-width: 768px) {
+  @media (min-width: 1200px) {
     transition: all 0.3s ease-in-out;
     // transition: none;
   }
@@ -346,7 +462,7 @@ li:hover .gradient-hover,
 }
 
 .gradient-hover-underline:after {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   bottom: 0;
@@ -358,7 +474,7 @@ li:hover .gradient-hover,
 }
 
 .gradient-hover-underline:hover:after {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   bottom: 0;
@@ -374,7 +490,7 @@ li:hover .gradient-hover,
   height: 1px;
   background-color: #fff;
   display: none;
-  @media (min-width: 768px) {
+  @media (min-width: 1200px) {
     display: block;
   }
 }

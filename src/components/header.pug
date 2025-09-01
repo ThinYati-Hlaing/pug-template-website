@@ -46,7 +46,7 @@ mixin Header()
           source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
           img.logo(src='./../assets/img/icons/logo.svg', alt='Sanpya Engineering Logo') 
         .border-line
-        nav.mobile-nav.d-lg-none.d-flex.gap-2
+        nav.mobile-nav.d-xl-none.d-flex.gap-2
           ul.d-flex.justify-content-end
             button.language-changer(
                   type="button",
@@ -88,7 +88,7 @@ mixin Header()
                       fill="white",
                       transform="translate(0 0.909729)"
                     )
-            .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
+            .search-dropdown.dropdown-menu.w-100.shadow.rounded-0(style="display: none;")
               .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
                 .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
                   +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
@@ -153,23 +153,23 @@ mixin Header()
               ) #{item.title}
           each item in top_menu_data
             if item.submenu
-              button.mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+              button.first-mobile-menu.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
                 data-discover="true"
               ) #{item.title}
                 i.fa-solid.fa-plus
-                .submenus.w-100.d-none.flex-column
-                  each subItem in item.submenu
-                    a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
-                      href=subItem.link,
-                      data-discover="true"
-                    ) #{subItem.title}
+              .submenus.ps-5.w-100.d-none.flex-column
+                each subItem in item.submenu
+                  a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.text-start.underline(
+                    href=subItem.link,
+                    data-discover="true"
+                  ) #{subItem.title}
             else
-            a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
-                href=item.link,
-                data-discover="true"
-              ) #{item.title}
+              a.d-flex.w-100.justify-content-between.align-items-center.px-3.py-3.color-txt-dark.gradient-text.text-start.underline(
+                  href=item.link,
+                  data-discover="true"
+                ) #{item.title}
     
-    nav.navbar.navbar-expand-lg.p-0.py-2
+    nav.navbar.navbar-expand-xl.p-0.py-2
       .container.d-flex.justify-content-between.align-items-center
         picture
           source(srcset='./../assets/img/icons/logo-mobile.svg', media='(max-width: 768px)')
@@ -181,12 +181,13 @@ mixin Header()
               if item.data && item.data.length > 0
                 li.d-flex.align-items-start.nav-item.dropdown.position-static.align-self-stretch
                   .hover-background.d-flex.align-items-start.align-items-center.h-75
-                    a.nav-link.second_menu.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
-                      .dropdown-menu.w-100.border-0.shadow(aria-labelledby=`dropdown${i}`)
+                    a.nav-link.color-white.gradient-hover(href="#", id=`dropdown${i}`, role="button", data-bs-toggle="dropdown", aria-expanded="false") #{item.title}                    
+                    div.dropdown-menu.border-0.rounded-0.w-100.shadow
+                      .container.w-100(aria-labelledby=`dropdown${i}`)
                         .container-fluid
-                          .row
+                          .row.align-items-stretch
                             //- Level 1: Pumps & Systems, etc.
-                            .col-md-2.border-end.menu-titles
+                            .col-md-2.border-end.menu-titles.px-0
                               ul.list-unstyled.mb-0
                                 -for (let j = 0; j < item.data.length; j++)
                                   -let sub = item.data[j];
@@ -194,7 +195,7 @@ mixin Header()
                                     a(href=sub.link) #{sub.title}
 
                             //- Level 2: Brands like Grundfos
-                            .col-md-3.submenu-panels(data-parent=`dropdown${i}`)
+                            .col-md-2.submenu-panels.px-0(data-parent=`dropdown${i}`)
                               -for (let j = 0; j < item.data.length; j++)
                                 -let sub = item.data[j];
                                 div.submenu-panel(id=`panel-${i}-${j}`)
@@ -205,7 +206,7 @@ mixin Header()
                                         li.submenu-title2(data-target=`panel-${i}-${j}-${k}`)
                                           a.dropdown-item(href=brand.link) #{brand.title}
                             //- Level 3: Category like Water Intake
-                            .col-md-3.submenu-panels2(data-parent=`dropdown${i}`)
+                            .col-md-4.submenu-panels2.px-0(data-parent=`dropdown${i}`)
                               -for (let j = 0; j < item.data.length; j++)
                                 -let sub = item.data[j];
                                 -if (sub.subData && sub.subData.length > 0)
@@ -220,7 +221,7 @@ mixin Header()
                                               a.dropdown-item(href=category.link) #{category.title}
 
                             //- Level 4: Final children like "Ground Water Intake"
-                            .col-md-2.submenu-panels3(data-parent=`dropdown${i}`)
+                            .col-md-2.submenu-panels3.px-0(data-parent=`dropdown${i}`)
                               -for (let j = 0; j < item.data.length; j++)
                                 -let sub = item.data[j];
                                 -if (sub.subData && sub.subData.length > 0)
@@ -235,23 +236,23 @@ mixin Header()
                                               -for (let n = 0; n < category.subMenuChild.length; n++)
                                                 li
                                                   a.dropdown-item(href=category.subMenuChild[n].link) #{category.subMenuChild[n].title}
-                            .col-md-2.submenu-panels4 
+                            .col-md-2.submenu-panels4.pe-0
                               +Img({path:'image', name:"latestnews1.png", alt:'Sanpya Engineering Logo', className:'logo'})
-                              h6.fw-bold Business Sectors
+                              h6.fw-bold.mt-3 Business Sectors
                               span Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore
                               
-                              .read-more 
-                                a(href=`${item.link}`)
+                              .read-more.my-3
+                                a.gradient-text(href=`${item.link}`)
                                   span|Read More
                                   +Img({path:'icons', name:"arrow.svg", alt:'Read More', className:'read-more'})                            
               else
                 li.d-flex.align-items-start.nav-item
                   .hover-background.position-relative.d-flex.align-items-start.align-items-center.h-75
-                    a.nav-link.second_menu.color-white.gradient-hover(href=item.link) #{item.title}
+                    a.nav-link.color-white.gradient-hover.no-dropdown(href=item.link) #{item.title}
             li.nav-item.dropdown.position-static.align-self-center
               button.search-icon.search-button
                 +Img({path:'icons',name:"search-white.svg",alt:'search icon',className:'search-icon-logo'})
-              .search-dropdown.dropdown-menu.w-100.shadow(style="display: none;")
+              .search-dropdown.dropdown-menu.w-100.shadow.rounded-0(style="display: none;")
                 .container.d-flex.flex-column.align-items-center.gap-3.w-100.border-0.mt-2.px-4
                   .col-12.col-md-8.d-flex.justify-content-center.align-items-center(style="border-bottom: 1px solid #1b0695 !important;")
                     +Img({path:'icons',name:"search-black.svg",alt:'search icon',className:'search-icon-logo pb-1 me-2'})
