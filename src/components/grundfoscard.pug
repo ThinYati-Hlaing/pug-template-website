@@ -1,14 +1,14 @@
 mixin Card(items)
-  section.grundfos-links.pt-4
+  section.grundfos-links
     .container
       .row
         each item in items
-          .col-lg-3.col-md-4.col-sm-12.mb-4 
+          .col-lg-3.col-md-4.col-sm-12.mb-4.ps-lg-0
             .card 
               .card-body
                 a(href=item.link class="text-decoration-none text-dark")
                   .grundfos-image 
                     +Img(item.img)
                   .grundfos-title.d-flex.justify-content-between.align-items-center
-                    p= item.title
+                    span= item.title
                     +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})

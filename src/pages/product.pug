@@ -11,7 +11,7 @@ block content
         .row
             .col-md-4.product-image
               +ImageSlider(industries_image)
-            .col-md-8
+            .col-md-8.summer-note
               h4  Submersible groundwater pumps - SP
               .underline
               p#product-description
@@ -74,8 +74,9 @@ block content
         input(type='text' placeholder='Email *' class='mb-3 d-none' id='email' required)
         input(type='text' placeholder='Message *' class='mb-3 name' id='message' required)
         button(type='submit' class='btn') Send
-    section.industries-link.pb-3 
+    section.industries-link.basestyle-padding
       .container
+          h3 Related Industries
           .row.justify-content-center.align-items-center
               each item in industries_image
                 +IndustriesCard({img: item.img,title: item.title,body: item.body})   

@@ -1,7 +1,6 @@
 .business-sectors {
   padding: 10px 20px;
   background-color: #f0f0f0;
-
   a {
     color: #333;
     text-decoration: none;
@@ -13,7 +12,9 @@
   }
 }
 .business-sectors-content {
-  margin-top: 30px;
+  h3 {
+    text-align: left !important;
+  }
   .col-md-8 {
     p {
       line-height: 2rem;

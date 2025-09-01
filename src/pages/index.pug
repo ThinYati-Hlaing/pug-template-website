@@ -24,17 +24,17 @@ block content
                     .col-xl-5.col-lg-6.col-md-6.col-sm-12 
                         p.text-history 
                             | Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar, contribute technical knowledge and experience. Then we got demand to fulfill the gap of providing quality industrial products with reliability and efficiency.        
-        section.industries-link 
+        section.industries-link.basestyle-padding 
             .container
                 h3 Industries We Served
                 .row.justify-content-center.align-items-center
                     each item in industries_image
                         +IndustriesCard({img: item.img,title: item.title,body: item.body})
-        section.engineering-solutions.bg-wrapper
+        section.engineering-solutions.bg-wrapper.basestyle-padding
             .container
                 .row
                     .col-lg-5.col-md-6.col-sm-12
-                        h3.text-left Enginnering Solutions For All Business Sectors
+                        h3 Enginnering Solutions For All Business Sectors
                     .col-lg-7.col-md-6.col-sm-12
                         p.text-solutions 
                             | Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
@@ -61,7 +61,7 @@ block content
                             h3 +
                             h3(data-count="10").text-center.w-auto.counter 0
                         h5.text-center Years of Experience
-        section.latest-news
+        section.latest-news.basestyle-padding
             .container
                 h3.industries-title.text-center
                     | Latest News                                     

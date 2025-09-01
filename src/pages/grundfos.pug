@@ -7,8 +7,12 @@ block content
     .bg-wrapper
         section.grundfos-content 
             .container
-                h3.text-md-center.text-start Grundfos
-                p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
-        +Card(grundfos_image)                                               
+                .row 
+                    .col-md-1
+                    .col-md-10
+                        h3.text-md-center.text-start Grundfos
+                        p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, viverra tincidunt sem. Praesent tristique lorem sit amet tortor ornare, id tempor ipsum viverra. Quisque nunc massa, placerat malesuada nibh nec, finibus euismod felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Integer dignissim ex a viverra dictum. Mauris pellentesque aliquam consectetur.
+                        +Card(grundfos_image) 
+                    .col-md-1                                                  
 block additional-scripts
     script(src='@scripts/app.js' type='module')

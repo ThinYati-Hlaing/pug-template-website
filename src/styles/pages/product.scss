@@ -1,5 +1,5 @@
 .product-detail-content {
-  padding: 30px 0;
+  margin-bottom: 30px;
   .product-image {
     .swiper {
       width: 100%;
@@ -68,8 +68,6 @@
 .industries-link {
   h3 {
     text-align: center;
-    margin-bottom: 20px;
-
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -77,6 +75,10 @@
     // For better cross-browser support
     background-clip: text;
     color: transparent;
+    margin-bottom: 30px;
+    @media (max-width: 768px) {
+      margin-bottom: 20px;
+    }
   }
 }
 
