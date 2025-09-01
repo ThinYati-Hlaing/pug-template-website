@@ -19,7 +19,7 @@ mixin Footer
             each item in business_sectors_data
               div.link-container
                 a(href=item.link)= item.title 
-            .footer-title.mb-2 Follow Us
+            .footer-title.mb-4 Follow Us
             .d-flex.justify-content-start.align-items-center.gap-2
               a(href='/')
                 //- +Img({path:'icons/social',name:"facebook.svg",alt:'facebook',className:'facebook'})
@@ -27,9 +27,9 @@ mixin Footer
               a(href='/')
                 //- +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedin',className:'linkedin'})
                 i.fa-brands.fa-linkedin.linkedin 
-        .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages          
+        .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages 
+          .text.footer-title.contact Contact          
           .content
-            .text.footer-title Contact 
             .myanmar.mb-4
               strong Myanmar
               .address-container.d-flex.justify-content-start.gap-2

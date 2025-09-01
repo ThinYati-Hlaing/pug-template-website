@@ -74,7 +74,7 @@
         border-top-right-radius: 10% 10%;
         border-bottom-right-radius: 10% 10%;
         border-bottom-left-radius: 8% 19%;
-        transform: translate(0px) skewX(0deg) rotateY(30deg) scaleX(0.9);
+        transform: translate(-22px, 30px) skewX(0deg) rotateY(30deg) scaleX(0.9);
         opacity: 1;
         transition: opacity 0.5s ease-in-out;
         //must be the same millisecond as setTimeout(animateStack, 5000);
