@@ -59,7 +59,7 @@ body {
 
   p {
     font-size: 1.125rem;
-    line-height: 39px;
+    line-height: 32px;
   }
   h3 {
     font-size: 32px;
@@ -94,7 +94,34 @@ body {
     font-weight: 600;
     font-size: 24px !important;
   }
+  .basestyle-padding {
+  padding: 60px 0;
+  @media (max-width: 1400px) {
+    padding: 40px 0;
+  }
+  @media (max-width: 992px) {
+    padding: 30px 0;
+  }
+  @media (max-width: 768px) {
+    padding: 20px 0;
+  }
+  @media (max-width: 576px) {
+    padding: 15px 0;
+  }
+}
 
+.business-sectors-content,
+.pumpsandsystem-content,
+.grundfos-content,
+.waterintake-content,
+.product-detail-content,
+.industries-content,
+.about-section {
+  padding: 25px 0;
+  @media (max-width: 768px) {
+    padding: 20px 0;
+  }
+}
   /* For medium screens (md) */
   @media (min-width: 768px) {
     font-size: 0.9rem;

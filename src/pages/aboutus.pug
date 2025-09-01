@@ -3,11 +3,10 @@ extends ../app
 block content
   .about-wrapper
     +Banner({imgPath: 'image/aboutImg',imgName: 'aboutusheroImg.png',imgMobileName: 'aboutusheroImg.png',alt: 'contactus',title: 'About Us',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/aboutus.html', label: 'About Us' }]})  
-    .container
-      h3 About Us
     section.about-section
       .container.d-flex.flex-column.flex-md-row
-        .col-12.col-md-5.image-container  
+        .col-12.col-md-5.image-container
+          h3 About Us    
           .image-stack
             +Img({path:'image/aboutus',name:"aboutimg1.png",alt:'image',className:'heroimage'})
             +Img({path:'image/aboutus',name:"aboutimg2.png",alt:'image',className:'heroimage'})
@@ -23,7 +22,7 @@ block content
           p More than products supplier, SANPYA offer engineering advice that is related to not only products as well as project implementation in continuous growing local various industries.
           p Entrust with performance and reliability of quality products, we keep our commitment to customer-oriented solution, make competitive commercial offers which reflects solutions for long term success and always exceed customers expectation and satisfaction.
           p Altogether and unitedly, we force long lasting relationship with our business stakeholders and principal suppliers and keep on enhancing our reputation in quality as multi-products authorized distributor in developing of our country.
-    .quote-section.container
+    .quote-section.basestyle-padding.container
       .quote-wrapper.row
         .quote-box.col-12.col-md-8
           .quote-text 
@@ -45,25 +44,28 @@ block content
         .mission-item
           .mission-icons 
             .mission-icon       
-            h2 Our Mission  
+            h3 Our Mission  
           p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, s pellentesque aliquam consectetur.
     
         .mission-item
           .mission-icons 
             .mission-icon
-            h2 Our Vision
+            h3 Our Vision
           p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, s pellentesque aliquam consectetur.
     
         .mission-item
           .mission-icons 
            .mission-icon
-           h2 Our Value 
+           h3 Our Value 
           p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lobortis, lectus ac tempus tempor, elit lacus rutrum enim, in imperdiet diam libero vitae ante. Integer lacus mauris, tincidunt lobortis porttitor nec, s pellentesque aliquam consectetur.
 
     .clients-section.container
-      .clients-header.container
-        h2 Our Clients
-        p Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile. An pasture he himself believe ferrars besides cottage.
+      .clients-header
+        h3 Our Clients
+        p
+          | Wisdom new and valley answer. Contented it so is discourse recommend. Man its upon him call mile.
+          | 
+          | An pasture he himself believe ferrars besides cottage.
 
       .swiper.mySwiper 
         .swiper-wrapper 
