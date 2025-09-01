@@ -10,29 +10,14 @@
       color: #1b0695;
     }
   }
-  // .address-container,
-  // .mail-container,
-  // .phone-container {
-  //   margin-bottom: 10px;
-  //   img {
-  //     margin-right: 10px;
-  //   }
-  // }
 
   i {
     display: flex;
     justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
+    align-items: start;
     color: #968cce;
     padding: 10px;
-    &:hover {
-      background-color: #dfdfdf;
-      border-radius: 100%;
-      width: 40px;
-      height: 40px;
-    }
+    // padding-left: 0;
   }
   .facebook,
   .linkedin {
@@ -41,12 +26,24 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 10px;
+    width: 40px;
+    height: 40px;
+    &:hover {
+      background-color: #dfdfdf;
+      border-radius: 100%;
+    }
   }
 }
 .footer-container {
   background: linear-gradient(to right, #e0f9ff, #c9d6ff);
   width: 100%;
-  padding: 10px 0;
+  padding: 30px 0;
+
+  .content {
+    padding: 15px 0;
+    line-height: 2.5rem;
+  }
 
   .row {
     @media (max-width: 576px) {
@@ -54,8 +51,10 @@
       .first-col,
       .second-col,
       .third-col {
-        // margin-top: 20px !important;
         border: none !important;
+        .contact {
+          padding-left: 0px !important;
+        }
       }
     }
     @media (max-width: 992px) {
@@ -65,37 +64,21 @@
         padding-left: 10px !important;
         .content {
           border: none !important;
-
           padding-left: 0 !important;
         }
-        // margin-top: 20px !important;
-      }
-    }
-    .first-col {
-      padding-top: 20px;
-      .content {
-        .link-container {
-          line-height: 2.5rem;
+        .contact {
+          padding-left: 0px !important;
         }
       }
     }
-    .second-col {
-      padding-top: 20px;
-      .content {
-        .link-container {
-          line-height: 2.5rem;
-        }
-      }
-    }
+
     .third-col {
-      padding: 20px;
-      // padding-left: 30px;
       .content {
         border-left: 0.5px solid #968cce;
-        padding-left: 20px;
-        .link-container {
-          line-height: 2.5rem;
-        }
+        padding-left: 30px;
+      }
+      .contact {
+        padding-left: 30px;
       }
     }
   }
