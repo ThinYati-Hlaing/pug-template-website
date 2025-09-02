@@ -43,7 +43,7 @@ block content
                 .d-flex.justify-content-start.align-items-center.mt-3.mb-4
                   span Share Now:
                   .d-flex.gap-2 
-                    +Img({path:'icons/social',name:'facebook.svg',alt:'facebook',className:'social-icon'})
+                    +Img({path:'icons/social',name:'product-facebook.svg',alt:'facebook',className:'social-icon'})
                     +Img({path:'icons/social',name:'viber.svg',alt:'viber',className:'social-icon'})
                     +Img({path:'icons/social',name:'line.svg',alt:'line',className:'social-icon'})
                     +Img({path:'icons/social',name:'telegram.svg',alt:'telegram',className:'social-icon'})
@@ -63,16 +63,26 @@ block content
     section.contact-group 
       .container
         h3.text-center Get A Quote
-        input(type='text' placeholder='Name *' class='mb-3 name' id='name' required)
-        p Prefer Method of Contact
-        .d-flex.gap-2.py-2        
+        label Name
+        span.required * 
+        input(type='text' placeholder='' class='mb-4 name' id='name' required)
+        .prefer-method
+          span Prefer Method of Contact
+          span.required *
+        .d-flex.gap-2.checkbox        
           input(type='checkbox' name='contact-method' id='emailselect' value='email') 
           label(for='email') Email
           input(type='checkbox' name='contact-method' id='phoneselect' value='phone')
-          label(for="phone") Phone 
-        input(type='text' placeholder='Phone *' class='mb-3 d-none' id='phone' required)
-        input(type='text' placeholder='Email *' class='mb-3 d-none' id='email' required)
-        input(type='text' placeholder='Message *' class='mb-3 name' id='message' required)
+          label(for="phone") Phone
+        label(class='d-none' id='phonelabel') Phone 
+        span.required(class='d-none' id='phonerequired') *  
+        input(type='phone' placeholder='' class='mb-4 d-none' id='phone' required)
+        label(class='d-none' id='emaillabel') Email  
+        span.required(class='d-none' id='emailrequired') *  
+        input(type='email' placeholder='' class='mb-4 d-none' id='email' required)
+        label Message 
+        span.required * 
+        input(type='text' placeholder='' class='mb-4 name' id='message' required)
         button(type='submit' class='btn') Send
     section.industries-link.basestyle-padding
       .container
