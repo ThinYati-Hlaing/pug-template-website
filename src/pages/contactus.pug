@@ -9,11 +9,11 @@ block content
           h3 Contact Us 
           p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-        .container.d-flex.contact-wrapper 
-         .contact-form.d-flex.flex-lg-row.flex-sm-column 
+        .container.d-flex.row.contact-wrapper 
+         .contact-form.d-flex
           // Left side form
-          .form-left 
-            form(action="/contact" method="POST")
+          .form-left.col-lg-6.col-md-12.col-sm-12.col-xs-12 
+            form(action="/contact" method="POST").w-100
               .form-group 
                 .input-wrapper
                     input#name(type="text" name="name" required)
@@ -41,7 +41,7 @@ block content
               button.btn-send(type="submit") 
                 span.gradient-text Sent 
 
-          .form-right
+          .form-right.col-lg-6.col-md-12.col-sm-12.col-xs-12 
            .contact-info
             .country(data-country="myanmar" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.131721251795!2d96.15582631487228!3d16.84093978840971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1949b94a71eb7%3A0x33a7a229c2e6a1df!2sYangon!5e0!3m2!1sen!2smm!4v1625151835031!5m2!1sen!2smm")
               .country-map  
