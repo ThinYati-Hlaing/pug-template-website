@@ -3,7 +3,7 @@ extends ../app
 block content
   .about-wrapper
     +Banner({imgPath: 'image/aboutImg',imgName: 'aboutusheroImg.png',imgMobileName: 'aboutusheroImg.png',alt: 'contactus',title: 'About Us',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/aboutus.html', label: 'About Us' }]})  
-    section.basestyle-top
+    section.about-section.basestyle-top
       .container.d-flex.flex-column.flex-md-row
         .col-12.col-md-5.image-container
           h3 About Us    
@@ -22,8 +22,8 @@ block content
           p More than products supplier, SANPYA offer engineering advice that is related to not only products as well as project implementation in continuous growing local various industries.
           p Entrust with performance and reliability of quality products, we keep our commitment to customer-oriented solution, make competitive commercial offers which reflects solutions for long term success and always exceed customers expectation and satisfaction.
           p Altogether and unitedly, we force long lasting relationship with our business stakeholders and principal suppliers and keep on enhancing our reputation in quality as multi-products authorized distributor in developing of our country.
-    .quote-section.basestyle-padding.container
-      .quote-wrapper.row
+    .quote-section.container 
+      .quote-wrapper.basestyle-padding.row
         .quote-box.col-12.col-md-8
           .quote-text 
             .quote-inner   
