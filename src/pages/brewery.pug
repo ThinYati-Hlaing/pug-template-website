@@ -3,7 +3,7 @@ extends ../app
 block content
     -let rate_other_pages = [{img : {path:'icons',name:'solution1.png',alt:'solution1',className:"solution1"}, title : "Pumps & Systems",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}, {img : {path:'icons',name:'solution2.png',alt:'solution2',className:"solution2"}, title : "ACMV System Products",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}, {img : {path:'icons',name:'solution3.png',alt:'solution3',className:"solution3"}, title : "Bulk Powder Handling",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}, {img : {path:'icons',name:'solution4.png',alt:'solution4',className:"solution4"}, title : "Wastewater & Separation",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}]
     +Banner({imgPath: 'image/heroimage',imgName: 'brewery.png',imgMobileName: 'brewery.png',alt: 'brewery',title: 'Brewery & Beverages',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/industries.html', label: 'Industries' },{ href: '/brewery.html', label: 'Brewery & Beverages' }]})
-    section.industries-content
+    section.industries-content.basestyle-top
         .container
             .row
                 .col-md-4
