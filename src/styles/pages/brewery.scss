@@ -1,14 +1,16 @@
 .industries-content {
-  p {
-    text-align: justify;
-    margin-bottom: 15px;
-  }
   h3 {
     text-align: left !important;
   }
 }
+.industries-list {
+  p {
+    text-align: justify;
+    margin-bottom: 25px !important;
+  }
+}
 .industries-content-link {
-  margin-bottom: 8px;
+  margin-bottom: 25px;
   .d-flex {
     border: 1px solid #d4d4d4;
     border-radius: 6px;

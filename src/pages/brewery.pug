@@ -11,13 +11,12 @@ block content
                 .col-md-8
                     .industries-list
                         p Breweries , Beverages & Soft Drinks, Drinking Water , Winery, Distillery
-                            .row 
-                                each item in rate_other_pages
-                                    .col-lg-6.col-md-6.col-sm-12.industries-content-link 
-                                        a(href=item.link class="text-decoration-none text-dark")    
-                                            .d-flex.justify-content-between.align-items-center
-                                                +Img(item.img)
-                                                p=(item.title) 
-                                                +Img({path:'icons', name:'arrow.svg', alt:'arrow', className:'arrow'})                                       
-block additional-scripts
-    script(src='@scripts/app.js' type='module')
+                        .row 
+                            each item in rate_other_pages
+                                .col-lg-6.col-md-6.col-sm-12.industries-content-link 
+                                    a(href=item.link class="text-decoration-none text-dark")    
+                                        .d-flex.justify-content-between.align-items-center
+                                            +Img(item.img)
+                                            span=(item.title) 
+                                            +Img({path:'icons', name:'bluearrow.svg', alt:'arrow', className:'arrow'})                                       
+

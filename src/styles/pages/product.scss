@@ -6,24 +6,24 @@
       height: auto !important;
     }
   }
-  .col-md-8 {
-    h4 {
-      font-size: 1.75rem;
-    }
-    .underine {
-      border-bottom: 2px solid #ccc;
-    }
 
-    p {
-      text-align: justify;
-    }
+  h4 {
+    font-size: 1.75rem;
+    font-weight: 600;
+  }
+  .underine {
+    border-bottom: 2px solid #ccc;
+  }
 
-    span {
-      font-weight: bold;
-      color: #333;
-      font-size: 20px;
-      text-align: justify;
-    }
+  p {
+    text-align: justify;
+  }
+
+  span {
+    font-weight: bold;
+    color: #333;
+    font-size: 20px;
+    text-align: justify;
   }
 }
 .contact-group {
@@ -35,6 +35,12 @@
     p {
       font-weight: 400;
       font-size: 18px;
+      @media (max-width: 1400px) {
+        font-size: 16px !important;
+      }
+      @media (max-width: 768px) {
+        font-size: 14px !important;
+      }
     }
     h3 {
       margin-bottom: 20px;
