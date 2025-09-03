@@ -1,9 +1,11 @@
 .grundfos-links {
   .container {
     .grundfos-card {
+      display: flex;
       margin-bottom: 30px;
-      padding-right: 25px;
+      gap: 30px;
     }
+
     .card {
       cursor: pointer;
       .card-body {
