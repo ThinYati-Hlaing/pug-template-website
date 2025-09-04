@@ -234,6 +234,25 @@
       background-clip: text;
       color: transparent;
     }
+    .swiper {
+      .swiper-button-prev {
+          display: none;
+        }
+
+        .swiper-button-prev {
+          display: none;
+        }
+
+      @media (min-width: 768px) {
+        .swiper-button-prev {
+          display: block;
+        }
+
+        .swiper-button-prev {
+          display: block;
+        }
+      }
+    }
     // .swiper {
     //   width: 100% !important;
     //   @media (max-width: 576px) {
