@@ -40,13 +40,22 @@ document.addEventListener("DOMContentLoaded", () => {
   const emailCheckbox = document.getElementById("emailselect");
   const phoneInput = document.getElementById("phone");
   const emailInput = document.getElementById("email");
+  const phoneLabel = document.getElementById("phonelabel");
+  const emailLabel = document.getElementById("emaillabel");
+  const phoneRequired = document.getElementById("phonerequired");
+  const emailRequired = document.getElementById("emailrequired");
 
   const toggleInput = (checkbox, input) => {
     checkbox.addEventListener("change", () => {
       input.classList.toggle("d-none", !checkbox.checked);
+      emailLabel.classList.toggle("d-none", !emailCheckbox.checked);
+      phoneLabel.classList.toggle("d-none", !phoneCheckbox.checked);
+      emailRequired.classList.toggle("d-none", !emailCheckbox.checked);
+      phoneRequired.classList.toggle("d-none", !phoneCheckbox.checked);
+      input.required = checkbox.checked;
     });
   };
 
-  toggleInput(phoneCheckbox, phoneInput);
-  toggleInput(emailCheckbox, emailInput);
+  toggleInput(phoneCheckbox, phoneInput, phoneLabel);
+  toggleInput(emailCheckbox, emailInput, emailLabel);
 });

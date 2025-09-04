@@ -13,59 +13,67 @@ mixin Footer
             each item in pages_data
               div.link-container
                 a(href=item.link)= item.title
+            .first-follow-us    
+              .footer-title.mb-3 Follow Us
+              .d-flex.justify-content-start.align-items-center.gap-2
+                a(href='/')
+                  i.fa-brands.fa-facebook-f.facebook
+                a(href='/')
+                  i.fa-brands.fa-linkedin.linkedin 
         .second-col.col-xl-2.col-lg-3.col-md-6.col-sm-6.col-6
           .text.footer-title Business Sectors   
           .content
             each item in business_sectors_data
               div.link-container
                 a(href=item.link)= item.title 
-            .footer-title.mb-4 Follow Us
-            .d-flex.justify-content-start.align-items-center.gap-2
-              a(href='/')
-                //- +Img({path:'icons/social',name:"facebook.svg",alt:'facebook',className:'facebook'})
-                i.fa-brands.fa-facebook-f.facebook
-              a(href='/')
-                //- +Img({path:'icons/social',name:"linkedin.svg",alt:'linkedin',className:'linkedin'})
-                i.fa-brands.fa-linkedin.linkedin 
-        .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages 
-          .text.footer-title.contact Contact          
-          .content
-            .myanmar.mb-4
-              strong Myanmar
-              .address-container.d-flex.justify-content-start.gap-2
-                //- +Img({path:'icons',name:"location.svg",alt:'location',className:'location'})
-                i.fa-solid.fa-location-dot
-                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
-              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-envelope
-                a(href="mailto:#") info@sanpya-engineering.com
-              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-phone
-                a(href=`tel:`) +95 8630 816230, +95 8630 816230  
-            .laos
-              strong Laos
-              .address-container.d-flex.justify-content-start.gap-2
-                i.fa-solid.fa-location-dot
-                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
-              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-envelope
-                a(href="mailto:#") info@sanpya-engineering.com
-              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-phone
-                a(href=`tel:`) +95 8630 816230, +95 8630 816230  
-        .third-col.col-xl-4.col-lg-3.col-md-6.col-sm-12.pages   
-          .content
-            .cambodia 
-              strong Cambodia
-              .address-container.d-flex.justify-content-start.gap-2
-                i.fa-solid.fa-location-dot
-                span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
-              .mail-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-envelope
-                a(href="mailto:#") info@sanpya-engineering.com
-              .phone-container.d-flex.justify-content-start.align-items-center.gap-2
-                i.fa-solid.fa-phone
-                a(href=`tel:`) +95 8630 816230, +95 8630 816230    
+            .second-follow-us    
+              .footer-title.mb-3 Follow Us
+              .d-flex.justify-content-start.align-items-center.gap-2
+                a(href='/')
+                  i.fa-brands.fa-facebook-f.facebook
+                a(href='/')
+                  i.fa-brands.fa-linkedin.linkedin 
+        .third-col.col-xl-8.col-lg-6.col-md-12.col-sm-12.pages
+          .text.footer-title Contact Us
+          .row 
+            .col-md-6.left-col          
+                .content
+                  .myanmar.mb-4
+                    strong Myanmar
+                    .address-container.d-flex.justify-content-start.gap-2
+                      //- +Img({path:'icons',name:"location.svg",alt:'location',className:'location'})
+                      i.fa-solid.fa-location-dot
+                      span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                    .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-envelope
+                      a(href="mailto:#") info@sanpya-engineering.com
+                    .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-phone
+                      a(href=`tel:`) +95 8630 816230, +95 8630 816230
+                  .laos
+                    strong Laos
+                    .address-container.d-flex.justify-content-start.gap-2
+                      i.fa-solid.fa-location-dot
+                      span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                    .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-envelope
+                      a(href="mailto:#") info@sanpya-engineering.com
+                    .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-phone
+                      a(href=`tel:`) +95 8630 816230, +95 8630 816230    
+            .col-md-6 
+                .content
+                  .cambodia 
+                    strong Cambodia
+                    .address-container.d-flex.justify-content-start.gap-2
+                      i.fa-solid.fa-location-dot
+                      span No.99, Room(2-D), 99 Condominium, Dhammazeti Road, Kamayut Township, Yangon.
+                    .mail-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-envelope
+                      a(href="mailto:#") info@sanpya-engineering.com
+                    .phone-container.d-flex.justify-content-start.align-items-center.gap-2
+                      i.fa-solid.fa-phone
+                      a(href=`tel:`) +95 8630 816230, +95 8630 816230    
   .footer-bottom 
     .footer-bottom-content  
       span @2025, Powered By Innovix Solutions

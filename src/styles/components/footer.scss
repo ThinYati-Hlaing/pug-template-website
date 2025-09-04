@@ -30,7 +30,7 @@
     width: 40px;
     height: 40px;
     &:hover {
-      background-color: #dfdfdf;
+      background-color: #f5f5f5;
       border-radius: 100%;
     }
   }
@@ -38,47 +38,61 @@
 .footer-container {
   background: linear-gradient(to right, #e0f9ff, #c9d6ff);
   width: 100%;
-  padding: 30px 0;
-
+  padding: 47px 60px;
+  .third-col {
+    border-left: 1px solid #968cce;
+    padding-left: 37px;
+  }
+  .cambodia {
+    border-left: 1px solid #968cce;
+    padding-left: 20px;
+  }
   .content {
-    padding: 15px 0;
     line-height: 2.5rem;
   }
+  .first-follow-us {
+    display: none;
+  }
 
-  .row {
-    @media (max-width: 576px) {
-      font-size: 1rem;
-      .first-col,
-      .second-col,
-      .third-col {
-        border: none !important;
-        .contact {
-          padding-left: 0px !important;
-        }
-      }
-    }
-    @media (max-width: 992px) {
-      .first-col,
-      .second-col,
-      .third-col {
-        padding-left: 10px !important;
-        .content {
-          border: none !important;
-          padding-left: 0 !important;
-        }
-        .contact {
-          padding-left: 0px !important;
-        }
-      }
-    }
-
+  @media (max-width: 1400px) {
+    padding: 30px 40px !important;
+  }
+  @media (max-width: 992px) {
+    .first-col,
+    .second-col,
     .third-col {
+      padding-left: 10px !important;
+      border-left: none !important;
       .content {
-        border-left: 0.5px solid #968cce;
-        padding-left: 30px;
+        border: none !important;
       }
       .contact {
-        padding-left: 30px;
+        padding-left: 0px !important;
+      }
+    }
+    .cambodia {
+      border-left: none !important;
+      padding-left: 0px !important;
+    }
+    .first-follow-us {
+      margin-bottom: 20px;
+      display: block;
+    }
+    .second-follow-us {
+      display: none;
+    }
+  }
+  @media (max-width: 768px) {
+    padding: 21px 15px !important;
+  }
+  @media (max-width: 576px) {
+    font-size: 1rem;
+    .first-col,
+    .second-col,
+    .third-col {
+      border: none !important;
+      .contact {
+        padding-left: 0px !important;
       }
     }
   }

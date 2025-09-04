@@ -2,25 +2,25 @@ extends ../app
 
 block content
   //- -let groundwater_image = [{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",id:1}, {img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",id:2},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",id:3},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",id:4},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake1',className:"waterintake1"}, title : "Surface Water Intake",id:5}, {img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake2',className:"waterintake2"}, title : "Ground Water Intake",id:6},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake3',className:"waterintake3"}, title : "Sea Water Intake",id:7},{img : {path:'image/waterintake',name:'groundwater-banner.png',alt:'waterintake4',className:"waterintake4"}, title : "Supply & Transfer",id:8}]
-  -let industries_image = [{img : {path:'image/industries',name:'industries12.png',alt:'solution1',className:"solution1"}, title : "Brewery & Beverage",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries1.png',alt:'solution2',className:"solution2"}, title : "Food Processing",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries2.png',alt:'solution3',className:"solution3"}, title : "Feed Mill",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries3.png',alt:'solution4',className:"solution4"}, title : "Pharmaceutical",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries4.png',alt:'solution1',className:"solution1"}, title : "ACVM System",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries5.png',alt:'solution2',className:"solution2"}, title : "Get a Travel Loan",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries6.png',alt:'solution3',className:"solution3"}, title : "Loan Calculator",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
+  -let industries_image = [{img : {path:'image/industries',name:'industries12.png',alt:'solution1',className:"industries"}, title : "Brewery & Beverage",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries1.png',alt:'solution2',className:"industries"}, title : "Food Processing",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries2.png',alt:'solution3',className:"industries"}, title : "Feed Mill",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries3.png',alt:'solution4',className:"industries"}, title : "Pharmaceutical",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."},{img : {path:'image/industries',name:'industries4.png',alt:'solution1',className:"industries"}, title : "ACVM System",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries5.png',alt:'solution2',className:"industries"}, title : "Get a Travel Loan",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}, {img : {path:'image/industries',name:'industries6.png',alt:'solution3',className:"industries"}, title : "Loan Calculator",body:"Sanpya Engineering Alliance Co., Ltd is founded in January 2015.In the beginning, we just want to be a part of industrialization of Myanmar.Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."}]
 
     +Banner({imgPath: 'image/heroimage',imgName: 'groundwaterintake.png',imgMobileName: 'groundwaterintake.png',alt: 'groundwaterintake',title: 'Ground Water Intake',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/business-sectors.html', label: 'Business sectors' },{ href: '/pumpsandsystems.html', label: 'Pump and systems' },{ href: '/grundfos.html', label: 'Grundfos' },{ href: '/water-intake.html', label: 'Water/Intake/Supply Transfer' },{ href: '/ground-water-intake.html', label: 'Ground Water Intake' },{ href: '/product.html', label: 'Product Detail' }]})
     
-    section.product-detail-content
+    section.product-detail-content.basestyle-top
       .container
         .row
             .col-md-4.product-image
               +ImageSlider(industries_image)
-            .col-md-8
+            .col-md-8.summer-note
               h4  Submersible groundwater pumps - SP
               .underline
               p#product-description
               p| The modular TU Tubular Screw Conveyor and Feeder system is highly versatile offering a variety of standard solutions for handling of powdery or granular materials. Different models of conveyors or feeders are available in applications such as concrete production (for fly-ash, filler dust, silica fume), premixed building materials (dry plasters, sand, cement, additives), glass processing (calcium carbonate, soda, sand, etc.), foundries (sand, bentonite), and many others.TU Screw Conveyors and Feeders are manufactured from carbon steel with suitable surface finishing. They consist of a tubular trough equipped with at least one inlet and outlet spout, a welded flange at each tube end, helicoid screw flighting welded on a centre pipe with a coupling bush at each end, two end bearing assemblies complete with self-adjusting shaft seal, a number of intermediate hanger bearings depending on the overall length of the screw conveyor. Furthermore, TU Tubular Screw Conveyors are equipped with a gear motor appropriate for the application. TU Tubular Screw Conveyors come in a medium heavy-duty design only. TU Screw Conveyors are available with ATEX, Zone 22 certification.
-              p Function :
+              p.mb-0 Function :
               ul
                 li The modular TU Tubular Screw Conveyor and Feeder system is highly versatile offering a variety of standard solutions for handling of powdery or granular materials
                 li Depending on the characteristics of the material, different models of conveyors or feeders are available in applications such as concrete production (for fly-ash, filler dust, silica fume), premixed building materials (dry plasters, sand, cement, additives), glass processing (calcium carbonate, soda, sand, etc.), foundries (sand, bentonite), and many others.
-              p Features :
+              p.mb-0 Features :
               ul 
                 li 7 outside tube diameters
                 li Outside tube complete with welded end flanges, one inlet, one outlet, inspection hatch beneath inlet and each intermediate hanger bearing
@@ -33,7 +33,7 @@ block content
                 li Compact design and overall dimensions
                 li Limited number of components and spare parts
                 li Maintenance-free versions available
-              p Benefits :
+              p.mb-0 Benefits :
               ul
                 li Small diameter, great efficiency, high throughput rates
                 li Modular design offering great variety of options suitable for numerous applications
@@ -43,7 +43,7 @@ block content
                 .d-flex.justify-content-start.align-items-center.mt-3.mb-4
                   span Share Now:
                   .d-flex.gap-2 
-                    +Img({path:'icons/social',name:'facebook.svg',alt:'facebook',className:'social-icon'})
+                    +Img({path:'icons/social',name:'product-facebook.svg',alt:'facebook',className:'social-icon'})
                     +Img({path:'icons/social',name:'viber.svg',alt:'viber',className:'social-icon'})
                     +Img({path:'icons/social',name:'line.svg',alt:'line',className:'social-icon'})
                     +Img({path:'icons/social',name:'telegram.svg',alt:'telegram',className:'social-icon'})
@@ -63,19 +63,30 @@ block content
     section.contact-group 
       .container
         h3.text-center Get A Quote
-        input(type='text' placeholder='Name *' class='mb-3 name' id='name' required)
-        p Prefer Method of Contact
-        .d-flex.gap-2.py-2        
+        label Name
+        span.required * 
+        input(type='text' placeholder='' class='mb-4 name' id='name' required)
+        .prefer-method
+          span Prefer Method of Contact
+          span.required *
+        .d-flex.gap-2.checkbox        
           input(type='checkbox' name='contact-method' id='emailselect' value='email') 
           label(for='email') Email
           input(type='checkbox' name='contact-method' id='phoneselect' value='phone')
-          label(for="phone") Phone 
-        input(type='text' placeholder='Phone *' class='mb-3 d-none' id='phone' required)
-        input(type='text' placeholder='Email *' class='mb-3 d-none' id='email' required)
-        input(type='text' placeholder='Message *' class='mb-3 name' id='message' required)
+          label(for="phone") Phone
+        label(class='d-none' id='phonelabel') Phone 
+        span.required(class='d-none' id='phonerequired') *  
+        input(type='phone' placeholder='' class='mb-4 d-none' id='phone' required)
+        label(class='d-none' id='emaillabel') Email  
+        span.required(class='d-none' id='emailrequired') *  
+        input(type='email' placeholder='' class='mb-4 d-none' id='email' required)
+        label Message 
+        span.required * 
+        input(type='text' placeholder='' class='mb-4 name' id='message' required)
         button(type='submit' class='btn') Send
-    section.industries-link.pb-3 
+    section.industries-link.basestyle-padding
       .container
+          h3 Related Industries
           .row.justify-content-center.align-items-center
               each item in industries_image
                 +IndustriesCard({img: item.img,title: item.title,body: item.body})   

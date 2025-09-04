@@ -1,35 +1,57 @@
 .product-detail-content {
-  padding: 30px 0;
+  margin-bottom: 30px;
   .product-image {
     .swiper {
       width: 100%;
       height: auto !important;
     }
   }
-  .col-md-8 {
-    h4 {
-      font-size: 1.75rem;
-    }
-    .underine {
-      border-bottom: 2px solid #ccc;
-    }
 
-    p {
-      text-align: justify;
-    }
+  h4 {
+    font-size: 1.75rem;
+    font-weight: 600;
+  }
+  .underine {
+    border-bottom: 2px solid #ccc;
+  }
 
-    span {
-      font-weight: bold;
-      color: #333;
-      font-size: 20px;
-      text-align: justify;
-    }
+  p {
+    text-align: justify;
+  }
+
+  span {
+    font-weight: bold;
+    color: #333;
+    font-size: 20px;
+    text-align: justify;
   }
 }
 .contact-group {
   background-color: #f5f5f5;
   padding: 30px 0;
   .container {
+    label,
+    span,
+    p {
+      font-weight: 400;
+      font-size: 18px;
+      @media (max-width: 1400px) {
+        font-size: 16px !important;
+      }
+      @media (max-width: 768px) {
+        font-size: 14px !important;
+      }
+    }
+    h3 {
+      margin-bottom: 20px;
+    }
+    .required {
+      color: red;
+      margin-left: 5px;
+    }
+    .prefer-method {
+      margin-bottom: 20px;
+    }
     width: 500px;
     #name,
     #email,
@@ -38,7 +60,6 @@
       width: 100%;
       border: none;
       border-bottom: 1px solid #b7b7b7;
-      padding: 0.75rem 1rem;
       background-color: transparent;
       outline: none;
       &:focus {
@@ -48,6 +69,10 @@
         box-shadow: none !important;
       }
     }
+    .checkbox {
+      margin-bottom: 20px;
+    }
+
     button {
       width: 100%;
       background-color: #fff;
@@ -60,16 +85,23 @@
         background: linear-gradient(to right, #e0f9ff, #c9d6ff);
       }
     }
+    @media (max-width: 1400px) {
+      label,
+      span,
+      p {
+        font-weight: 400;
+        font-size: 18px;
+      }
+    }
     @media (max-width: 576px) {
       width: auto;
     }
   }
 }
 .industries-link {
+  padding-bottom: 0px !important;
   h3 {
     text-align: center;
-    margin-bottom: 20px;
-
     background: linear-gradient(to right, #1b0695, #7b65ff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -77,6 +109,10 @@
     // For better cross-browser support
     background-clip: text;
     color: transparent;
+    margin-bottom: 30px;
+    @media (max-width: 768px) {
+      margin-bottom: 20px;
+    }
   }
 }
 

@@ -3,26 +3,23 @@ extends ../app
 block content
     -let rate_other_pages = [{img : {path:'icons',name:'solution1.png',alt:'solution1',className:"solution1"}, title : "Pumps & Systems",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"pumpsandsystems.html"}, {img : {path:'icons',name:'solution2.png',alt:'solution2',className:"solution2"}, title : "ACMV System Products",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"acmv-systems.html"}, {img : {path:'icons',name:'solution3.png',alt:'solution3',className:"solution3"}, title : "Bulk Powder Handling",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"bulk-powder-handling.html"}, {img : {path:'icons',name:'solution4.png',alt:'solution4',className:"solution4"}, title : "Wastewater & Separation",body:"Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",link:"wastewaterandseparation.html"}]
     +Banner({imgPath: 'image/heroimage',imgName: 'business-sectors.png',imgMobileName: 'business-sectors.png',alt: 'business-sectors',title: 'Business Sectors',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/business-sectors.html', label: 'Business sectors' }]})
-    section.business-sectors-content 
+    section.business-sectors-content.basestyle-top 
         .container
             .row
                 .col-md-4        
                     h3 Engineering Solutions for all business sectors
                 .col-md-8
-                    p We distribute industrial products of Grundfos, Netzsch, Sera dosing, Yamada, WAMGROUP equipment, Eurovent Blower and Wolter fan.
-                    p As an authorized distributor of multiple industrial products, our business sectors are grouped as below which related to available core principal products that can offer optimum performance and engineering solutions for continuous developing local industry.
+                    .solutions-content
+                        p We distribute industrial products of Grundfos, Netzsch, Sera dosing, Yamada, WAMGROUP equipment, Eurovent Blower and Wolter fan.
+                        p As an authorized distributor of multiple industrial products, our business sectors are grouped as below which related to available core principal products that can offer optimum performance and engineering solutions for continuous developing local industry.
                     .row 
                         .col-md-6
-                            //- +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})
-                            //- span Pumps and Systems
                             ul.p-0
                                 li Pumps and Systems
                                 p Grundfos 
                                 p Netzsch 
                                 p Sera Dosing 
                                 p Yamada 
-                            //- +Img({path:'icons',name:"business-sectors-list-icon.svg",alt:'list icon',className:'list-icon'})
-                            //- span Mechanical Ventilation Products
                             ul.p-0
                                 li
                                     | Mechanical Ventilation Products
@@ -41,7 +38,7 @@ block content
                                 li.custom-list
                                     | Wastewater and Separation
                                 p SAVECO      
-    section.engineering-solutions.pb-3
+    section.engineering-solutions.pb-4
             .container
                 .row.business-sectors-card 
                     each item in rate_other_pages
