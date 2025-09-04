@@ -11,7 +11,7 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
             .overlay-text= title
   if breadcrumbs
   .bread-crumb 
-    .container
+    .container 
       h6#breadcrumbs
         span.d-flex 
           each crumb, index in breadcrumbs

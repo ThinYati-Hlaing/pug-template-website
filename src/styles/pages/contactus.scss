@@ -10,7 +10,7 @@
       justify-content: center; 
       width: 100%;
       height: 100%; 
-      margin-top: 5%;
+      padding-top: 25px;
        .title { 
          display: flex;
          flex-direction: column;
@@ -19,26 +19,26 @@
 
       h3 {
         white-space: nowrap;
-        margin-bottom: 20px;
+        margin-bottom: 0px;
       }
 
       p {
         max-width: 800px;
-        margin: 10px auto;
+        margin-top: 10px;
+        margin-bottom: 0px;
       } 
-
+      .contact-wrapper{
+        margin: 25px 0px;
       .contact-form {
         display: flex;
-        gap:5%;
-        margin-top: 40px;
+        gap:30px;
         width: 100%;
+        height: 400px;
 
 .form-left {
   max-width: 100%;
-  display: flex;  
-  flex: 1 1 50%;
-  flex-direction: column;
-  gap: 20px;
+  display: flex;
+  align-items: center; 
 }
 
 .form-group {
@@ -103,6 +103,7 @@ textarea {
 
 .btn-send {
   width: 100%;
+  height: 48px;
   border: 1px solid #968CCE; 
   padding: 10px;
   border-radius: 6px;
@@ -129,11 +130,9 @@ textarea {
 }
 
         .form-right {
-          flex: 1 1 50%;
-          flex-direction: column;
-          gap: 20px;
            .contact-info {
             display: flex;
+            height: 40px;
             gap: 10px;
            }
           .country {
@@ -175,20 +174,23 @@ textarea {
           iframe {
             flex: 1;
             width: 100%;
-            min-height: 300px;
+            min-height: 360px;
             border: 0;
           }
         }
       } 
+
+      }
 .contact-details {
   display: flex;
   gap: 5%;
-  padding: 5px;
+  padding: 21px 0px;
   background-color: #F5F5F5;
-  margin-top: 60px;
+  // margin-top: 60px;
   width: 100%;
-  a {
-    color: #676767;
+  a,
+  span {
+    color: #2A2A2A;
     text-decoration: none;
     list-style-type: none;
     &:hover {
@@ -220,13 +222,14 @@ border-image: linear-gradient(
       background-clip: text;
       color: transparent;
       font-weight: 600;
+      margin-top: 0px;
+      margin-bottom: 10px;
     }
 
     .detail-item {
       display: flex;
       gap: 10px;
-      margin-bottom: 20px;
-      font-size: 1rem;
+      margin-bottom: 10px;
 
       img {
         width: 24px;
