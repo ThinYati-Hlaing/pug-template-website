@@ -21,9 +21,9 @@ block content
           img.search-icon(src="../assets/img/image/searchProducts/searchbaricon.svg" alt="Search")
           input.search-input(type="text" placeholder="Products")
 
-  section.container.searchproject-section
-    .row.search-header
-      .col-lg-4.col-md-12.d-flex  
+  section.container.searchproject-section.basestyle-top 
+    .row.search-header 
+      .col-lg-4.col-md-12.d-flex   
         h3 Search Results for "Products"
       .col-lg-8.col-md-12
        .search-content
@@ -44,7 +44,8 @@ block content
                 ul.pagination
                   li.page-item
                     a.prev.page-link(href="#")
-                      i.fas.fa-chevron-left
+                      img(src='../assets/img/icons/arrow-left.svg', alt='icon')
+                      span.button Previous Page
                   li.page-item.active
                     span.page-link.current(aria-current="page") 1
                   li.page-item
@@ -57,7 +58,8 @@ block content
                     a.page-link(href="#") 6
                   li.page-item
                     a.next.page-link(href="#")
-                      i.fas.fa-chevron-right
+                      span.button Next Page
+                      img(src='../assets/img/icons/arrow-right.svg', alt='icon')
 
 block additional-scripts
   script(type="module" src='@scripts/searchProduct.js')
