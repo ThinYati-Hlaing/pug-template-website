@@ -33,18 +33,14 @@ document.addEventListener("DOMContentLoaded", function () {
       // const totalSlides = swiper.slides.length;
       // const windowWidth = window.innerWidth;
       // let currentSlidesPerView = 1;
-
       // if (windowWidth >= 992) {
       //   currentSlidesPerView = 3;
       // } else if (windowWidth >= 768) {
       //   currentSlidesPerView = 2;
       // }
-
       // const showNav = totalSlides > currentSlidesPerView;
-
       // const nextBtn = container.querySelector(".swiper-button-next");
       // const prevBtn = container.querySelector(".swiper-button-prev");
-
       // if (nextBtn && prevBtn) {
       //   nextBtn.style.display = showNav ? "block" : "none";
       //   prevBtn.style.display = showNav ? "block" : "none";

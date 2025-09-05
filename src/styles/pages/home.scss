@@ -119,6 +119,23 @@
   }
   .industries-link {
     background-color: #f5f5f5;
+    h3 {
+      text-align: center;
+      background: linear-gradient(to right, #1b0695, #7b65ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      // For better cross-browser support
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 60px;
+      @media (max-width: 1400px) {
+        margin-bottom: 40px !important;
+      }
+      @media (max-width: 768px) {
+        margin-bottom: 20px;
+      }
+    }
     .industries-card {
       .card {
         width: 100%;
@@ -250,37 +267,28 @@
       background-clip: text;
       color: transparent;
     }
-    .swiper {
-      .swiper-button-prev {
-          display: none;
-        }
-
-        .swiper-button-prev {
-          display: none;
-        }
-
-      @media (min-width: 768px) {
-        .swiper-button-prev {
-          display: block;
-        }
-
-        .swiper-button-prev {
-          display: block;
-        }
+    .latest-news-swiper {
+      .swiper-button-prev,
+      .swiper-button-next {
+        top: 35% !important;
       }
     }
     // .swiper {
-    //   width: 100% !important;
-    //   @media (max-width: 576px) {
-    //     .swiper-button-next,
+    //   .swiper-button-prev {
+    //     display: none;
+    //   }
+
+    //   .swiper-button-prev {
+    //     display: none;
+    //   }
+
+    //   @media (min-width: 768px) {
     //     .swiper-button-prev {
-    //       top: 25% !important;
+    //       display: block;
     //     }
-    //     .swiper-button-next {
-    //       right: -6%;
-    //     }
+
     //     .swiper-button-prev {
-    //       left: 0;
+    //       display: block;
     //     }
     //   }
     // }
