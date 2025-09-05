@@ -33,7 +33,7 @@
 .nav-link:hover {
   color: unset;
 }
-.dropdown-item{
+.dropdown-item {
   text-wrap: auto;
 }
 header {
@@ -68,7 +68,6 @@ header {
         a {
           color: #333;
           // padding: 5px 15px;
-          font-size: 13px !important;
           display: block;
 
           &:hover {
@@ -77,6 +76,14 @@ header {
         }
       }
     }
+  }
+  .nav-item {
+    display: flex;
+  }
+  .nav-item > button,
+  .nav-item > a {
+    display: flex;
+    align-items: center;
   }
   .navbar {
     position: fixed;
@@ -88,7 +95,6 @@ header {
       gap: 20px;
       .nav-item {
         .nav-link {
-          font-size: 16px;
           text-decoration: none;
           padding-top: 0 !important ;
           padding-bottom: 0 !important;
@@ -101,7 +107,7 @@ header {
         backdrop-filter: blur(6px);
         -webkit-backdrop-filter: blur(6px);
       }
-      .dropdown-menu:not(.search-dropdown){
+      .dropdown-menu:not(.search-dropdown) {
         background: linear-gradient(
           to right,
           #1b0695 0vw,
@@ -333,7 +339,7 @@ header {
   }
   .logo {
     height: 12.5vw;
-    max-height: 40px;
+    max-height: 50px;
     padding-top: 5px;
     padding-bottom: 5px;
     @media (min-width: 768px) {
@@ -422,7 +428,7 @@ header {
   transition: all 0.3s ease-in-out;
 }
 
-li:hover .gradient-hover,
+li:hover > .gradient-hover,
 .gradient-hover:hover {
   background-image: linear-gradient(
     to right,

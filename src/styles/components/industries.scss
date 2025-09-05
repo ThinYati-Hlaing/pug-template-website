@@ -47,7 +47,7 @@
 
     .intro {
       height: 65px;
-      padding: 0 6px;
+      // padding: 0 6px;
       box-sizing: border-box;
       position: absolute;
       bottom: 10px;
@@ -65,7 +65,7 @@
       left: 5%;
 
       &::before {
-        content: "";
+        content: '';
         position: absolute;
         z-index: -1;
         top: -1px;
@@ -121,7 +121,7 @@
         display: block;
         width: 95%;
         padding: 8px 0;
-        border: 1px solid #c9d6ff;
+        border: 1px solid #968CCE;
         border-radius: 6px;
         background: linear-gradient(120deg, #e0f9ff, #c9d6ff);
         color: #0026a5 !important;
@@ -130,7 +130,6 @@
         font-weight: 500;
         position: absolute;
         bottom: 8%;
-
         &:hover {
           text-decoration: none;
           background: linear-gradient(120deg, #c9d6ff, #e0f9ff);
@@ -168,6 +167,11 @@
       .intro {
         height: 210px;
         background: rgb(255, 255, 255, 0.6);
+        // border: solid 1px transparent;
+        // background-image: linear-gradient(rgb(255, 255, 255, 0.6), rgb(255, 255, 255, 0.6)),
+        //   linear-gradient(to right, green, #1b0695);
+        // background-origin: border-box;
+        // background-clip: content-box, border-box;
         &::before {
           background: linear-gradient(135deg, #0026a5, #e0f9ff);
         }

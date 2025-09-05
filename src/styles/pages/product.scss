@@ -140,3 +140,16 @@
     overflow: hidden;
   }
 }
+.card-body a:has(> img:only-child) {
+  line-height: 0;
+}
+
+.clamp-2 {
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+}

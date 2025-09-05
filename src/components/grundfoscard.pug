@@ -11,5 +11,5 @@ mixin Card(items)
                 a(href=item.link class="text-decoration-none text-dark")
                   
                   .grundfos-title.d-flex.justify-content-between.align-items-center
-                    span= item.title
+                    span.clamp-2= item.title
                     +Img({path:'icons', name:'viewmore-arrow.svg', alt:'viewmore', className:'viewmore'})

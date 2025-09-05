@@ -18,7 +18,8 @@ module.exports = {
   mode: isProd ? 'production' : 'development',
   devtool: isProd ? false : 'cheap-module-source-map',
   output: {
-    path: path.join(__dirname, 'dist/')
+    path: path.join(__dirname, 'dist/'),
+    publicPath: isProd ? '/' : '/'
   },
   plugins: [
     new PugPlugin({
@@ -31,7 +32,8 @@ module.exports = {
         // CSS output filename with hash for unique id
         filename: 'css/[name].css'
       },
-      pretty: 'auto' // Format HTML in development mode only
+      pretty: 'auto', // Format HTML in development mode only
+      publicPath: '/'
     })
   ],
   module: {
