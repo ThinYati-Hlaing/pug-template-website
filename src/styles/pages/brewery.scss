@@ -8,6 +8,15 @@
     text-align: justify;
     margin-bottom: 25px !important;
   }
+  .industries-content-link {
+    span {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
 }
 .industries-content-link {
   margin-bottom: 25px;

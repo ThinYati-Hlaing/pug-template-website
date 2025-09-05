@@ -1,8 +1,8 @@
-@use '../abstracts/variables' as *;
+@use "../abstracts/variables" as *;
 
 @font-face {
-  font-family: 'Source Sans Pro';
-  src: url('../../assets/fonts/SourceSansPro-Regular.ttf') format('truetype');
+  font-family: "Source Sans Pro";
+  src: url("../../assets/fonts/SourceSansPro-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   // font-display: swap;
@@ -12,7 +12,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Source Sans Pro', sans-serif;
+  font-family: "Source Sans Pro", sans-serif;
 }
 .h1,
 .h2,
@@ -27,6 +27,10 @@ h4,
 h5,
 h6 {
   margin-bottom: 0px;
+}
+p,
+span {
+  line-height: 32px;
 }
 
 html {
@@ -87,11 +91,6 @@ html {
   }
 }
 .summer-note {
-  p,
-  span {
-    font-size: 1.125rem;
-    line-height: 32px;
-  }
   h3 {
     font-size: 32px;
     font-weight: 700;
@@ -126,7 +125,13 @@ html {
     list-style: none;
     padding-left: 0;
     font-size: 1.125rem;
-    line-height: 2.5;
+    line-height: 2;
+    @media (max-width: 1400px) {
+      font-size: 17px !important;
+    }
+    @media (max-width: 576px) {
+      font-size: 14px !important;
+    }
 
     li {
       position: relative;
@@ -134,13 +139,13 @@ html {
       // text-align: justify;
 
       &::before {
-        content: '';
+        content: "";
         position: absolute;
         left: 0;
-        top: 1em;
+        top: 13px;
         width: 10px;
         height: 10px;
-        background-image: url('../../assets/img/icons/list.svg');
+        background-image: url("../../assets/img/icons/list.svg");
         background-size: contain;
         background-repeat: no-repeat;
       }
@@ -180,17 +185,17 @@ body {
   }
 }
 
-img {
-  pointer-events: none;
-  cursor: default;
-}
+// img {
+//   pointer-events: none;
+//   cursor: default;
+// }
 .business-sectors-content {
   ul,
   ol {
     list-style: none;
     padding-left: 0;
-    font-size: 1.125rem;
-    line-height: 2.5;
+    // font-size: 1.125rem;
+    line-height: 2;
 
     li {
       position: relative;
@@ -198,13 +203,13 @@ img {
       text-align: justify;
 
       &::before {
-        content: '';
+        content: "";
         position: absolute;
         left: 0;
-        top: 0.9em;
+        top: 11px;
         width: 15px;
         height: 15px;
-        background-image: url('../../assets/img/icons/business-sectors-list-icon.svg');
+        background-image: url("../../assets/img/icons/business-sectors-list-icon.svg");
         background-size: contain;
         background-repeat: no-repeat;
       }

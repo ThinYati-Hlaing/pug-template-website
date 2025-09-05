@@ -9,6 +9,7 @@
     cursor: pointer;
 
     h5 {
+      font-weight: 600;
       font-style: none;
     }
     .clamp-3 {
@@ -28,7 +29,7 @@
       outline: none;
       display: inline-block;
       text-decoration: none;
-      font-size: 1.25rem;
+      // font-size: 1.25rem;
       .text {
         position: absolute;
         left: 20%;
@@ -38,7 +39,7 @@
         -webkit-text-fill-color: transparent;
         background-clip: text;
         color: transparent;
-        font-weight: bold;
+        font-weight: 600;
         text-align: left;
         transform: translate(-50%, -50%);
         line-height: 2rem;
