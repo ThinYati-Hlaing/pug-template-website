@@ -1,8 +1,8 @@
-@use "../abstracts/variables" as *;
+@use '../abstracts/variables' as *;
 
 @font-face {
-  font-family: "Source Sans Pro";
-  src: url("../../assets/fonts/SourceSansPro-Regular.ttf") format("truetype");
+  font-family: 'Source Sans Pro';
+  src: url('../../assets/fonts/SourceSansPro-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   // font-display: swap;
@@ -12,8 +12,23 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Source Sans Pro", sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
 }
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 0px;
+}
+
 html {
   font-size: 16px;
   scroll-behavior: smooth;
@@ -65,46 +80,13 @@ html {
     padding: 15px 0;
   }
 }
-.basestyle-top
- {
+.basestyle-top {
   padding-top: 25px;
   @media (max-width: 768px) {
     padding-top: 20px 0;
   }
 }
 .summer-note {
-  ul,
-  ol {
-    list-style: none;
-    padding-left: 0;
-    font-size: 1.125rem;
-    line-height: 2.5;
-
-    li {
-      position: relative;
-      padding-left: 1.5em;
-      // text-align: justify;
-
-      &::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 1em;
-        width: 10px;
-        height: 10px;
-        background-image: url("../../assets/img/icons/list.svg");
-        background-size: contain;
-        background-repeat: no-repeat;
-      }
-    }
-  }
-}
-
-body {
-  position: relative;
-  color: $txt-dark;
-  transition: 0.4s; /* for dark/light mode animation */
-
   p,
   span {
     font-size: 1.125rem;
@@ -139,26 +121,62 @@ body {
     font-weight: 600;
     font-size: 24px !important;
   }
+  ul,
+  ol {
+    list-style: none;
+    padding-left: 0;
+    font-size: 1.125rem;
+    line-height: 2.5;
 
+    li {
+      position: relative;
+      padding-left: 1.5em;
+      // text-align: justify;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 1em;
+        width: 10px;
+        height: 10px;
+        background-image: url('../../assets/img/icons/list.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+    }
+  }
+}
+
+body {
+  position: relative;
+  color: $txt-dark;
+  transition: 0.4s; /* for dark/light mode animation */
+  font-size: 0.875rem;
+
+  /* For small screens (sm) */
+  @media (min-width: 640px) {
+    font-size: 0.938rem;
+  }
   /* For medium screens (md) */
   @media (min-width: 768px) {
-    font-size: 0.9rem;
+    font-size: 1rem;
   }
   /* Large screens (lg) */
   @media (min-width: 1024px) {
-    font-size: 0.9rem;
+    font-size: 1.063rem;
   }
   /* Extra large screens (xl) */
   @media (min-width: 1280px) {
-    font-size: 0.8rem;
+    font-size: 1.125rem;
   }
   /* 2X large screens (2xl) */
   @media (min-width: 1536px) {
-    font-size: 0.85rem;
+    font-size: 1.125rem;
   }
   /* 4k large screens (4k) */
   @media (min-width: 4000px) {
-    font-size: 0.85rem;
+    font-size: 1.125rem;
   }
 }
 
@@ -180,13 +198,13 @@ img {
       text-align: justify;
 
       &::before {
-        content: "";
+        content: '';
         position: absolute;
         left: 0;
         top: 0.9em;
         width: 15px;
         height: 15px;
-        background-image: url("../../assets/img/icons/business-sectors-list-icon.svg");
+        background-image: url('../../assets/img/icons/business-sectors-list-icon.svg');
         background-size: contain;
         background-repeat: no-repeat;
       }

@@ -6,12 +6,13 @@ mixin IndustriesCard({img, title, body})
         .overlay
       .intro-wrapper
         .intro
-          .d-flex.align-items-center.justify-content-between
-            a(href='/brewery.html', style='text-decoration: none;')
-              h5= title
-            .arrow-wrapper
-              +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
-              +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
-          p= body
-          a(href='/brewery.html').read-more-button
-            | Read More
+          .px-2
+            .d-flex.align-items-center.justify-content-between
+              a(href='/brewery.html', style='text-decoration: none;')
+                h5.pe-3= title
+              .arrow-wrapper
+                +Img({path:'icons',name:"industries-arrow.svg",alt:'arrow',className:'industriesarrow1'})
+                +Img({path:'icons',name:"industries-arrow-blue.svg",alt:'arrow',className:'industriesarrow2'})
+            p= body
+            a(href='/brewery.html').read-more-button
+              | Read More
