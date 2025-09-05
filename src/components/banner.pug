@@ -13,7 +13,7 @@ mixin Banner({imgPath, imgName,imgMobileName, alt, title, breadcrumbs})
   .bread-crumb 
     .container 
       h6#breadcrumbs
-        span.d-flex 
+        span.d-flex.breadcrumb-box
           each crumb, index in breadcrumbs
             span.d-flex.align-items-center(data-index=index)
               if index !== 0

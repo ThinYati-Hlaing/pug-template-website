@@ -7,7 +7,7 @@ block content
       .container  
         .row.newsevent-header
           .newsevent-box
-            .col-md-5.col-lg-3
+            .col-md-5.col-lg-3.d-flex 
                 h3 News And Events 
             .col-md-7.col-lg-9 
                 p Although there are many industries in Myanmar, we specifically focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
@@ -62,7 +62,8 @@ block content
                 ul.pagination.mb-4.d-flex 
                   li.page-item.color-txt-dark.color-txt-dark
                     a.prev.page-link(href="#")
-                      i.fas.fa-chevron-left
+                      img(src='../assets/img/icons/arrow-left.svg', alt='icon')
+                      span.button Previous Page
                   li.page-item
                     span.page-link.current(aria-current="page") 1
                   li.page-item.active
@@ -75,7 +76,7 @@ block content
                     a.page-link(href="#") 6
                   li.page-item
                     a.next.page-link(href="#")
-                      i.fas.fa-chevron-right
-
+                      span.button Next Page
+                      img(src='../assets/img/icons/arrow-right.svg', alt='icon')
 block additional-scripts  
   script(src='@scripts/newsevent.js' type='module')

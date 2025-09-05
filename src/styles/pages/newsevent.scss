@@ -46,6 +46,10 @@
     .filter-sidebar {
       background:#F5F5F5;
       padding: 20px;
+      ul li label {
+        font-weight: 400;
+        font-size: 18px;
+      }
       #yearDropdown {
         margin-top: 8px;
         padding: 6px;
@@ -58,13 +62,14 @@
       .filter-box {
         display: flex;
         justify-content: space-between;
+        height: 35px;
       }
       
       .clear-filter {
         background: #2A2A2A;
         color: #fff;
-        padding: 5px 10px;
         font-size: 16px;
+        padding: 5px 10px;
         cursor: pointer;
         border-radius: 4px;
       }
@@ -226,6 +231,7 @@
         justify-content: space-between;
         align-items: center;
         list-style: none;
+        width: 100%;
         gap: 10px;
         padding: 0;
       }
@@ -237,6 +243,13 @@
         font-size: 1rem;
         font-weight: 500;
       }
+      .pagination-wrapper .button  {
+        font-size: 20px;
+        font-weight: 600;
+        @media (max-width: 576px) {
+          font-size: 16px;
+        }
+      }
 
       .pagination-wrapper li span,
       .pagination-wrapper li a {
@@ -246,7 +259,12 @@
         cursor: pointer;
         border: none;
         background: none;
+        padding: 0px;
       }
+  .pagination-wrapper .prev.page-link,
+  .pagination-wrapper .next.page-link {
+    gap: 12px;
+  }
 
       .pagination-wrapper .page-item.active .page-link.current {
         color: transparent;
@@ -259,6 +277,7 @@
       }
 
       .pagination-wrapper .page-item.active a{
+        width: 30px;
         border-bottom: 2px solid;
         border-image: linear-gradient(90deg, #7b65ff, #1b0695) 1;
         background: linear-gradient(90deg, #7b65ff, #1b0695);
