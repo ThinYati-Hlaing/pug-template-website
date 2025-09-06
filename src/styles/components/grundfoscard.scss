@@ -8,16 +8,16 @@
 
     .card {
       cursor: pointer;
+      .grundfos-image {
+        img {
+          border-radius: 6px 6px 0 0;
+          width: 100%;
+          object-fit: cover;
+          position: relative;
+        }
+      }
       .card-body {
         padding: 0 !important;
-        .grundfos-image {
-          img {
-            border-radius: 6px 6px 0 0;
-            width: 100%;
-            object-fit: cover;
-            position: relative;
-          }
-        }
         .grundfos-title {
           height: 50px !important;
           margin-top: 10px;
