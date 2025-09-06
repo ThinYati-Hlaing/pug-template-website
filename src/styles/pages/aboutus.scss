@@ -15,7 +15,13 @@
 
   .about-section {
     width: 100%;
-    p {
+   ul{
+      margin-left: 20px !important;
+    }
+    .summer-note {
+      margin-left: 20px !important;
+    }
+    p{
       font-size: 18px;
       font-weight: 400;
       margin-bottom: 0px;

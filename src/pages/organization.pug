@@ -6,15 +6,14 @@ block content
       .col-12.px-0
         +Img({path:'image',name:"heroimage1.png",alt:'hero image 1',className:'img-fluid w-100 heroimage'})
 
-    .container.organization-section
-      .row.mb-5.mt-5 
+    .container 
+      .row.basestyle-top.organization-box
         .col-lg-4.col-md-12
           h3 Organization Chart
         .col-lg-8.col-md-12
           .organization-text-box 
-            p Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-            p Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
-
+            p.text-one Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
+            p.text-two Although there are many industries in Myanmar, we specially focus to serve these industries from the requirement of a single product to a complete project and aftersales service.
       .row.team-cards.g-4
         each val, index in [1,2]  
           .col-md-6.col-sm-6
@@ -29,7 +28,7 @@ block content
                   a(href="#")
                     i.fa-brands.fa-linkedin.linkedin 
 
-      .row.card-container.g-4.mt-4.mb-4 
+      .row.card-container.g-4 
         each val, i in ['org1','org2','org3','org4','org5','org6','org7','org8']
           .col-12.col-sm-6.col-lg-3
             .card

@@ -5,9 +5,10 @@ block content
     +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',imgMobileName: 'brochureheroImg.png',alt: 'sanpyabrochuresystem',title: 'Indusstry Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/industrybrochures.html', label: 'Industry Brochures' }]})  
     section.brochure-section
      .container
-      .brochure-header
-        h3 Industry Brochures 
-        .brochure-content
+      .row 
+        .col-md-4.col-12 
+          h3 Industry Brochures 
+        .col-md-8.col-12.pb-4
           p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
           .brochure-list   
             each category in ['Brewery & Beverges','Food Processing','Feed Mill','Pharmaceutical','Building Material','Pupl & Paper','Chemical','ACMV System','Mining','Water & Wastewater','Power & Renewable Energy','Terminal, Oil & Gas']              
@@ -24,15 +25,18 @@ block content
                 .brochure-panel
                   .brochure-panel-content.row.g-3
                     each val in [1,2,3,4,5,6]  
-                     .col-lg-4.col-md-6.col-sm-6 
-                      .brochure-thumb
-                        +Img({path:'image/brochures', name:"sanpyapump.svg", alt:'Brochure PDF'})
-                        .thumb-content
-                          span.title SanPya Brochures
-                          .brochure-actions
-                                a(href='#', target='_blank')
-                                  +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'preview-icon'})            
-                                a(href='#', download)  
-                                  +Img({path:'image/brochures', name:'download.svg', alt:'Download PDF', className:'downloadpdf-icon'})            
+                     .col-lg-4.col-md-6.col-sm-6.gap-3  
+                          .card.pdf-download 
+                            .card-body.d-flex.align-items-stretch.p-0
+                              .me-1
+                                +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
+                              .flex-col.justify-content-between.p-1 
+                                h5.clamp-3 SanPya Brochures
+                                .d-flex.gap-2.mt-2
+                                  a(href='#')
+                                    +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})
+                                  a(href='../assets/img/image/test.pdf', target='_blank', title='View PDF')
+                                    +Img({path:'image/brochures', name:'download.svg', alt:'Preview PDF', className:'downloadpdf-icon'}) 
+
 block additional-scripts
   script(type='module' src='@scripts/brochure.js')
