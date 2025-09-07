@@ -17,11 +17,7 @@
 
   // Brochure main content
   .brochure-section {
-    margin: 0 auto;
-    h3 {
-      font-weight: 700;
-    }
-
+    padding-bottom: 40px;
     .brochure-list {
       width: 100%;
       border-top: 1px solid #ddd;
@@ -37,6 +33,7 @@
           cursor: pointer;
           user-select: none;
           padding: 20px 0;
+          margin-left: 20px;
           border-bottom: 1px solid #ddd;
         }
 
@@ -52,8 +49,8 @@
           }
 
           span {
-            font-size: 1.125rem;
-            color: #333;
+            font-size: 18px;
+            color:#2A2A2A;
             font-weight: 600;
           }
         }
@@ -133,7 +130,13 @@
         }
       }
     }
-
+    @media screen and (max-width: 767px) {
+    .brochure-title{
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 15px;
+    }
+    }
     // Header section
     // .brochure-header {
     //   display: flex;

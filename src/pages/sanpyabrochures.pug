@@ -3,12 +3,12 @@ extends ../app
 block content 
   .brochure-wrapper 
     +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',imgMobileName: 'brochureheroImg.png',alt: 'sanpyabrochuresystem',title: 'Sanpya Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/sanpyabrochures.html', label: 'Sanpya Brochures' }]})  
-    section.brochure-section 
+    section.brochure-section.basestyle-top
       .container 
         .row 
-          .col-md-4.col-12 
+          .col-md-5.col-lg-4.col-12.d-flex.brochure-title
             h3 Sanpya Brochures
-          .col-md-8.col-12.pb-4
+          .col-md-7.col-lg-8.col-12.pb-4
             p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
             .brochure-list   
               each category in ['SanPya Pumps & Systems','SanPya ACMV System Products','SanPya Bulk Powder Handling','SanPya Wastewater & Separation'] 
