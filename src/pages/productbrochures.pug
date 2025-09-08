@@ -3,12 +3,12 @@ extends ../app
 block content 
   .brochure-wrapper
     +Banner({imgPath: 'image/brochures',imgName: 'brochureheroImg.png',imgMobileName: 'brochureheroImg.png',alt: 'productbrochuresystem',title: 'Product Brochures',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' },{ href: '/productbrochures.html', label: 'Product Brochures' }]})  
-    section.brochure-section
+    section.brochure-section.basestyle-top
      .container
       .row 
-        .col-md-4.col-12 
+        .col-md-5.col-lg-4.col-12.d-flex.brochure-title
           h3 Product Brochures
-        .col-md-8.col-12.pb-4
+        .col-md-7.col-lg-8.col-12.pb-4
           p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
           .brochure-list   
             each category in ['Grundfos','Netszch','Sera','Yamada','Fristam','Wolter','Eurovent','Munter','Airlock','Saveco'] 

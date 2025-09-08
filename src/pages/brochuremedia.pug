@@ -3,10 +3,10 @@ extends ../app
 block content
   .section.brochure-media
     +Banner({imgPath: 'image/brochures',imgName: 'brochuremediahero.png',imgMobileName: 'brochuremediahero.png',alt: 'media&download',title: 'Media and download',breadcrumbs: [{ href: '/', label: 'Home' },{ href: '/sanpyabrochures.html', label: 'Brochures' }]})  
-    section.container
-       .row.pt-4
-        .col-md-12.col-lg-4
-          h2 Media and download 
+    section.container.basestyle-top
+       .row
+        .col-md-12.col-lg-4.d-flex.brochure-media-title 
+          h3 Media and download 
         .col-md-12.col-lg-8
           .brochure-content-right
             p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.
