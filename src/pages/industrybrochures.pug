@@ -6,9 +6,9 @@ block content
     section.brochure-section.basestyle-top
      .container
       .row 
-        .col-md-5.col-lg-4.col-12.d-flex.brochure-title 
+        .col-md-4.col-lg-4.col-12.d-flex.brochure-title 
           h3 Industry Brochures 
-        .col-md-7.col-lg-8.col-12.pb-4
+        .col-md-8.col-lg-8.col-12.pb-4
           p To get to know more of products and engineering solutions that Sanpya offered for industrial applications, the broad knowledge of experts in different products are collected in variety of documents.  
           .brochure-list   
             each category in ['Brewery & Beverges','Food Processing','Feed Mill','Pharmaceutical','Building Material','Pupl & Paper','Chemical','ACMV System','Mining','Water & Wastewater','Power & Renewable Energy','Terminal, Oil & Gas']              
@@ -31,7 +31,7 @@ block content
                               .me-1
                                 +Img({path:'image', name:'pdf.png', alt:'pdf', className:'pdf-icon'})
                               .flex-col.justify-content-between.p-1 
-                                h5.clamp-3 SanPya Brochures
+                                h5.clamp-3.fs-18.title SanPya Brochures
                                 .d-flex.gap-2.mt-2
                                   a(href='#')
                                     +Img({path:'image/brochures', name:'eyeicon.svg', alt:'View PDF', className:'viewpdf-icon'})

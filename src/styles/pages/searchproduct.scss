@@ -156,7 +156,12 @@
   justify-content: center;
   gap: 12px;
 }
-
+.pagination-wrapper .pagination .page-link:focus {
+  outline: none !important;       
+  box-shadow: none !important;     
+  background-color: transparent !important;
+  color: inherit !important;    
+}
 }
 
     .search-content-text {

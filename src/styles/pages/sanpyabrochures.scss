@@ -184,3 +184,11 @@
     width: 100%;
   }
 }
+
+@media (max-width: 1024px) {
+  .brochure-panel{
+    .card.pdf-download .title {
+      font-size: 16px;
+    }
+  }
+}

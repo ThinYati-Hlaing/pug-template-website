@@ -9,8 +9,8 @@ block content
           h3 Contact Us 
           p Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-        .container.d-flex.row.contact-wrapper 
-         .contact-form.d-flex
+        .container.d-flex.contact-wrapper 
+         .contact-form.d-flex.row
           // Left side form
           .form-left.col-lg-6.col-md-12.col-sm-12.col-xs-12 
             form(action="/contact" method="POST").w-100
@@ -69,9 +69,9 @@ block content
               loading="lazy"
             )
         // Contact Details Block
-        .contact-details
+        .contact-details 
          .container.d-flex.flex-column.justify-content-between.flex-lg-row.flex-md-column.flex-sm-column.flex-xs-column 
-            .details-left.px-2 
+            .details-left.px-2  
               p Myanmar 
                 .detail-item   
                     +Img({path:'image',name:"locationicon.svg",alt:'location',className:'location'}) 

@@ -40,13 +40,13 @@ block content
                   input(type="checkbox" id="waste")
                   label(for="waste") Wastewater & Separation
 
-            -let latest_news = [{img : {path:'image/newsevent',name:'newImg1.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025"}, {img : {path:'image/newsevent',name:'newImg2.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030"}, {img : {path:'image/newsevent',name:'newImg3.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program"},{img : {path:'image/newsevent',name:'newImg4.png',alt:'latestnews4',className:"latestnews4"}, title : "Labor Shortage Spurs Surge in Machine Automation Solutions"},{img : {path:'image/newsevent',name:'newImg5.png',alt:'latestnews5',className:"latestnews5"}, title : "Machinery Manufactures Focus on Energy Efficiency in 2025"},{img : {path:'image/newsevent',name:'newImg6.png',alt:'latestnews6',className:"latestnews6"}, title : "Digital Transformation Accelerates Across Mechanical Industries"}];
+            -let latest_news = [{img : {path:'image/newsevent',name:'newImg1.png',alt:'latestnews3',className:"latestnews3"}, title : "Top 5 Trends Transforming Mechanical and Machine Engineering in 2025",link: "newseventdetail.html"}, {img : {path:'image/newsevent',name:'newImg2.png',alt:'latestnews1',className:"latestnews1"}, title : "Global Machine Engineering Market Expected to Reach $500B by 2030",link: "newseventdetail.html"}, {img : {path:'image/newsevent',name:'newImg3.png',alt:'latestnews2',className:"latestnews2"}, title : "University Launches First Machine Engineering AI Integration Program",link: "newseventdetail.html"},{img : {path:'image/newsevent',name:'newImg4.png',alt:'latestnews4',className:"latestnews4"}, title : "Labor Shortage Spurs Surge in Machine Automation Solutions",link: "newseventdetail.html"},{img : {path:'image/newsevent',name:'newImg5.png',alt:'latestnews5',className:"latestnews5"}, title : "Machinery Manufactures Focus on Energy Efficiency in 2025",link: "newseventdetail.html"},{img : {path:'image/newsevent',name:'newImg6.png',alt:'latestnews6',className:"latestnews6"}, title : "Digital Transformation Accelerates Across Mechanical Industries",link: "newseventdetail.html"}];
            .col-md-12.col-lg-9 
               .news-cardbox
                 .row.news-cards
-                  each item in latest_news
+                  each item in latest_news 
                     .col-lg-4.col-md-4.col-sm-12.card-bottom
-                      +LatestNewsCard(item)                 
+                      +LatestNewsCard(item)                   
                   //- .news-card
                   //-   +Img({ path: 'image/newsevent', name: news.img, alt: 'newsevent image', className: 'news-image' })
                   //-   .news-card-text
@@ -64,9 +64,9 @@ block content
                     a.prev.page-link(href="#")
                       img(src='../assets/img/icons/arrow-left.svg', alt='icon')
                       span.button Previous Page
-                  li.page-item
-                    span.page-link.current(aria-current="page") 1
                   li.page-item.active
+                    span.page-link.current(aria-current="page") 1
+                  li.page-item
                     a.page-link(href="#") 2
                   li.page-item
                     a.page-link(href="#") 3

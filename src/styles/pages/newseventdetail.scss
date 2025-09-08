@@ -20,15 +20,26 @@
     .detail-article {
       display: flex;
       flex-direction: column;
-      margin-top: 50px;
       .detail-image-text {
-        .detail-text a img {
-          margin-left: 5px;
+        .detail-text {
+          a img{
+            margin-left: 5px;
+          }
+          p{
+          margin-bottom: 0px;
         }
-        .detail-text span {
-          font-weight: bold;
+        span {
+          margin-bottom: 20px;
         }
-
+          hr{
+          margin: 10px 0px;
+        }
+        .socialicon {
+          padding-top: 27px;
+          font-weight: 600;
+        }
+      }
+      
         h4 {
           font-weight: 600;
           font-size: 28px;
@@ -65,17 +76,18 @@
     }
 
     .other-news {
-      margin-top: 30px;
+      margin-top: 60px;
       // padding: 30px;
       background-color: #f5f5f5;
       .card {
         background: none !important;
         border: none !important;
+        padding-bottom: 30px;
       }
       h3 {
         font-weight: 700;
         text-align: center;
-        padding-top: 25px;
+        padding: 30px;
         color: #3c3cac;
       }
 
@@ -119,7 +131,11 @@
             align-items: center;
             gap: 8px;
             text-decoration: none;
-            color: #000;
+            color: #2A2A2A;
+            padding-bottom: 30px;
+            a {
+              padding-bottom: 30px;
+            }
             .arrow {
               width: 24px;
               height: 24px;
@@ -173,7 +189,7 @@
 
           .date {
             font-size: 0.85rem;
-            color: #999;
+            color: #444444;
           }
         }
       }

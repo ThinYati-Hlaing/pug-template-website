@@ -235,8 +235,13 @@
         gap: 10px;
         padding: 0;
       }
-
-      .pagination-wrapper a,
+      .pagination-wrapper .pagination .page-link:focus {
+        outline: none !important;       
+        box-shadow: none !important;     
+        background-color: transparent !important;
+        color: inherit !important;    
+      }
+      .pagination-wrapper a, 
       .pagination-wrapper span {
         text-decoration: none;
         color: $txt-dark;
@@ -266,17 +271,9 @@
     gap: 12px;
   }
 
-      .pagination-wrapper .page-item.active .page-link.current {
-        color: transparent;
-        background: linear-gradient(90deg, #1b0695, #7b65ff) ;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        font-weight: 600;
-        border: none;
-      }
+     
 
-      .pagination-wrapper .page-item.active a{
+      .pagination-wrapper .page-item.active .current{
         width: 30px;
         border-bottom: 2px solid;
         border-image: linear-gradient(90deg, #7b65ff, #1b0695) 1;
