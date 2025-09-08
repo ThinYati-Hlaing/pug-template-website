@@ -5,7 +5,8 @@ mixin LatestNewsCard(item)
       h5.mt-3.mb-0= item.title
       //- p.mt-3.mb-0.px-2.flex-grow-1.clamp-3= item.body
       span.date.d-block.mt-2 5 Jan 2025
-    a.read-more(href='pumpsandsystems.html') Read More
+    a.read-more(href=item.link) 
+      |Read More
       i.fa-solid.fa-arrow-right.mt-1
 
     
