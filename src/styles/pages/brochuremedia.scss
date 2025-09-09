@@ -31,6 +31,7 @@
       display: flex;
       flex-direction: column;
       max-height: 350px;
+      max-width: max-content;
       border-radius: 8px;
       margin-bottom: 20px;
       padding: 0px;
@@ -171,9 +172,22 @@
     flex-direction: column;
     align-items: center;
   }
+  .brochure-list-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }
 @media (max-width: 767px) {
   .brochure-media-title{
     padding-bottom: 15px;
+  }
+}
+
+@media (max-width: 992px) {
+    .brochure-media-title{
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
   }
 }

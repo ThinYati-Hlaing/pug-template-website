@@ -117,13 +117,6 @@
         z-index: 2;
       }
     }
-
-    h3 {
-      font-size: 28px;
-      font-weight: bold;
-      text-align: left;
-    }
-
     p {
       line-height: 1.7;
     }
@@ -303,6 +296,9 @@
       color: #575757;
       white-space: pre-line;
     }
+    h3{
+      padding-bottom: 30px;
+    }
   }
   .swiper {
     width: 100%;
@@ -415,12 +411,14 @@
   }
 
   .clients-section {
-    padding: 60px 0;
     .clients-header {
       margin-bottom: 40px;
       h2 {
         font-size: 28px;
       }
     }
+  }
+  .about-content{
+    padding-top: 20px; 
   }
 }
