@@ -117,13 +117,6 @@
         z-index: 2;
       }
     }
-
-    h3 {
-      font-size: 28px;
-      font-weight: bold;
-      text-align: left;
-    }
-
     p {
       line-height: 1.7;
     }
@@ -208,7 +201,8 @@
 .quote-inner p {
   position: relative;
   z-index: 1;
-  margin: 29px 0px;
+  margin: 11px 0px;
+  padding: 0px 10px;
 }
 
 .quoteopen,
@@ -302,6 +296,9 @@
     p {
       color: #575757;
       white-space: pre-line;
+    }
+    h3{
+      padding-bottom: 30px;
     }
   }
   .swiper {
@@ -415,12 +412,20 @@
   }
 
   .clients-section {
-    padding: 60px 0;
     .clients-header {
       margin-bottom: 40px;
       h2 {
         font-size: 28px;
       }
     }
+  }
+  .about-content{
+    padding-top: 20px; 
+  }
+}
+
+@media (max-width: 1400px) {
+  .quote-box {
+    padding: 10px !important;
   }
 }

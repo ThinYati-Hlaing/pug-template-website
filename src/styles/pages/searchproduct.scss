@@ -171,5 +171,14 @@
   }
 }
 
+@media (max-width: 992px) {
+  .search-header h3 {
+    width: auto !important;
+  }
+  .product-header {
+    justify-content: center !important;
+    margin-bottom: 15px !important;
+  }
+}
 
 

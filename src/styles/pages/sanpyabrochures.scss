@@ -137,7 +137,11 @@
       padding-bottom: 15px;
     }
     }
-    // Header section
+    @media screen and (max-width: 992px) {
+      .brochure-title h3{
+        font-size: 26px !important;
+      }
+    }    // Header section
     // .brochure-header {
     //   display: flex;
     //   justify-content: space-between;
