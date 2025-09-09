@@ -201,7 +201,8 @@
 .quote-inner p {
   position: relative;
   z-index: 1;
-  margin: 29px 0px;
+  margin: 11px 0px;
+  padding: 0px 10px;
 }
 
 .quoteopen,
@@ -420,5 +421,11 @@
   }
   .about-content{
     padding-top: 20px; 
+  }
+}
+
+@media (max-width: 1400px) {
+  .quote-box {
+    padding: 10px !important;
   }
 }
