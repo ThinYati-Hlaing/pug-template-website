@@ -21,40 +21,28 @@
       overflow: hidden;
     }
     .read-more-button {
-      position: relative;
-      width: 14em;
-      height: 2.5em;
-      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      // gap: 0.5rem; // space between arrow and text
       background: transparent;
-      border: 0;
+      border: none;
       outline: none;
-      display: inline-block;
-      text-decoration: none;
-      // font-size: 1.25rem;
+      cursor: pointer;
+
       .text {
-        position: absolute;
-        left: 20%;
-        top: 50%;
         background: linear-gradient(to right, #1b0695, #7b65ff);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        background-clip: text;
-        color: transparent;
         font-weight: 600;
-        text-align: left;
-        transform: translate(-50%, -50%);
         line-height: 2rem;
       }
+
       .arrow {
-        position: absolute;
-        left: 2%;
-        top: 50%;
+        position: relative;
         width: 1em;
         height: 0.15em;
-        margin-top: -0.1rem;
         border-radius: 0.2em;
         background-color: #000;
-        transform: translateX(50%);
 
         &::before,
         &::after {
@@ -83,9 +71,6 @@
     &:hover .arrow::before,
     &:hover .arrow::after {
       background: linear-gradient(to right, #1b0695, #7b65ff);
-    }
-    @media (max-width: 576px) {
-      width: 0;
     }
   }
 }
